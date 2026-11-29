@@ -24,9 +24,9 @@
    "ceiling": 35.01
   },
   "REB": {
-   "mean": 6.02,
-   "floor": 2.55,
-   "ceiling": 9.74
+   "mean": 6.21,
+   "floor": 2.74,
+   "ceiling": 9.93
   },
   "STL": {
    "mean": 1.1,
@@ -39,14 +39,14 @@
    "ceiling": 4.11
   },
   "PRA": {
-   "mean": 34.9,
-   "floor": 22.64,
-   "ceiling": 46.4
+   "mean": 35.09,
+   "floor": 22.83,
+   "ceiling": 46.59
   },
   "PR": {
-   "mean": 30.91,
-   "floor": 19.24,
-   "ceiling": 41.83
+   "mean": 31.1,
+   "floor": 19.43,
+   "ceiling": 42.02
   },
   "PA": {
    "mean": 28.88,
@@ -54,9 +54,9 @@
    "ceiling": 39.82
   },
   "RA": {
-   "mean": 10.01,
-   "floor": 5.13,
-   "ceiling": 14.98
+   "mean": 10.2,
+   "floor": 5.41,
+   "ceiling": 15.23
   }
  },
  "minutes": {
@@ -226,20 +226,6 @@
   }
  },
  "lines": {
-  "REB": {
-   "line": 6.5,
-   "p_over": 0.395,
-   "p_under": 0.605,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.87,
-   "price_under": 1.87,
-   "side": "under",
-   "price": 1.87,
-   "book": "pointsbetau",
-   "edge": 0.1051,
-   "tier": "A"
-  },
   "PTS": {
    "line": 22.5,
    "p_over": 0.615,
@@ -268,10 +254,24 @@
    "edge": 0.0902,
    "tier": "A"
   },
+  "REB": {
+   "line": 6.5,
+   "p_over": 0.42,
+   "p_under": 0.58,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.87,
+   "price_under": 1.87,
+   "side": "under",
+   "price": 1.87,
+   "book": "pointsbetau",
+   "edge": 0.0797,
+   "tier": "A"
+  },
   "PR": {
    "line": 29.5,
-   "p_over": 0.561,
-   "p_under": 0.439,
+   "p_over": 0.57,
+   "p_under": 0.43,
    "fair_over": 0.5,
    "fair_under": 0.5,
    "price_over": 1.87,
@@ -279,13 +279,13 @@
    "side": "over",
    "price": 1.87,
    "book": "pointsbetau",
-   "edge": 0.0615,
+   "edge": 0.0697,
    "tier": "A"
   },
   "PRA": {
    "line": 33.5,
-   "p_over": 0.558,
-   "p_under": 0.442,
+   "p_over": 0.566,
+   "p_under": 0.434,
    "fair_over": 0.5,
    "fair_under": 0.5,
    "price_over": 1.87,
@@ -293,8 +293,8 @@
    "side": "over",
    "price": 1.87,
    "book": "pointsbetau",
-   "edge": 0.0581,
-   "tier": "B"
+   "edge": 0.0659,
+   "tier": "A"
   },
   "3PM": {
    "line": 1.5,
@@ -312,8 +312,8 @@
   },
   "RA": {
    "line": 10.5,
-   "p_over": 0.45,
-   "p_under": 0.55,
+   "p_over": 0.473,
+   "p_under": 0.527,
    "fair_over": 0.49,
    "fair_under": 0.51,
    "price_over": 1.87,
@@ -321,8 +321,8 @@
    "side": "under",
    "price": 1.8,
    "book": "pointsbetau",
-   "edge": 0.0405,
-   "tier": "B"
+   "edge": 0.0178,
+   "tier": null
   },
   "AST": {
    "line": 3.5,
