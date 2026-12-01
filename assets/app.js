@@ -2020,6 +2020,9 @@ const CHECK_WORDS = { night: "the 7pm Sydney pass", retry: "the late-evening ret
   starters: "the look once the starters are named",
   news: "a look on new lines after team news" };
 function noDropYet(tips) {
+  // chosen, and held until it has been checked (owner, 1 Dec 2026)
+  if (tips?.checking) return "Tonight's Drop has been chosen and is being checked before it goes up. "
+    + "One Drop a day: we would rather be right than early.";
   const n = tips?.next_check;
   const when = n ? `${CHECK_WORDS[n.kind] || "the next run"}, ${whenAEDT(n.at)}` : null;
   return `No Drop yet. Nothing has cleared the bar${when ? `; the next check is ${when}` : " at today's checks"}. `
