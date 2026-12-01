@@ -284,31 +284,17 @@
   },
   "AST": {
    "line": 2.5,
-   "p_over": 0.51,
-   "p_under": 0.49,
-   "fair_over": 0.38,
-   "fair_under": 0.62,
-   "price_over": 2.45,
-   "price_under": 1.5,
-   "side": "over",
    "price": 2.45,
    "book": "sportsbet",
-   "edge": 0.1301,
-   "tier": "A"
+   "price_over": 2.45,
+   "price_under": 1.5
   },
   "PA": {
    "line": 14.5,
-   "p_over": 0.579,
-   "p_under": 0.421,
-   "fair_over": 0.476,
-   "fair_under": 0.524,
-   "price_over": 1.93,
-   "price_under": 1.75,
-   "side": "over",
    "price": 1.93,
    "book": "unibet",
-   "edge": 0.1034,
-   "tier": "A"
+   "price_over": 1.93,
+   "price_under": 1.75
   },
   "PTS": {
    "line": 11.5,
@@ -326,17 +312,10 @@
   },
   "3PM": {
    "line": 1.5,
-   "p_over": 0.449,
-   "p_under": 0.551,
-   "fair_over": 0.432,
-   "fair_under": 0.568,
-   "price_over": 2.2,
-   "price_under": 1.67,
-   "side": "over",
    "price": 2.2,
    "book": "pointsbetau",
-   "edge": 0.0172,
-   "tier": null
+   "price_over": 2.2,
+   "price_under": 1.67
   }
  },
  "lines_us": {
@@ -3925,13 +3904,26 @@
    "phase": "regular"
   }
  ],
- "with_without_tonight": [
-  {
-   "star": "Evan Mobley",
-   "n_without": 6,
-   "PTS": -1.0,
-   "REB": 0.2,
-   "AST": -1.0
+ "hits": {
+  "PTS": {
+   "line": 11.5,
+   "over": 2,
+   "n": 5
+  },
+  "REB": {
+   "line": 4.5,
+   "over": 2,
+   "n": 5
+  },
+  "AST": {
+   "line": 2.5,
+   "over": 2,
+   "n": 5
+  },
+  "3PM": {
+   "line": 1.5,
+   "over": 4,
+   "n": 5
   }
  ],
  "opp": "Indiana"

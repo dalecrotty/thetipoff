@@ -242,17 +242,10 @@
   },
   "AST": {
    "line": 3.5,
-   "p_over": 0.39,
-   "p_under": 0.61,
-   "fair_over": 0.433,
-   "fair_under": 0.567,
-   "price_over": 2.15,
-   "price_under": 1.64,
-   "side": "under",
    "price": 1.64,
    "book": "sportsbet",
-   "edge": 0.0428,
-   "tier": "B"
+   "price_over": 2.15,
+   "price_under": 1.64
   },
   "3PM": {
    "line": 1.5,
@@ -265,78 +258,43 @@
    "side": "under",
    "price": 2.0,
    "book": "unibet",
-   "edge": 0.0407,
-   "tier": "B"
+   "price_over": 1.7,
+   "price_under": 2.0
   },
   "RA": {
    "line": 9.5,
-   "p_over": 0.452,
-   "p_under": 0.548,
-   "fair_over": 0.479,
-   "fair_under": 0.521,
-   "price_over": 1.96,
-   "price_under": 1.8,
-   "side": "under",
    "price": 1.8,
    "book": "sportsbet",
-   "edge": 0.0271,
-   "tier": null
+   "price_over": 1.96,
+   "price_under": 1.8
   },
   "PTS": {
    "line": 21.5,
-   "p_over": 0.504,
-   "p_under": 0.496,
-   "fair_over": 0.478,
-   "fair_under": 0.522,
-   "price_over": 2.0,
-   "price_under": 1.83,
-   "side": "over",
    "price": 2.0,
    "book": "pointsbetau",
-   "edge": 0.0264,
-   "tier": null
+   "price_over": 2.0,
+   "price_under": 1.83
   },
   "PRA": {
    "line": 29.5,
-   "p_over": 0.547,
-   "p_under": 0.453,
-   "fair_over": 0.544,
-   "fair_under": 0.456,
-   "price_over": 1.72,
-   "price_under": 2.05,
-   "side": "over",
    "price": 1.72,
    "book": "neds",
-   "edge": 0.0027,
-   "tier": null
+   "price_over": 1.72,
+   "price_under": 2.05
   },
   "PR": {
    "line": 28.5,
-   "p_over": 0.45,
-   "p_under": 0.55,
-   "fair_over": 0.47,
-   "fair_under": 0.53,
-   "price_over": 1.95,
-   "price_under": 1.73,
-   "side": "under",
    "price": 1.73,
    "book": "unibet",
-   "edge": 0.0201,
-   "tier": null
+   "price_over": 1.95,
+   "price_under": 1.73
   },
   "PA": {
    "line": 24.5,
-   "p_over": 0.513,
-   "p_under": 0.487,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.87,
-   "price_under": 1.87,
-   "side": "over",
    "price": 1.87,
    "book": "pointsbetau",
-   "edge": 0.013,
-   "tier": null
+   "price_over": 1.87,
+   "price_under": 1.87
   }
  },
  "lines_us": {
@@ -4443,6 +4401,27 @@
    "phase": "regular"
   }
  ],
- "with_without_tonight": [],
- "opp": "Cleveland"
+ "hits": {
+  "PTS": {
+   "line": 21.5,
+   "over": 1,
+   "n": 5
+  },
+  "REB": {
+   "line": 5.5,
+   "over": 3,
+   "n": 5
+  },
+  "AST": {
+   "line": 3.5,
+   "over": 2,
+   "n": 5
+  },
+  "3PM": {
+   "line": 1.5,
+   "over": 3,
+   "n": 5
+  }
+ },
+ "members": "https://thedropcoverage.com/api.html#members"
 }
