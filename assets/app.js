@@ -1938,6 +1938,13 @@ function auDay(isoDate) {
 const sideWord = s => s === "over" ? "Over" : "Under";
 const sideGlyph = s => s === "over" ? "▲O" : "▼U";
 
+/* The Drop's edge as it is chosen: our chance weighed 70/30 with the
+   market's, less the market's (owner, 5 Dec 2026; products.bet.tip.SHRINK).
+   The raw edge where the fair chance is missing. */
+function dropValue(t) {
+  if (t.model_prob == null || t.fair_prob == null) return t.edge;
+  return 0.7 * t.model_prob + 0.3 * t.fair_prob - t.fair_prob;
+}
 function tipBet(t) {
   return `${t.market_label} ${sideWord(t.side)} <b>${fmt(t.line)}</b> @ `
     + `<b>${odds(t.price)}</b>, ${t.book_label}`;
@@ -1965,7 +1972,7 @@ async function initTip() {
       <div class="figs">
         <div class="fig"><div class="k">Our projection</div><div class="v ours ${sideCls(t.side)}">${fmt(t.model_proj)}</div></div>
         <div class="fig"><div class="k">Book line</div><div class="v">${fmt(t.line)}</div></div>
-        <div class="fig"><div class="k">Edge ${sideGlyph(t.side)}</div><div class="v ${t.side}">${pct(t.edge)}</div></div>
+        <div class="fig"><div class="k">Edge ${sideGlyph(t.side)}</div><div class="v ${t.side}">${pct(dropValue(t))}</div></div>
       </div>
       <div class="foot">Posted ${t.posted_at ? whenAEDT(t.posted_at) : ""}${t.au_book ? "" : " · US line: no Australian book priced this player"}${closed ? " · " + closed : ""}${res}</div>
     </div>`;
