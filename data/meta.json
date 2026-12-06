@@ -3,7 +3,10 @@
  "computed_at": "2026-12-05T22:41+00:00",
  "build": "recalc",
  "model_version": "engine-v1.30-ot+rolefix+play+injstatus+rotation+wwusage2+wwast+wwrebteam+wwnew05+season04+topshrink+open15+openpack+ownstart+seen+dfsspread+ctx+depth+dvp5fade120+dvpnoprevpo+b2brate2+rookie1+pre50+pts093+ptssplit+fade95+sigma_v3+ptsbias1+mintilt1+scoring_v1",
- "status": "ok",
+ "status": "stale",
  "last_ok_at": "2026-12-05T22:41+00:00",
- "lines_region": "au"
+ "lines_region": "au",
+ "stale_since": "2026-12-06T00:12+00:00",
+ "stale_job": "recalc",
+ "stale_reason": "CheckViolation: new row for relation \"projection_runs\" violates check constraint \"projection_runs_trigger_check\"\nDETAIL:  Failing row contains (1026, 2026-12-05, 2026-12-06 00:12:09.341524+00, droploo"
 }
