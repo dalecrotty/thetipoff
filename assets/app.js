@@ -2496,18 +2496,19 @@ async function initTeam() {
       return `<tr>
         <td class="s">${auDay(r.date)}${r.post ? ' <span class="dim">po</span>' : ""}${r.cup ? ' <span class="dim">cup</span>' : ""}</td>
         <td class="s">${r.home ? "v" : "@"} <a href="${teamHref(r.opp)}">${teamBadge(r.opp)}</a></td>
-        <td class="num ${m > 0 ? "pos" : "neg"}">${m > 0 ? "W" : "L"} <span class="dim">${r.pts}–${r.opp_pts}</span></td>
+        <td class="num ${m > 0 ? "pos" : "neg"}">${m > 0 ? "W" : "L"}</td>
+        <td class="num">${r.pts}–${r.opp_pts}</td>
         <td class="num">${r.spread == null ? "—" : (r.spread > 0 ? "+" : "") + fmt(r.spread)}</td>
         <td class="num ${c == null ? "dim" : c > 0 ? "pos" : c < 0 ? "neg" : ""}">${c == null ? "—" : c > 0 ? "✓" : c < 0 ? "✗" : "push"}</td>
         <td class="num">${r.total == null ? "—" : fmt(r.total)} <span class="dim">${t}</span></td>
         <td class="num ${r.total == null ? "dim" : t > r.total ? "pos" : t < r.total ? "neg" : ""}">${r.total == null ? "—" : t > r.total ? "O" : t < r.total ? "U" : "push"}</td>
         <td class="num dim opt">${r.rest == null ? "—" : r.rest}</td>
         <td class="s sm">${r.absent.map(esc).join(", ")}</td></tr>`; }).join("")
-      : `<tr><td colspan="9" class="empty">No games match.</td></tr>`;
+      : `<tr><td colspan="10" class="empty">No games match.</td></tr>`;
     const CAP = 25, trs = $$("#glog tbody tr");
     if (trs.length > CAP && !showAll) {
       trs.slice(CAP).forEach(t => t.hidden = true);
-      $("#glog tbody").insertAdjacentHTML("beforeend", `<tr class="moreRow"><td colspan="9" class="s"><a href="#" id="glogAll">Show all ${trs.length} games →</a></td></tr>`);
+      $("#glog tbody").insertAdjacentHTML("beforeend", `<tr class="moreRow"><td colspan="10" class="s"><a href="#" id="glogAll">Show all ${trs.length} games →</a></td></tr>`);
       $("#glogAll").onclick = e => { e.preventDefault(); showAll = true; render(); };
     }
   };
