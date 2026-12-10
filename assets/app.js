@@ -2951,3 +2951,17 @@ addEventListener("DOMContentLoaded", () => {
     for (const m of ms) for (const n of m.addedNodes) if (n.nodeType === 1 || n.nodeType === 3) regionPass(n);
   }).observe(document.body, { childList: true, subtree: true });
 })();
+
+/* phone: the menu scrolls sideways, so bring the page you're on into view */
+addEventListener("DOMContentLoaded", () => {
+  const nav = $("nav.site"), on = nav?.querySelector("a.on");
+  if (!nav || !on || nav.scrollWidth <= nav.clientWidth) return;
+  nav.scrollLeft = Math.max(0, on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2);
+});
+/* ... and drop the right-hand fade once it is scrolled to the end */
+addEventListener("DOMContentLoaded", () => {
+  const nav = $("nav.site");
+  if (!nav) return;
+  const end = () => nav.classList.toggle("end", nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
+  nav.addEventListener("scroll", end, { passive: true }); end();
+});
