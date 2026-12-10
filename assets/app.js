@@ -325,6 +325,18 @@ const pLink = (id, name) => {
    members' columns show as locked. */
 const DATA_API = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data";
 window.DATA_LOCKED = false;
+// the paywall before 1 January (owner, 10 Dec 2026): ?preview=gate on any
+// page shows the site as it will be with the gate on, for this tab;
+// ?preview=off ends it. It only ever locks more.
+const PREVIEW_GATE = (() => {
+  try {
+    const q = new URLSearchParams(location.search).get("preview");
+    if (q === "gate") sessionStorage.setItem("dc.preview", "gate");
+    if (q === "off") sessionStorage.removeItem("dc.preview");
+    return sessionStorage.getItem("dc.preview") === "gate";
+  } catch { return false; }
+})();
+const PREVIEW_Q = PREVIEW_GATE ? "&preview=gate" : "";
 
 /* ---------- sign-in (Supabase Auth) ----------
    A magic link by email, through Supabase Auth's own endpoints (no
@@ -334,7 +346,9 @@ window.DATA_LOCKED = false;
    out. The members' data and the billing function take the access token. */
 const AUTH = "https://gpupsgkyyldqyfemtjml.supabase.co/auth/v1";
 const BILLING = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/billing";
-const TOK = { access: "dc.member_token", refresh: "dc.member_refresh", exp: "dc.member_exp" };
+const TOK = { access: "dc.member_token", refresh: "dc.member_refresh", exp: "dc.member_exp", since: "dc.member_since" };
+// a sign-in lasts 90 days, then the email link again (owner, 10 Dec 2026)
+const SESSION_DAYS = 90;
 const ls = {
   get: k => { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
@@ -346,6 +360,7 @@ function keepSession(d) {
   ls.set(TOK.access, d.access_token);
   if (d.refresh_token) ls.set(TOK.refresh, d.refresh_token);
   ls.set(TOK.exp, String(Math.floor(Date.now() / 1000) + Number(d.expires_in || 3600)));
+  if (!ls.get(TOK.since)) ls.set(TOK.since, String(Math.floor(Date.now() / 1000)));
   return true;
 }
 function signOutLocal() { Object.values(TOK).forEach(ls.del); }
@@ -354,6 +369,8 @@ function signOutLocal() { Object.values(TOK).forEach(ls.del); }
 async function freshMemberToken() {
   const tok = memberToken();
   if (!tok) return "";
+  const since = Number(ls.get(TOK.since));
+  if (since && Date.now() / 1000 - since > SESSION_DAYS * 86400) { signOutLocal(); return ""; }
   if (Number(ls.get(TOK.exp)) - Date.now() / 1000 > 120) return tok;
   const refresh = ls.get(TOK.refresh);
   if (!refresh) { signOutLocal(); return ""; }
@@ -373,7 +390,7 @@ async function loadData(name) {
   let full = null;
   try {
     const tok = await freshMemberToken();
-    const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}`, {
+    const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}${PREVIEW_Q}`, {
       headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
     if (r.ok) full = await r.json();
     else if (r.status === 401 || r.status === 403) { window.DATA_LOCKED = true; membersNote(); }
@@ -1139,6 +1156,7 @@ async function initPlayer() {
   if (!cur) { const st = $("#pstatic"); if (st) st.hidden = false; return; }   // no hub: the page's own tables stand
   wirePlayerSearch(idx, cur.player_id);
   const pid = cur.player_id;
+  if (!(await meterTake(`p${pid}`))) return;
   const h = await loadData(`hub/${pid}`);
   const st = $("#pstatic");
   if (st) st.hidden = true;          // the page draws its own from here
@@ -1441,6 +1459,7 @@ async function initPlayer() {
 /* ---------- with & without page (in/out lineup explorer) ---------- */
 async function initWow() {
   await renderFreshness();
+  await gateState();
   const S = ["PTS", "REB", "AST", "3PM", "FGM", "FGA", "3PA", "STL", "BLK", "TOV"];
   const index = await loadJSON("data/teams/index.json");
   const teamSel = $("#wTeam"), playerSel = $("#wPlayer"), seasonSel = $("#wSeason");
@@ -1580,6 +1599,7 @@ async function initWow() {
   };
 
   const render = () => {
+    if (focal && !meterTakeNow(`w${focal}`)) return;
     const all = windowGames().filter(focalLine);
     const sel = matching();
     const selSet = new Set(sel);
@@ -2633,7 +2653,7 @@ function signupBox(where) {
       <button class="su-btn" type="submit">Sign up</button>
     </form>
     <p class="su-msg" role="status"></p>
-    <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a></p>`;
+    <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a> · <a href="/pricing">Membership prices</a></p>`;
   const form = el.querySelector("form"), msg = el.querySelector(".su-msg"), btn = el.querySelector(".su-btn");
   if (signedUp()) { form.hidden = true; msg.textContent = ON_LIST; msg.className = "su-msg ok"; }
   let busy = false;
@@ -2729,7 +2749,7 @@ function membersNote() {
     el.id = "membersNote"; el.className = "promo members-note"; el.setAttribute("aria-label", "Members");
     el.innerHTML = `<div class="promo-in"><b class="promo-tag">Members</b>
       <span class="promo-copy">Predictions, chances and edges are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, hit rates, game trends and the track record stay free.</span>
-      <a class="promo-cta" href="/account">${signed ? "Join" : "Join or sign in"}</a></div>`;
+      <a class="promo-cta" href="/pricing">${signed ? "Join" : "See membership"}</a></div>`;
     el.querySelector(".promo-cta").addEventListener("click", () => window.dcEvent?.("members_note_click", { source_page: location.pathname }));
     ($("#promo") || head).after(el);
   };
@@ -2786,8 +2806,9 @@ async function initAccount() {
   }
   const q = new URLSearchParams(location.search);
   const back = q.get("checkout");
+  const intent = takeIntent();
 
-  if (!memberToken()) return drawSignIn(box);
+  if (!memberToken()) return drawSignIn(box, intent);
   box.innerHTML = `<div class="acct-box"><p>Loading your membership…</p></div>`;
   let r = await billing("me");
   if (r.status === 401) return drawSignIn(box);
@@ -2800,13 +2821,25 @@ async function initAccount() {
     box.innerHTML = `<div class="acct-box"><p class="msg err">We couldn't load your membership. Try again in a minute.</p></div>`;
     return;
   }
+  if (intent && !r.d.member && r.d.open !== false && back !== "cancelled") {
+    ls.del(INTENT);
+    box.innerHTML = `<div class="acct-box"><p>Taking you to checkout…</p></div>`;
+    const attempt = (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "");
+    window.dcEvent?.("begin_checkout", { plan: intent.plan, currency: intent.cur.toUpperCase() });
+    const c = await billing("checkout", { plan: intent.plan, currency: intent.cur, attempt,
+      ...(intent.code ? { code: intent.code } : {}) });
+    if (c.ok && c.d.url) { location.assign(c.d.url); return; }
+    box.dataset.fail = c.d?.error ? String(c.d.error) : "That didn't go through. Try again in a minute.";
+  }
+  if (intent && back === "cancelled") ls.del(INTENT);
   drawMember(box, r.d, back);
 }
 
-function drawSignIn(box) {
+function drawSignIn(box, intent) {
+  const what = intent ? (intent.plan === "season" ? "the season pass" : "the monthly plan") : null;
   box.innerHTML = `<div class="acct-box">
-    <h2>Sign in</h2>
-    <p>We'll email you a link. No password.</p>
+    <h2>${what ? "First, your email" : "Sign in"}</h2>
+    <p>${what ? `We'll email you a link; it signs you in and takes you to checkout for ${what}. No password.` : "We'll email you a link. No password."}</p>
     <form novalidate><label class="vh" for="acctEmail">Email address</label>
       <input id="acctEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
       <button type="submit">Email me a link</button></form>
@@ -2863,7 +2896,7 @@ function drawMember(box, me, back) {
       ${closed ? `<p class="note">Memberships open on 1 January 2027. Everything on the site is free until then.</p>` : ""}
       <div class="plans">
         <div class="plan"><h3>Season pass</h3><div class="price">${seasonPrice}</div>
-          <div class="what">Until 30 June 2027, after the 2027 Finals. Pay once; doesn't renew.${me.early_bird ? " Your early-bird price is applied at checkout." : ""}</div>
+          <div class="what">Until 15 June 2027, after the 2027 Finals. Pay once; doesn't renew.${me.early_bird ? " Your early-bird price is applied at checkout." : ""}</div>
           <button type="button" data-plan="season"${closed ? " disabled" : ""}>Join for the season</button></div>
         <div class="plan"><h3>Monthly</h3><div class="price">${p.monthly}</div>
           <div class="what">Every month until you cancel. Cancel any time.</div>
@@ -2873,6 +2906,7 @@ function drawMember(box, me, back) {
   }
   box.innerHTML = notes.join("") + `<div class="acct-box">${who}${body}<p class="msg" role="status"></p></div>`;
   const msg = box.querySelector(".msg");
+  if (box.dataset.fail) { msg.textContent = box.dataset.fail; msg.className = "msg err"; delete box.dataset.fail; }
   const fail = t => { msg.textContent = t; msg.className = "msg err"; };
   box.addEventListener("click", async ev => {
     const b = ev.target.closest("button");
@@ -2893,7 +2927,8 @@ function drawMember(box, me, back) {
         // one attempt id per click: a retried request reuses Stripe's session
         const attempt = (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "");
         window.dcEvent?.("begin_checkout", { plan: b.dataset.plan, currency: cur });
-        r = await billing("checkout", { plan: b.dataset.plan, currency: cur.toLowerCase(), attempt });
+        const code = b.dataset.plan === "season" ? keptCode() : "";
+        r = await billing("checkout", { plan: b.dataset.plan, currency: cur.toLowerCase(), attempt, ...(code ? { code } : {}) });
       }
       if (r?.ok && r.d.url) { location.assign(r.d.url); return; }
       if (r?.status === 401) return drawSignIn(box);
@@ -2965,3 +3000,172 @@ addEventListener("DOMContentLoaded", () => {
   const end = () => nav.classList.toggle("end", nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4);
   nav.addEventListener("scroll", end, { passive: true }); end();
 });
+
+
+/* ---------- the meter (owner, 10 Dec 2026) ----------
+   Player pages and With/Without are metered per browser once the gate is
+   on: 3 lookups a day (Sydney's day), 10 after leaving an email, unlimited
+   for members. A lookup is one player; looking at him again the same day
+   is free. Search engines and AI crawlers get the full page, which the
+   paywall markup on these pages declares (pages.apply_paywall_ld). */
+const METER = { free: 3, email: 10, key: "dc.meter", email_key: "dc.meter_email" };
+const BOT_UA = /bot|crawl|spider|slurp|google-extended|googleother|gptbot|chatgpt|claude|perplexity|anthropic|applebot|bingpreview|duckduck|yandex|baidu|facebookexternalhit|lighthouse|headlesschrome\/.*\bbot/i;
+let GATE_P = null, GATE_V = null;
+function gateState() {
+  if (!GATE_P) GATE_P = (async () => {
+    try {
+      const tok = await freshMemberToken();
+      const r = await fetch(`${DATA_API}?name=gate${PREVIEW_Q}`, {
+        headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
+      GATE_V = r.ok ? await r.json() : { gate: PREVIEW_GATE, member: false };
+    } catch { GATE_V = { gate: PREVIEW_GATE, member: false }; }
+    return GATE_V;
+  })();
+  return GATE_P;
+}
+const meterDay = () => new Date().toLocaleDateString("en-CA", { timeZone: "Australia/Sydney" });
+const meterLimit = () => (ls.get(METER.email_key) || /(?:^|;\s*)dc_meter_email=1/.test(document.cookie)) ? METER.email : METER.free;
+function meterRead() {
+  try {
+    const m = JSON.parse(ls.get(METER.key) || "{}");
+    if (m.day === meterDay() && Array.isArray(m.seen)) return m;
+  } catch { /* a fresh day */ }
+  return { day: meterDay(), seen: [] };
+}
+// true when this lookup may be shown (and counts it); false shows the box
+function meterTakeNow(key) {
+  if (BOT_UA.test(navigator.userAgent || "")) return true;
+  const g = GATE_V;
+  if (!g || !g.gate || g.member) return true;
+  const m = meterRead();
+  if (m.seen.includes(key)) { meterNote(meterLimit() - m.seen.length); return true; }
+  if (m.seen.length >= meterLimit()) { meterBox(); return false; }
+  m.seen.push(key);
+  ls.set(METER.key, JSON.stringify(m));
+  meterNote(meterLimit() - m.seen.length);
+  return true;
+}
+async function meterTake(key) { await gateState(); return meterTakeNow(key); }
+
+function meterNote(left) {
+  const main = $("main.metered");
+  if (!main) return;
+  let el = $("#meterLeft");
+  if (!el) { el = document.createElement("p"); el.id = "meterLeft"; el.className = "meterleft"; main.prepend(el); }
+  el.innerHTML = `${left === 0 ? "That was your last free lookup today" : `${left} free lookup${left === 1 ? "" : "s"} left today`}. <a href="/pricing">Members: unlimited.</a>`;
+}
+
+function meterBox() {
+  const main = $("main.metered");
+  if (!main || $("#meterBox")) return;
+  const emailed = !!ls.get(METER.email_key);
+  const box = document.createElement("section");
+  box.id = "meterBox"; box.className = "meterbox";
+  box.innerHTML = `<p class="kicker">Today's free lookups are used</p>
+    <h2>Come back tomorrow, or…</h2>
+    <p>You've looked up ${meterLimit()} players today, the free limit for player pages and With/Without.</p>
+    ${emailed ? "" : `<form class="mb-form" novalidate>
+      <label for="mbEmail"><b>Get 10 lookups a day</b>: leave your email. No login, no password.</label>
+      <div class="mb-row"><input id="mbEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit">Get 10 a day</button></div>
+      <p class="sub">You'll get the Monday email (one a week, unsubscribe in one click) and the early-bird offer.</p>
+      <p class="mb-msg" aria-live="polite"></p></form>`}
+    <p><a class="mb-cta" href="/pricing">Become a member: unlimited lookups and every prediction</a></p>
+    <p class="sub">The Drop, the track record and one full game a day stay free for everyone.</p>`;
+  main.classList.add("metered-out");
+  main.prepend(box);
+  $("#meterLeft")?.remove();
+  window.dcEvent?.("meter_limit", { source_page: location.pathname, limit: meterLimit() });
+  const form = box.querySelector(".mb-form");
+  if (!form) return;
+  form.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const email = form.querySelector("#mbEmail").value.trim();
+    const msg = form.querySelector(".mb-msg"), btn = form.querySelector("button");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.textContent = "That email address doesn't look right."; return; }
+    btn.disabled = true; btn.textContent = "One moment…";
+    try {
+      const r = await fetch(SIGNUP.url, { method: "POST",
+        headers: { "Content-Type": "application/json", "Authorization": `Bearer ${SIGNUP.key}` },
+        body: JSON.stringify({ email, page: `${location.pathname}#meter`, website: "",
+          country: (document.cookie.match(/(?:^|;\s*)dc_country=([A-Z]{2})/) || [])[1] || null }) });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.ok) {
+        ls.set(METER.email_key, "1");
+        document.cookie = `dc_meter_email=1; Max-Age=${400 * 86400}; Path=/; SameSite=Lax; Secure`;
+        try { localStorage.setItem("dc.signed_up", "1"); } catch {}
+        window.dcEvent?.("sign_up", { method: "email", source_page: location.pathname, form_location: "meter" });
+        location.reload();
+        return;
+      }
+      msg.textContent = d.error || "That didn't go through. Try again in a minute.";
+    } catch { msg.textContent = "That didn't go through. Try again in a minute."; }
+    btn.disabled = false; btn.textContent = "Get 10 a day";
+  });
+}
+
+/* ---------- /pricing (owner, 10 Dec 2026) ----------
+   The currency follows the country (Australia AUD, everyone else USD; the
+   dc_country cookie, else the region), with a switch. A plan button goes
+   to /account, which signs the buyer in by email link if need be and then
+   sends them straight to Stripe Checkout with the plan, currency and any
+   early-bird code (kept in this browser for the hour the link lasts). */
+const INTENT = "dc.intent", CODE = "dc.code";
+const CODE_RE = /^EARLY-[A-Z2-9]{6}$/;
+function pricingCurrency() {
+  const c = (document.cookie.match(/(?:^|;\s*)dc_country=([A-Z]{2})/) || [])[1];
+  if (c) return c === "AU" ? "AUD" : "USD";
+  return US ? "USD" : "AUD";
+}
+function keptCode() {
+  const q = (new URLSearchParams(location.search).get("code") || "").trim().toUpperCase();
+  if (CODE_RE.test(q)) { ls.set(CODE, q); return q; }
+  const k = ls.get(CODE);
+  return CODE_RE.test(k) ? k : "";
+}
+function initPricing() {
+  let cur = pricingCurrency();
+  const code = keptCode();
+  const other = c => c === "AUD" ? "USD" : "AUD";
+  const draw = () => {
+    const p = PLAN_PRICES[cur], o = PLAN_PRICES[other(cur)];
+    const set = (k, v) => $$(`[data-p="${k}"]`).forEach(el => { el.textContent = v; });
+    set("monthly", p.monthly); set("monthly-alt", o.monthly);
+    set("season", p.season); set("season-alt", o.season);
+    set("early", p.early); set("early-alt", o.early);
+    $$(".curswitch button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.cur === cur)));
+    $$(".pbtn").forEach(a => {
+      const q = new URLSearchParams({ plan: a.dataset.plan, cur: cur.toLowerCase() });
+      if (code && a.dataset.plan === "season") q.set("code", code);
+      a.href = `/account?${q}`;
+    });
+  };
+  $$(".curswitch button").forEach(b => b.addEventListener("click", () => { cur = b.dataset.cur; draw(); }));
+  const eb = $("#earlyBird");
+  if (eb && (code || new URLSearchParams(location.search).has("early"))) {
+    eb.hidden = false;
+    if (code) $("#ebCode").innerHTML = ` Your code: <b class="mono">${esc(code)}</b>, applied at checkout.`;
+  }
+  $$(".pbtn").forEach(a => a.addEventListener("click", () =>
+    window.dcEvent?.("select_plan", { plan: a.dataset.plan, currency: cur })));
+  draw();
+}
+addEventListener("DOMContentLoaded", () => { if (document.body.dataset.page === "pricing") initPricing(); });
+
+// the plan chosen on /pricing, kept while the buyer signs in
+function takeIntent() {
+  const q = new URLSearchParams(location.search);
+  const plan = q.get("plan");
+  if (plan === "monthly" || plan === "season") {
+    const cur = q.get("cur") === "usd" ? "usd" : q.get("cur") === "aud" ? "aud" : pricingCurrency().toLowerCase();
+    const code = (q.get("code") || "").toUpperCase();
+    ls.set(INTENT, JSON.stringify({ plan, cur, code: CODE_RE.test(code) ? code : "", at: Date.now() }));
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
+  try {
+    const i = JSON.parse(ls.get(INTENT) || "null");
+    if (i && Date.now() - i.at < 2 * 3600 * 1000) return i;
+  } catch { /* none */ }
+  ls.del(INTENT);
+  return null;
+}

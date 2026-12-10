@@ -915,3 +915,59 @@ td .ov { color: var(--over-ink); } td .un { color: var(--under-ink); }
   nav.site a { padding: 10px 8px; }
   nav.site.end { mask-image: none; }
 }
+
+/* the meter (owner, 10 Dec 2026): player pages and With/Without once the
+   gate is on; app.js meterBox / meterNote */
+main.metered-out > :not(#meterBox) { display: none !important; }
+.meterleft { margin: 0 0 12px; padding: 6px 10px; font: 500 13px var(--mono); color: var(--sub);
+  border-left: 3px solid var(--court-red); background: var(--tint); }
+.meterleft a { color: var(--ink); }
+.meterbox { border: 2px solid var(--rule); background: var(--panel); padding: 20px; margin: 8px 0 24px; max-width: 640px; }
+.meterbox h2 { margin: 4px 0 10px; font: 900 30px/1.05 var(--sans); font-stretch: 75%; text-transform: uppercase; }
+.meterbox .mb-form { margin: 16px 0; padding: 14px; background: var(--tint); }
+.meterbox .mb-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.meterbox input[type=email] { flex: 1 1 200px; min-width: 0; padding: 10px; font: 400 16px var(--sans);
+  background: var(--surface); color: var(--ink); border: 2px solid var(--rule); border-radius: 0; }
+.meterbox button { padding: 10px 16px; font: 700 15px var(--sans); background: var(--ink); color: var(--on-ink);
+  border: 0; border-radius: 0; cursor: pointer; }
+.meterbox .mb-msg:empty { display: none; }
+.meterbox .mb-msg { color: var(--red-text); margin: 8px 0 0; }
+.meterbox .mb-cta { display: inline-block; padding: 12px 16px; background: var(--court-red); color: var(--cream);
+  font: 700 15px var(--sans); text-decoration: none; }
+
+/* /pricing (owner, 10 Dec 2026): phone first */
+main.pricing { max-width: 880px; }
+main.pricing h1 { max-width: 22ch; }
+.curswitch { display: inline-flex; border: 2px solid var(--rule); margin: 4px 0 14px; }
+.curswitch button { padding: 8px 14px; font: 600 14px var(--sans); background: transparent; color: var(--ink);
+  border: 0; border-radius: 0; cursor: pointer; }
+.curswitch button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+.earlybird { border-left: 4px solid var(--court-red); background: var(--red-soft); padding: 10px 14px; margin: 0 0 16px; }
+.earlybird .mono { font-family: var(--mono); letter-spacing: .04em; }
+.pcards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 28px; }
+.pcard { position: relative; border: 2px solid var(--rule); background: var(--surface); padding: 20px 18px 18px;
+  display: flex; flex-direction: column; }
+.pcard.best { border-color: var(--court-red); box-shadow: inset 0 0 0 1px var(--court-red); }
+.pcard h2 { margin: 0 0 6px; font: 900 26px/1 var(--sans); font-stretch: 75%; text-transform: uppercase; }
+.pcard .pprice { margin: 6px 0; }
+.pcard .pprice b { font: 900 40px/1.05 var(--sans); font-stretch: 80%; }
+.pcard .pprice .alt { color: var(--sub); font-size: 14px; }
+.pcard p { margin: 4px 0 14px; }
+.pcard .badge { position: absolute; top: -12px; right: 14px; background: var(--court-red); color: var(--cream);
+  font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 6px 8px; }
+.pbtn { margin-top: auto; display: block; text-align: center; padding: 13px 16px; background: var(--ink); color: var(--on-ink);
+  font: 700 16px var(--sans); text-decoration: none; }
+.pcard.best .pbtn { background: var(--court-red); color: var(--cream); }
+.pbtn:focus-visible { outline: 2px solid var(--red-text); outline-offset: 2px; }
+.ph2 { margin: 8px 0 10px; font: 900 22px/1.1 var(--sans); font-stretch: 75%; text-transform: uppercase; }
+table.ptable { width: 100%; min-width: 0; table-layout: fixed; }
+table.ptable th.s, table.ptable td.s { width: 52%; white-space: normal; }
+table.ptable td:not(.s), table.ptable th:not(.s) { text-align: center; white-space: normal; }
+.faq dt { font-weight: 700; margin-top: 12px; }
+.faq dd { margin: 2px 0 0; }
+.pfine { margin-top: 28px; }
+@media (max-width: 640px) {
+  .pcards { grid-template-columns: 1fr; gap: 20px; }
+  table.ptable th.s, table.ptable td.s { width: 46%; }
+  table.ptable td:not(.s), table.ptable th:not(.s) { font-size: 13px; }
+}

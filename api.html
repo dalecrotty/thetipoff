@@ -17,10 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=7d43a564">
+<link rel="stylesheet" href="assets/style.css?v=84399ed6">
 <meta name="google-site-verification" content="IVbNidC2M0lhbTdu--Wp42ezV7IYYM9X9KUvdADQcZU">
 <script src="assets/analytics.js?v=6172de6f" defer></script>
-<script src="assets/app.js?v=f07171fb" defer></script>
+<script src="assets/app.js?v=1b09b4b7" defer></script>
 <link rel="canonical" href="https://thedropcoverage.com/api">
 </head>
 <body data-page="static">
@@ -35,6 +35,7 @@
     <a href="matchups">Matchups</a>
     <a href="with-without">With/Without</a>
     <a href="track-record">Track record</a>
+    <a href="pricing">Pricing</a>
   </nav>
 </header>
 <main>
@@ -57,8 +58,6 @@
     <li><code>line</code>, <code>price</code>, <code>book</code>: the bookmaker line, its
     decimal price and the bookmaker (US market lines until Australian books price
     NBA player props)</li>
-    <li><code>l5_over</code>, <code>l10_over</code>: how often he went over this line in his
-    last 5 and last 10 games</li>
     <li><code>pos</code>, <code>pos_usual</code>: his position tonight and his usual one</li>
     <li>Rows for the free game of the day also carry every members' field below.</li>
   </ul>
@@ -105,8 +104,10 @@
   <code>games</code> (the same as the public file), <code>matchups</code>
   (what each defence gives up by position) and <code>hub/&lt;player_id&gt;</code> (the
   full player file: predictions, season and recent splits, the game log, with/without
-  tonight). Open to everyone until 1 January 2027; from then it answers a member's
-  sign-in token, and the public files keep the free columns.</p>
+  tonight; hit rates against tonight's line, <code>l5_over</code> and <code>l10_over</code>, are
+  members' fields from 10 December 2026). Open to everyone until 1 January 2027; from then it
+  answers only the website's signed-in members, and the public files keep the free columns.
+  Membership is the website: there are no members' API keys or data feeds.</p>
   <p class="sub">Fields may be added; anything removed or renamed changes
   <code>model_version</code> first. Decimal odds throughout.</p>
   </div>
