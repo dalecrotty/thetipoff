@@ -825,6 +825,12 @@ main.legal .tablewrap { margin: 6px 0 14px; }
   width: 36px; height: 36px; padding: 0; background: transparent; color: var(--ink);
   border: 2px solid var(--rule); border-radius: 0; cursor: pointer; }
 .modebtn:hover { background: var(--tint); }
+.acctbtn { flex: none; display: inline-flex; align-items: center; height: 36px; padding: 0 10px;
+  margin-right: 8px; color: var(--ink); border: 2px solid var(--rule); font: 700 13px var(--sans);
+  text-decoration: none; white-space: nowrap; }
+.acctbtn:hover, .acctbtn[aria-current="page"] { background: var(--tint); }
+.acctbtn:focus-visible { outline: 2px solid var(--red-text); outline-offset: 2px; }
+@media (max-width: 640px) { .acctbtn { height: 32px; padding: 0 8px; margin-right: 6px; font-size: 12px; } }
 .modebtn:focus-visible { outline: 2px solid var(--red-text); outline-offset: 2px; }
 .modebtn svg { display: block; width: 18px; height: 18px; }
 @media (max-width: 640px) { .modebtn { width: 32px; height: 32px; } }

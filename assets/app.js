@@ -318,7 +318,7 @@ const pLink = (id, name) => {
   return to ? `<a href="${to}">${esc(name)}</a>` : esc(name);
 };
 
-/* The members' data (api.html#members). The public file under /data
+/* The members' data (api.html#members; joining is at /account). The public file under /data
    carries the free columns; the full payload comes from the data endpoint,
    open to everyone until 1 January 2027 and then to members. If the endpoint
    is down or says members only, the page runs on the public file and the
@@ -376,7 +376,7 @@ async function loadData(name) {
     const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}`, {
       headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
     if (r.ok) full = await r.json();
-    else if (r.status === 401 || r.status === 403) window.DATA_LOCKED = true;
+    else if (r.status === 401 || r.status === 403) { window.DATA_LOCKED = true; membersNote(); }
   } catch { /* endpoint down: the public file stands */ }
   const p = await pub;
   if (full) return full;
@@ -861,7 +861,7 @@ async function initBoard() {
   if (csvBtn) {
     if (window.DATA_LOCKED) { csvBtn.textContent = "CSV: members"; csvBtn.title = "The CSV export is part of membership"; }
     csvBtn.onclick = async () => {
-      if (window.DATA_LOCKED) { location.href = "/api#members"; return; }
+      if (window.DATA_LOCKED) { location.href = "/account"; return; }
       const gd = await loadData("games").catch(() => null);
       const start = {};
       (gd?.games || []).forEach(g => { start[`${g.home} vs ${g.away}`] = g.start; });
@@ -2714,6 +2714,39 @@ function mountPromo() {
   head.after(el);
 }
 addEventListener("DOMContentLoaded", mountPromo);
+
+/* From 1 January the members' columns are locked for anyone who isn't one:
+   say so once, under the header, with the prices and a way in. */
+function membersNote() {
+  if (document.getElementById("membersNote")) return;
+  const put = () => {
+    if (document.getElementById("membersNote")) return;
+    const head = $("header.site");
+    if (!head) return;
+    const p = PLAN_PRICES[US ? "USD" : "AUD"];
+    const signed = !!memberToken();
+    const el = document.createElement("aside");
+    el.id = "membersNote"; el.className = "promo members-note"; el.setAttribute("aria-label", "Members");
+    el.innerHTML = `<div class="promo-in"><b class="promo-tag">Members</b>
+      <span class="promo-copy">Predictions, chances and edges are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, hit rates, game trends and the track record stay free.</span>
+      <a class="promo-cta" href="/account">${signed ? "Join" : "Join or sign in"}</a></div>`;
+    el.querySelector(".promo-cta").addEventListener("click", () => window.dcEvent?.("members_note_click", { source_page: location.pathname }));
+    ($("#promo") || head).after(el);
+  };
+  if (document.readyState === "loading") addEventListener("DOMContentLoaded", put); else put();
+}
+
+/* Sign in / Account in the header, beside the day/night switch */
+addEventListener("DOMContentLoaded", () => {
+  const head = $("header.site");
+  if (!head || head.querySelector(".acctbtn")) return;
+  const a = document.createElement("a");
+  a.className = "acctbtn"; a.href = "/account";
+  a.textContent = memberToken() ? "Account" : "Sign in";
+  if (document.body?.dataset.page === "account") a.setAttribute("aria-current", "page");
+  const mode = head.querySelector(".modebtn");
+  if (mode) head.insertBefore(a, mode); else head.appendChild(a);
+});
 
 
 /* ---------- account: sign in, join, manage (docs/stripe-plan.md) ----------
