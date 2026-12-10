@@ -1153,7 +1153,11 @@ async function initPlayer() {
     `<option value="${esc(label(p))}"></option>`).join("");
   const want = pinned || qid;
   const cur = idx.find(p => String(p.player_id) === want) || (pinned ? null : idx[0]);
-  if (!cur) { const st = $("#pstatic"); if (st) st.hidden = false; return; }   // no hub: the page's own tables stand
+  if (!cur) {
+    // no hub tonight: the page's own tables stand, on the same meter
+    if (pinned && !(await meterTake(`p${pinned}`))) return;
+    const st = $("#pstatic"); if (st) st.hidden = false; return;
+  }
   wirePlayerSearch(idx, cur.player_id);
   const pid = cur.player_id;
   if (!(await meterTake(`p${pid}`))) return;
