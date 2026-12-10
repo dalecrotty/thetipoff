@@ -12901,7 +12901,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 169
+   "rank": 170
   },
   {
    "player_id": 1629048,
@@ -16990,15 +16990,15 @@
    "opp": "New York",
    "game": "Charlotte vs New York",
    "stat": "PTS",
-   "line": 5.5,
-   "price": 1.74,
-   "book": "sportsbet",
-   "price_over": 1.74,
-   "price_under": 2.05,
+   "line": 6.5,
+   "price": 2.0,
+   "book": "pointsbetau",
+   "price_over": 2.0,
+   "price_under": 1.83,
    "pos": "PG",
    "pos_usual": "PG",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -24133,7 +24133,7 @@
     "book": "betright",
     "price_over": 1.62,
     "price_under": 2.25,
-    "gate_status": "failed:edge_below_tier"
+    "gate_status": "passed"
    }
   },
   {
@@ -26507,7 +26507,7 @@
     "book": "betright",
     "price_over": 1.85,
     "price_under": 1.9,
-    "gate_status": "passed"
+    "gate_status": "failed:edge_below_tier"
    }
   },
   {
@@ -33726,7 +33726,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 210
+   "rank": 209
   },
   {
    "player_id": -743,
@@ -39497,7 +39497,7 @@
    "pos": "PG",
    "pos_usual": "PG",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -49877,7 +49877,7 @@
    "pos": "PG",
    "pos_usual": "PG",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -56751,7 +56751,7 @@
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -57919,7 +57919,7 @@
    "pos": "C",
    "pos_usual": "C",
    "early": null,
-   "gate_status": "failed:edge_below_tier",
+   "gate_status": "passed",
    "us": null
   },
   {
@@ -59534,6 +59534,10 @@
   {
    "run_at": "2026-12-10T23:39+00:00",
    "trigger": "lines"
+  },
+  {
+   "run_at": "2026-12-10T23:42+00:00",
+   "trigger": "lineups"
   }
  ]
 }
