@@ -325,16 +325,56 @@ const pLink = (id, name) => {
    members' columns show as locked. */
 const DATA_API = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data";
 window.DATA_LOCKED = false;
-function memberToken() {
-  try { return localStorage.getItem("dc.member_token") || ""; } catch { return ""; }
+
+/* ---------- sign-in (Supabase Auth) ----------
+   A magic link by email, through Supabase Auth's own endpoints (no
+   library): /auth/v1/otp sends the link, which comes back to /account with
+   the session in the address's #fragment; the access token (an hour) is
+   kept in localStorage and refreshed with the refresh token before it runs
+   out. The members' data and the billing function take the access token. */
+const AUTH = "https://gpupsgkyyldqyfemtjml.supabase.co/auth/v1";
+const BILLING = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/billing";
+const TOK = { access: "dc.member_token", refresh: "dc.member_refresh", exp: "dc.member_exp" };
+const ls = {
+  get: k => { try { return localStorage.getItem(k) || ""; } catch { return ""; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
+  del: k => { try { localStorage.removeItem(k); } catch {} },
+};
+function memberToken() { return ls.get(TOK.access); }
+function keepSession(d) {
+  if (!d?.access_token) return false;
+  ls.set(TOK.access, d.access_token);
+  if (d.refresh_token) ls.set(TOK.refresh, d.refresh_token);
+  ls.set(TOK.exp, String(Math.floor(Date.now() / 1000) + Number(d.expires_in || 3600)));
+  return true;
 }
+function signOutLocal() { Object.values(TOK).forEach(ls.del); }
+// the access token, refreshed when it has under two minutes left; "" when
+// signed out or the refresh is refused
+async function freshMemberToken() {
+  const tok = memberToken();
+  if (!tok) return "";
+  if (Number(ls.get(TOK.exp)) - Date.now() / 1000 > 120) return tok;
+  const refresh = ls.get(TOK.refresh);
+  if (!refresh) { signOutLocal(); return ""; }
+  try {
+    const r = await fetch(`${AUTH}/token?grant_type=refresh_token`, { method: "POST",
+      headers: { "apikey": SIGNUP.key, "Content-Type": "application/json" },
+      body: JSON.stringify({ refresh_token: refresh }) });
+    if (r.ok && keepSession(await r.json())) return memberToken();
+    if (r.status === 400 || r.status === 401) signOutLocal();
+  } catch { /* offline: the old token stands until it's refused */ }
+  return memberToken();
+}
+
 async function loadData(name) {
   const pub = loadJSON(name.startsWith("hub/") ? `data/player_hub/${name.slice(4)}.json` : `data/${name}.json`)
     .catch(() => null);
   let full = null;
   try {
+    const tok = await freshMemberToken();
     const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}`, {
-      headers: { "Authorization": `Bearer ${memberToken() || SIGNUP.key}` } });
+      headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
     if (r.ok) full = await r.json();
     else if (r.status === 401 || r.status === 403) window.DATA_LOCKED = true;
   } catch { /* endpoint down: the public file stands */ }
@@ -2674,6 +2714,163 @@ function mountPromo() {
   head.after(el);
 }
 addEventListener("DOMContentLoaded", mountPromo);
+
+
+/* ---------- account: sign in, join, manage (docs/stripe-plan.md) ----------
+   Join sends the signed-in user to Stripe Checkout through the billing
+   function; Manage opens Stripe's Customer Portal. Prices shown here are
+   params/pricing.json's (tests/test_billing_function.py holds them). */
+const PLAN_PRICES = {
+  AUD: { monthly: "A$19.99", season: "A$79", early: "A$59" },
+  USD: { monthly: "US$14.99", season: "US$59", early: "US$45" },
+};
+async function billing(action, body) {
+  const tok = await freshMemberToken();
+  const r = await fetch(`${BILLING}?action=${action}`, {
+    method: body === undefined ? "GET" : "POST",
+    headers: { "Authorization": `Bearer ${tok}`, "apikey": SIGNUP.key, "Content-Type": "application/json" },
+    body: body === undefined ? undefined : JSON.stringify(body) });
+  const d = await r.json().catch(() => ({}));
+  if (r.status === 401) signOutLocal();
+  return { ok: r.ok, status: r.status, d };
+}
+const fmtDay = iso => new Date(iso).toLocaleDateString(US ? "en-US" : "en-AU",
+  { day: "numeric", month: "long", year: "numeric", timeZone: US ? undefined : "Australia/Sydney" });
+
+async function initAccount() {
+  const box = $("#acct");
+  if (!box) return;
+  // back from the emailed link: the session is in the #fragment
+  if (location.hash.includes("access_token=")) {
+    const h = new URLSearchParams(location.hash.slice(1));
+    keepSession({ access_token: h.get("access_token"), refresh_token: h.get("refresh_token"),
+                  expires_in: h.get("expires_in") });
+    history.replaceState(null, "", location.pathname + location.search);
+  } else if (location.hash.includes("error_description=")) {
+    const h = new URLSearchParams(location.hash.slice(1));
+    history.replaceState(null, "", location.pathname + location.search);
+    box.dataset.err = h.get("error_description") || "That sign-in link didn't work.";
+  }
+  const q = new URLSearchParams(location.search);
+  const back = q.get("checkout");
+
+  if (!memberToken()) return drawSignIn(box);
+  box.innerHTML = `<div class="acct-box"><p>Loading your membership…</p></div>`;
+  let r = await billing("me");
+  if (r.status === 401) return drawSignIn(box);
+  // just back from paying: Stripe's word can take a few seconds to arrive
+  for (let i = 0; back === "success" && r.ok && !r.d.member && i < 6; i++) {
+    await new Promise(res => setTimeout(res, 2000));
+    r = await billing("me");
+  }
+  if (!r.ok) {
+    box.innerHTML = `<div class="acct-box"><p class="msg err">We couldn't load your membership. Try again in a minute.</p></div>`;
+    return;
+  }
+  drawMember(box, r.d, back);
+}
+
+function drawSignIn(box) {
+  box.innerHTML = `<div class="acct-box">
+    <h2>Sign in</h2>
+    <p>We'll email you a link. No password.</p>
+    <form novalidate><label class="vh" for="acctEmail">Email address</label>
+      <input id="acctEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <button type="submit">Email me a link</button></form>
+    <p class="msg" role="status"></p></div>`;
+  const form = box.querySelector("form"), msg = box.querySelector(".msg"), btn = box.querySelector("button");
+  if (box.dataset.err) { msg.textContent = box.dataset.err; msg.className = "msg err"; }
+  form.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const email = box.querySelector("input").value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.textContent = "That email address doesn't look right."; msg.className = "msg err"; return;
+    }
+    btn.disabled = true; btn.textContent = "Sending…"; msg.textContent = "";
+    try {
+      const r = await fetch(`${AUTH}/otp?redirect_to=${encodeURIComponent(location.origin + "/account")}`, {
+        method: "POST", headers: { "apikey": SIGNUP.key, "Content-Type": "application/json" },
+        body: JSON.stringify({ email, create_user: true }) });
+      if (r.ok) {
+        form.hidden = true;
+        msg.textContent = `Check ${email} for your sign-in link. It works once, for an hour.`; msg.className = "msg";
+      } else {
+        msg.textContent = r.status === 429 ? "Too many links asked for. Try again in a few minutes."
+          : "That didn't go through. Try again in a minute.";
+        msg.className = "msg err";
+      }
+    } catch {
+      msg.textContent = "That didn't go through. Try again in a minute."; msg.className = "msg err";
+    } finally { btn.disabled = false; btn.textContent = "Email me a link"; }
+  });
+}
+
+function drawMember(box, me, back) {
+  const cur = US ? "USD" : "AUD", p = PLAN_PRICES[cur];
+  const notes = [];
+  if (me.test_mode) notes.push(`<p class="note"><b>Test mode.</b> Payments here go to Stripe's sandbox: use card 4242 4242 4242 4242, any future date, any CVC. Nothing is charged.</p>`);
+  if (back === "cancelled") notes.push(`<p class="note">Checkout cancelled. Nothing was charged.</p>`);
+  if (back === "success" && !me.member) notes.push(`<p class="note">Thanks. Stripe is confirming your payment; this page shows your membership as soon as it does. Refresh in a minute if it hasn't.</p>`);
+  const who = `<p>Signed in as <b>${esc(me.email || "you")}</b>. <button type="button" class="quiet" data-act="out">Sign out</button></p>`;
+  let body;
+  if (me.member) {
+    const plan = me.plan === "season" ? "Season pass" : "Monthly";
+    const end = me.current_period_end ? fmtDay(me.current_period_end) : null;
+    const when = me.plan === "season" ? (end ? `Runs to ${end}.` : "")
+      : (end ? `Renews ${end} unless you cancel.` : "");
+    body = `<h2>You're a member</h2><p><b>${plan}.</b> ${when}</p>
+      ${me.can_manage ? `<p><button type="button" data-act="portal">Manage membership</button></p>
+      <p class="sub">Cancel, change your card or download receipts on Stripe's page.</p>` : ""}`;
+  } else {
+    const closed = me.open === false;
+    const status = me.status === "past_due" ? `<p class="note">Your last payment didn't go through. Update your card under Manage membership and Stripe will try again.</p>`
+      : me.status === "cancelled" ? `<p>Your membership has ended. Join again any time.</p>` : "";
+    const seasonPrice = me.early_bird ? `${p.early}<s>${p.season}</s>` : p.season;
+    body = `<h2>Join</h2>${status}
+      ${closed ? `<p class="note">Memberships open on 1 January 2027. Everything on the site is free until then.</p>` : ""}
+      <div class="plans">
+        <div class="plan"><h3>Season pass</h3><div class="price">${seasonPrice}</div>
+          <div class="what">1 January to the end of the 2027 Finals. Pay once; doesn't renew.${me.early_bird ? " Your early-bird price is applied at checkout." : ""}</div>
+          <button type="button" data-plan="season"${closed ? " disabled" : ""}>Join for the season</button></div>
+        <div class="plan"><h3>Monthly</h3><div class="price">${p.monthly}</div>
+          <div class="what">Every month until you cancel. Cancel any time.</div>
+          <button type="button" data-plan="monthly"${closed ? " disabled" : ""}>Join monthly</button></div>
+      </div>
+      ${me.can_manage ? `<p><button type="button" class="quiet" data-act="portal">Manage membership</button></p>` : ""}`;
+  }
+  box.innerHTML = notes.join("") + `<div class="acct-box">${who}${body}<p class="msg" role="status"></p></div>`;
+  const msg = box.querySelector(".msg");
+  const fail = t => { msg.textContent = t; msg.className = "msg err"; };
+  box.addEventListener("click", async ev => {
+    const b = ev.target.closest("button");
+    if (!b || b.disabled) return;
+    if (b.dataset.act === "out") {
+      const tok = memberToken();
+      signOutLocal();
+      fetch(`${AUTH}/logout`, { method: "POST", headers: { "apikey": SIGNUP.key, "Authorization": `Bearer ${tok}` } }).catch(() => {});
+      return drawSignIn(box);
+    }
+    b.disabled = true;
+    const label = b.textContent;
+    b.textContent = "One moment…";
+    try {
+      let r;
+      if (b.dataset.act === "portal") r = await billing("portal", {});
+      else if (b.dataset.plan) {
+        // one attempt id per click: a retried request reuses Stripe's session
+        const attempt = (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "");
+        window.dcEvent?.("begin_checkout", { plan: b.dataset.plan, currency: cur });
+        r = await billing("checkout", { plan: b.dataset.plan, currency: cur.toLowerCase(), attempt });
+      }
+      if (r?.ok && r.d.url) { location.assign(r.d.url); return; }
+      if (r?.status === 401) return drawSignIn(box);
+      fail(r?.d?.error ? String(r.d.error).replace(/^./, c => c.toUpperCase()) + "." : "That didn't go through. Try again in a minute.");
+    } catch { fail("That didn't go through. Try again in a minute."); }
+    b.disabled = false; b.textContent = label;
+  });
+}
+// not through the boot table: the account page needs none of the site's data
+addEventListener("DOMContentLoaded", () => { if (document.body.dataset.page === "account") initAccount(); });
 
 /* ---------- boot ---------- */
 addEventListener("DOMContentLoaded", () => {
