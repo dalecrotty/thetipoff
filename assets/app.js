@@ -2779,7 +2779,9 @@ const PLAN_PRICES = {
 };
 async function billing(action, body) {
   const tok = await freshMemberToken();
-  const r = await fetch(`${BILLING}?action=${action}`, {
+  // the paywall preview runs checkout, the portal and the account page on
+  // Stripe's sandbox, for testers (billing function, sql/0091)
+  const r = await fetch(`${BILLING}?action=${action}${PREVIEW_GATE ? "&mode=test" : ""}`, {
     method: body === undefined ? "GET" : "POST",
     headers: { "Authorization": `Bearer ${tok}`, "apikey": SIGNUP.key, "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body) });
@@ -2807,6 +2809,12 @@ async function initAccount() {
   const q = new URLSearchParams(location.search);
   const back = q.get("checkout");
   const intent = takeIntent();
+  // before memberships open (00:00 AEDT 1 January), a plan or code link
+  // lands on a plain holding page: no sign-in, no checkout (owner, 10 Dec
+  // 2026: "Memberships open 1 January. Your code {code} is saved and works
+  // until 31 January."). The paywall preview and the test harness go
+  // through to the sandbox checkout instead.
+  if (intent && Date.now() < Date.parse(MEMBERS_OPEN) && !PREVIEW_GATE) return drawNotYet(box, intent);
 
   if (!memberToken()) return drawSignIn(box, intent);
   box.innerHTML = `<div class="acct-box"><p>Loading your membership…</p></div>`;
@@ -2833,6 +2841,21 @@ async function initAccount() {
   }
   if (intent && back === "cancelled") ls.del(INTENT);
   drawMember(box, r.d, back);
+}
+
+const MEMBERS_OPEN = "2026-12-31T13:00:00Z";       // 00:00 AEDT, 1 January 2027 (billing OPENS)
+function drawNotYet(box, intent) {
+  const code = intent.code || keptCode();
+  if (code) ls.set(CODE, code);
+  box.innerHTML = `<div class="acct-box notyet">
+    <h2>Memberships open 1 January</h2>
+    ${code ? `<p>Your code <b class="mono">${esc(code)}</b> is saved and works until 31 January.</p>
+    <p>On 1 January, use the button in your email again, or come back to the pricing page: your code goes on at checkout by itself.</p>`
+      : `<p>On 1 January, come back to the pricing page and pick your plan. Everything on the site is free until then.</p>`}
+    <p><a class="pbtn" href="/pricing${code ? `?code=${encodeURIComponent(code)}` : ""}">See the membership prices</a></p>
+    <p class="sub">Not on the list yet? <a href="#signup">Sign up</a> for the Monday email and the early-bird price.</p>
+  </div>`;
+  window.dcEvent?.("members_not_open", { plan: intent.plan, with_code: !!code });
 }
 
 function drawSignIn(box, intent) {
