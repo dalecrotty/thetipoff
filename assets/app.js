@@ -2575,7 +2575,7 @@ const SIGNUP = {
    answer never says whether an address was already on the list. */
 const SIGNED_UP = "dc.signed_up";
 const signedUp = () => { try { return localStorage.getItem(SIGNED_UP) === "1"; } catch { return false; } };
-const ON_LIST = "You're on the list. We'll email you once, when memberships open.";
+const ON_LIST = "You're in. Your first Monday email is on its way, and your early-bird offer arrives before 1 January.";
 
 function signupBox(where) {
   const id = where === "footer" ? "signup" : `signup-${where}`;
@@ -2585,7 +2585,7 @@ function signupBox(where) {
   el.id = id;
   el.innerHTML = `
     <div class="su-copy"><b>Email before 1 January: season one for ${US ? "US$45 (A$59), not US$59" : "A$59 (US$45), not A$79"}.</b>
-      <span>Leave your email and we'll send the offer when memberships open. One email a week. That's it.</span></div>
+      <span>Leave your email for the Monday email, plus the early-bird offer when memberships open. One email a week. That's it.</span></div>
     <form class="su-form" novalidate>
       <label class="vh" for="suEmail-${where}">Email address</label>
       <input id="suEmail-${where}" class="su-email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -2593,7 +2593,7 @@ function signupBox(where) {
       <button class="su-btn" type="submit">Sign up</button>
     </form>
     <p class="su-msg" role="status"></p>
-    <p class="su-fine">Used only to send the offer when memberships open. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a></p>`;
+    <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a></p>`;
   const form = el.querySelector("form"), msg = el.querySelector(".su-msg"), btn = el.querySelector(".su-btn");
   if (signedUp()) { form.hidden = true; msg.textContent = ON_LIST; msg.className = "su-msg ok"; }
   let busy = false;
