@@ -4,14 +4,14 @@
  "team": "Indiana",
  "projections": {
   "3PM": {
-   "mean": 1.92,
+   "mean": 1.93,
    "floor": 0.0,
-   "ceiling": 3.88
+   "ceiling": 3.89
   },
   "AST": {
-   "mean": 7.29,
-   "floor": 3.74,
-   "ceiling": 11.1
+   "mean": 7.33,
+   "floor": 3.78,
+   "ceiling": 11.15
   },
   "BLK": {
    "mean": 0.18,
@@ -19,48 +19,48 @@
    "ceiling": 1.01
   },
   "PTS": {
-   "mean": 12.62,
-   "floor": 4.63,
-   "ceiling": 20.8
+   "mean": 12.69,
+   "floor": 4.7,
+   "ceiling": 20.87
   },
   "REB": {
-   "mean": 2.78,
-   "floor": 0.64,
-   "ceiling": 5.73
+   "mean": 2.8,
+   "floor": 0.65,
+   "ceiling": 5.75
   },
   "STL": {
-   "mean": 0.92,
+   "mean": 0.93,
    "floor": 0.0,
    "ceiling": 1.99
   },
   "TOV": {
-   "mean": 2.45,
-   "floor": 0.85,
-   "ceiling": 4.29
+   "mean": 2.46,
+   "floor": 0.86,
+   "ceiling": 4.3
   },
   "PRA": {
-   "mean": 22.69,
-   "floor": 12.87,
-   "ceiling": 33.27
+   "mean": 22.83,
+   "floor": 13.0,
+   "ceiling": 33.41
   },
   "PR": {
-   "mean": 15.4,
-   "floor": 6.29,
-   "ceiling": 24.65
+   "mean": 15.49,
+   "floor": 6.38,
+   "ceiling": 24.74
   },
   "PA": {
-   "mean": 19.91,
-   "floor": 11.35,
-   "ceiling": 30.27
+   "mean": 20.03,
+   "floor": 11.46,
+   "ceiling": 30.39
   },
   "RA": {
-   "mean": 10.08,
-   "floor": 5.29,
-   "ceiling": 15.1
+   "mean": 10.14,
+   "floor": 5.35,
+   "ceiling": 15.16
   }
  },
  "minutes": {
-  "value": 33,
+  "value": 34,
   "source": "model"
  },
  "splits": {
@@ -228,8 +228,8 @@
  "lines": {
   "RA": {
    "line": 7.5,
-   "p_over": 0.707,
-   "p_under": 0.293,
+   "p_over": 0.711,
+   "p_under": 0.289,
    "fair_over": 0.593,
    "fair_under": 0.407,
    "price_over": 1.58,
@@ -237,13 +237,13 @@
    "side": "over",
    "price": 1.58,
    "book": "neds",
-   "edge": 0.1143,
+   "edge": 0.1186,
    "tier": "A"
   },
   "AST": {
    "line": 5.5,
-   "p_over": 0.68,
-   "p_under": 0.32,
+   "p_over": 0.685,
+   "p_under": 0.315,
    "fair_over": 0.541,
    "fair_under": 0.459,
    "price_over": 1.74,
@@ -251,27 +251,13 @@
    "side": "over",
    "price": 1.74,
    "book": "pointsbetau",
-   "edge": 0.1396,
+   "edge": 0.1439,
    "tier": "A"
-  },
-  "3PM": {
-   "line": 1.5,
-   "p_over": 0.546,
-   "p_under": 0.454,
-   "fair_over": 0.489,
-   "fair_under": 0.511,
-   "price_over": 1.88,
-   "price_under": 1.8,
-   "side": "over",
-   "price": 1.88,
-   "book": "neds",
-   "edge": 0.0572,
-   "tier": "B"
   },
   "REB": {
    "line": 2.5,
-   "p_over": 0.51,
-   "p_under": 0.49,
+   "p_over": 0.513,
+   "p_under": 0.487,
    "fair_over": 0.453,
    "fair_under": 0.547,
    "price_over": 2.05,
@@ -279,13 +265,27 @@
    "side": "over",
    "price": 2.05,
    "book": "neds",
-   "edge": 0.0565,
+   "edge": 0.06,
+   "tier": "A"
+  },
+  "3PM": {
+   "line": 1.5,
+   "p_over": 0.549,
+   "p_under": 0.451,
+   "fair_over": 0.489,
+   "fair_under": 0.511,
+   "price_over": 1.88,
+   "price_under": 1.8,
+   "side": "over",
+   "price": 1.88,
+   "book": "neds",
+   "edge": 0.0601,
    "tier": "B"
   },
   "PRA": {
    "line": 21.5,
-   "p_over": 0.562,
-   "p_under": 0.438,
+   "p_over": 0.569,
+   "p_under": 0.431,
    "fair_over": 0.509,
    "fair_under": 0.491,
    "price_over": 1.83,
@@ -293,7 +293,21 @@
    "side": "over",
    "price": 1.83,
    "book": "pointsbetau",
-   "edge": 0.0525,
+   "edge": 0.0594,
+   "tier": "B"
+  },
+  "PA": {
+   "line": 19.5,
+   "p_over": 0.532,
+   "p_under": 0.468,
+   "fair_over": 0.479,
+   "fair_under": 0.521,
+   "price_over": 1.96,
+   "price_under": 1.8,
+   "side": "over",
+   "price": 1.96,
+   "book": "sportsbet",
+   "edge": 0.0528,
    "tier": "B"
   },
   "PA": {
@@ -312,8 +326,8 @@
   },
   "PTS": {
    "line": 13.5,
-   "p_over": 0.446,
-   "p_under": 0.554,
+   "p_over": 0.451,
+   "p_under": 0.549,
    "fair_over": 0.489,
    "fair_under": 0.511,
    "price_over": 1.91,
@@ -321,13 +335,13 @@
    "side": "under",
    "price": 1.83,
    "book": "neds",
-   "edge": 0.0429,
+   "edge": 0.0384,
    "tier": "B"
   },
   "PR": {
    "line": 15.5,
-   "p_over": 0.495,
-   "p_under": 0.505,
+   "p_over": 0.5,
+   "p_under": 0.5,
    "fair_over": 0.519,
    "fair_under": 0.481,
    "price_over": 1.8,
@@ -335,15 +349,15 @@
    "side": "under",
    "price": 1.94,
    "book": "neds",
-   "edge": 0.0242,
+   "edge": 0.0192,
    "tier": null
   }
  },
  "lines_us": {
   "AST": {
    "line": 5.5,
-   "p_over": 0.68,
-   "p_under": 0.32,
+   "p_over": 0.685,
+   "p_under": 0.315,
    "fair_over": 0.566,
    "fair_under": 0.434,
    "price_over": 1.65,
@@ -351,13 +365,13 @@
    "side": "over",
    "price": 1.65,
    "book": "betright",
-   "edge": 0.1147,
+   "edge": 0.119,
    "tier": "A"
   },
   "PTS": {
    "line": 13.5,
-   "p_over": 0.446,
-   "p_under": 0.554,
+   "p_over": 0.451,
+   "p_under": 0.549,
    "fair_over": 0.497,
    "fair_under": 0.503,
    "price_over": 1.88,
@@ -365,7 +379,7 @@
    "side": "under",
    "price": 1.86,
    "book": "betright",
-   "edge": 0.0509,
+   "edge": 0.0464,
    "tier": "B"
   }
  },
