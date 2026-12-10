@@ -2552,7 +2552,9 @@ async function initSchedule() {
    Owner's call (29 Sep 2026): no tip or newsletter emails. The list gets
    one email, when founding memberships open.
    Posts to the `subscribe` edge function, which keeps the list in our own
-   database and adds it to Beehiiv. The key below is Supabase's public
+   database and sends the welcome email through Resend (owner, 10 Dec 2026),
+   with the visitor's country (the dc_country cookie, Cloudflare's) so the
+   email shows the right prices. The key below is Supabase's public
    anon key: it can only call functions, and nothing in the database is
    readable with it. `website` is a honeypot people never see. */
 const SIGNUP = {
@@ -2582,8 +2584,8 @@ function signupBox(where) {
   el.className = `signup su-${where}`;
   el.id = id;
   el.innerHTML = `
-    <div class="su-copy"><b>Email before 1 January: season one for ${US ? "US$49 (A$69), not US$69" : "A$69 (US$49), not A$99"}.</b>
-      <span>Leave your email and we'll send the offer when memberships open. One email, nothing else.</span></div>
+    <div class="su-copy"><b>Email before 1 January: season one for ${US ? "US$45 (A$59), not US$59" : "A$59 (US$45), not A$79"}.</b>
+      <span>Leave your email and we'll send the offer when memberships open. One email a week. That's it.</span></div>
     <form class="su-form" novalidate>
       <label class="vh" for="suEmail-${where}">Email address</label>
       <input id="suEmail-${where}" class="su-email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -2591,7 +2593,7 @@ function signupBox(where) {
       <button class="su-btn" type="submit">Sign up</button>
     </form>
     <p class="su-msg" role="status"></p>
-    <p class="su-fine">Used only to send the offer when memberships open. The early-bird season pass is ${US ? "US$49 or A$69" : "A$69 or US$49"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a></p>`;
+    <p class="su-fine">Used only to send the offer when memberships open. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a></p>`;
   const form = el.querySelector("form"), msg = el.querySelector(".su-msg"), btn = el.querySelector(".su-btn");
   if (signedUp()) { form.hidden = true; msg.textContent = ON_LIST; msg.className = "su-msg ok"; }
   let busy = false;
@@ -2607,7 +2609,8 @@ function signupBox(where) {
     try {
       const r = await fetch(SIGNUP.url, { method: "POST",
         headers: { "Content-Type": "application/json", "Authorization": `Bearer ${SIGNUP.key}` },
-        body: JSON.stringify({ email, page: location.pathname, website: honey }) });
+        body: JSON.stringify({ email, page: location.pathname, website: honey,
+          country: (document.cookie.match(/(?:^|;\s*)dc_country=([A-Z]{2})/) || [])[1] || null }) });
       const d = await r.json().catch(() => ({}));
       if (r.ok && d.ok) {
         const first = !signedUp();
