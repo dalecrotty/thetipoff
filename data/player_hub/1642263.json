@@ -2,266 +2,274 @@
  "player_id": 1642263,
  "player": "Reed Sheppard",
  "team": "Houston",
- "opp": "LA Clippers",
+ "projections": {
+  "3PM": {
+   "mean": 2.26,
+   "floor": 0.05,
+   "ceiling": 4.79
+  },
+  "AST": {
+   "mean": 2.65,
+   "floor": 0.26,
+   "ceiling": 4.87
+  },
+  "BLK": {
+   "mean": 0.34,
+   "floor": 0.0,
+   "ceiling": 1.02
+  },
+  "PTS": {
+   "mean": 9.35,
+   "floor": 2.62,
+   "ceiling": 16.8
+  },
+  "REB": {
+   "mean": 1.87,
+   "floor": 0.09,
+   "ceiling": 4.08
+  },
+  "STL": {
+   "mean": 1.26,
+   "floor": 0.0,
+   "ceiling": 2.96
+  },
+  "TOV": {
+   "mean": 1.17,
+   "floor": 0.0,
+   "ceiling": 2.9
+  },
+  "PRA": {
+   "mean": 13.87,
+   "floor": 4.78,
+   "ceiling": 22.69
+  },
+  "PR": {
+   "mean": 11.22,
+   "floor": 3.16,
+   "ceiling": 19.17
+  },
+  "PA": {
+   "mean": 12.0,
+   "floor": 4.13,
+   "ceiling": 20.3
+  },
+  "RA": {
+   "mean": 4.51,
+   "floor": 1.16,
+   "ceiling": 7.96
+  }
+ },
+ "minutes": {
+  "value": 20,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 160,
+   "min_pg": 21.2,
+   "PTS": {
+    "pg": 10.02,
+    "pm": 0.473
+   },
+   "REB": {
+    "pg": 2.23,
+    "pm": 0.105
+   },
+   "AST": {
+    "pg": 2.7,
+    "pm": 0.127
+   },
+   "3PM": {
+    "pg": 2.09,
+    "pm": 0.099
+   },
+   "STL": {
+    "pg": 1.21,
+    "pm": 0.057
+   },
+   "BLK": {
+    "pg": 0.51,
+    "pm": 0.024
+   },
+   "TOV": {
+    "pg": 1.19,
+    "pm": 0.056
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 19.6,
+   "PTS": {
+    "pg": 10.0,
+    "pm": 0.51
+   },
+   "REB": {
+    "pg": 2.0,
+    "pm": 0.102
+   },
+   "AST": {
+    "pg": 2.6,
+    "pm": 0.133
+   },
+   "3PM": {
+    "pg": 2.3,
+    "pm": 0.117
+   },
+   "STL": {
+    "pg": 1.1,
+    "pm": 0.056
+   },
+   "BLK": {
+    "pg": 0.3,
+    "pm": 0.015
+   },
+   "TOV": {
+    "pg": 0.9,
+    "pm": 0.046
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 19.0,
+   "PTS": {
+    "pg": 11.8,
+    "pm": 0.621
+   },
+   "REB": {
+    "pg": 1.6,
+    "pm": 0.084
+   },
+   "AST": {
+    "pg": 2.2,
+    "pm": 0.116
+   },
+   "3PM": {
+    "pg": 2.4,
+    "pm": 0.126
+   },
+   "STL": {
+    "pg": 1.4,
+    "pm": 0.074
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.011
+   },
+   "TOV": {
+    "pg": 1.2,
+    "pm": 0.063
+   }
+  },
+  "home": {
+   "games": 80,
+   "min_pg": 20.9,
+   "PTS": {
+    "pg": 10.35,
+    "pm": 0.494
+   },
+   "REB": {
+    "pg": 2.15,
+    "pm": 0.103
+   },
+   "AST": {
+    "pg": 2.6,
+    "pm": 0.124
+   },
+   "3PM": {
+    "pg": 2.25,
+    "pm": 0.107
+   },
+   "STL": {
+    "pg": 1.25,
+    "pm": 0.06
+   },
+   "BLK": {
+    "pg": 0.47,
+    "pm": 0.023
+   },
+   "TOV": {
+    "pg": 1.23,
+    "pm": 0.058
+   }
+  },
+  "away": {
+   "games": 80,
+   "min_pg": 21.4,
+   "PTS": {
+    "pg": 9.69,
+    "pm": 0.452
+   },
+   "REB": {
+    "pg": 2.31,
+    "pm": 0.108
+   },
+   "AST": {
+    "pg": 2.8,
+    "pm": 0.131
+   },
+   "3PM": {
+    "pg": 1.94,
+    "pm": 0.09
+   },
+   "STL": {
+    "pg": 1.16,
+    "pm": 0.054
+   },
+   "BLK": {
+    "pg": 0.54,
+    "pm": 0.025
+   },
+   "TOV": {
+    "pg": 1.16,
+    "pm": 0.054
+   }
+  }
+ },
  "lines": {
   "PTS": {
    "line": 7.5,
-   "price": 1.83,
+   "p_over": 0.632,
+   "p_under": 0.368,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.9,
+   "price_under": 1.9,
+   "side": "over",
+   "price": 1.9,
    "book": "pointsbetau",
-   "price_over": 1.83,
-   "price_under": 1.9
+   "edge": 0.1323,
+   "tier": "A"
   },
   "3PM": {
    "line": 1.5,
-   "price": 1.71,
+   "p_over": 0.627,
+   "p_under": 0.373,
+   "fair_over": 0.541,
+   "fair_under": 0.459,
+   "price_over": 1.74,
+   "price_under": 2.05,
+   "side": "over",
+   "price": 1.74,
    "book": "pointsbetau",
-   "price_over": 1.71,
-   "price_under": 2.1
+   "edge": 0.0864,
+   "tier": "A"
+  },
+  "PRA": {
+   "line": 12.5,
+   "p_over": 0.577,
+   "p_under": 0.423,
+   "fair_over": 0.493,
+   "fair_under": 0.507,
+   "price_over": 1.9,
+   "price_under": 1.85,
+   "side": "over",
+   "price": 1.9,
+   "book": "tab",
+   "edge": 0.0832,
+   "tier": "A"
   }
  },
  "lines_us": {},
- "recent_games": [
-  {
-   "date": "2026-12-06",
-   "opp": "Phoenix",
-   "venue": "H",
-   "game": "2026-12-06_houston_vs_phoenix",
-   "starter": false,
-   "rest": "4",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 24.0,
-   "PTS": 18.0,
-   "REB": 2.0,
-   "AST": 3.0,
-   "3PM": 4.0,
-   "STL": 3.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 7.0,
-   "FGA": 9.0,
-   "3PA": 6.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-01",
-   "opp": "Toronto",
-   "venue": "H",
-   "game": "2026-12-01_houston_vs_toronto",
-   "starter": false,
-   "rest": "0",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 21.0,
-   "PTS": 12.0,
-   "REB": 1.0,
-   "AST": 1.0,
-   "3PM": 2.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 3.0,
-   "FGA": 4.0,
-   "3PA": 2.0,
-   "FTA": 5.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-30",
-   "opp": "LA Lakers",
-   "venue": "H",
-   "game": "2026-11-30_houston_vs_la-lakers",
-   "starter": false,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 16.0,
-   "PTS": 13.0,
-   "REB": 1.0,
-   "AST": 0.0,
-   "3PM": 3.0,
-   "STL": 1.0,
-   "BLK": 1.0,
-   "TOV": 0.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 6.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-28",
-   "opp": "Philadelphia",
-   "venue": "H",
-   "game": "2026-11-28_houston_vs_philadelphia",
-   "starter": false,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 19.0,
-   "PTS": 9.0,
-   "REB": 3.0,
-   "AST": 6.0,
-   "3PM": 2.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 3.0,
-   "FGA": 6.0,
-   "3PA": 5.0,
-   "FTA": 1.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-25",
-   "opp": "Phoenix",
-   "venue": "H",
-   "game": "2026-11-25_houston_vs_phoenix",
-   "starter": false,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 15.0,
-   "PTS": 7.0,
-   "REB": 1.0,
-   "AST": 1.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 3.0,
-   "FGA": 6.0,
-   "3PA": 4.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-23",
-   "opp": "LA Clippers",
-   "venue": "H",
-   "game": "2026-11-23_houston_vs_la-clippers",
-   "starter": false,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 17.0,
-   "PTS": 5.0,
-   "REB": 3.0,
-   "AST": 5.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 6.0,
-   "3PA": 2.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-20",
-   "opp": "Denver",
-   "venue": "R",
-   "game": "2026-11-20_denver_vs_houston",
-   "starter": false,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 14.0,
-   "PTS": 0.0,
-   "REB": 2.0,
-   "AST": 0.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 0.0,
-   "FGA": 4.0,
-   "3PA": 2.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-18",
-   "opp": "Indiana",
-   "venue": "R",
-   "game": "2026-11-18_houston_vs_indiana",
-   "starter": false,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 25.0,
-   "PTS": 20.0,
-   "REB": 4.0,
-   "AST": 2.0,
-   "3PM": 6.0,
-   "STL": 1.0,
-   "BLK": 1.0,
-   "TOV": 0.0,
-   "FGM": 7.0,
-   "FGA": 10.0,
-   "3PA": 7.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-16",
-   "opp": "Miami",
-   "venue": "R",
-   "game": "2026-11-16_houston_vs_miami",
-   "starter": false,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 19.0,
-   "PTS": 5.0,
-   "REB": 2.0,
-   "AST": 2.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 8.0,
-   "3PA": 5.0,
-   "FTA": 1.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-15",
-   "opp": "Washington",
-   "venue": "R",
-   "game": "2026-11-15_houston_vs_washington",
-   "starter": false,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 26.0,
-   "PTS": 11.0,
-   "REB": 1.0,
-   "AST": 6.0,
-   "3PM": 3.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 8.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  }
- ],
  "game_log": [
   {
    "date": "2024-10-23",
@@ -4104,168 +4112,248 @@
    "phase": "regular"
   }
  ],
- "splits": {
-  "season": {
-   "games": 160,
-   "min_pg": 21.2,
-   "PTS": {
-    "pg": 10.02,
-    "pm": 0.473
-   },
-   "REB": {
-    "pg": 2.23,
-    "pm": 0.105
-   },
-   "AST": {
-    "pg": 2.7,
-    "pm": 0.127
-   },
-   "3PM": {
-    "pg": 2.09,
-    "pm": 0.099
-   },
-   "STL": {
-    "pg": 1.21,
-    "pm": 0.057
-   },
-   "BLK": {
-    "pg": 0.51,
-    "pm": 0.024
-   },
-   "TOV": {
-    "pg": 1.19,
-    "pm": 0.056
-   }
+ "recent_games": [
+  {
+   "date": "2026-12-06",
+   "opp": "Phoenix",
+   "venue": "H",
+   "game": "2026-12-06_houston_vs_phoenix",
+   "starter": false,
+   "rest": "4",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 24.0,
+   "PTS": 18.0,
+   "REB": 2.0,
+   "AST": 3.0,
+   "3PM": 4.0,
+   "STL": 3.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 7.0,
+   "FGA": 9.0,
+   "3PA": 6.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l10": {
-   "games": 10,
-   "min_pg": 19.6,
-   "PTS": {
-    "pg": 10.0,
-    "pm": 0.51
-   },
-   "REB": {
-    "pg": 2.0,
-    "pm": 0.102
-   },
-   "AST": {
-    "pg": 2.6,
-    "pm": 0.133
-   },
-   "3PM": {
-    "pg": 2.3,
-    "pm": 0.117
-   },
-   "STL": {
-    "pg": 1.1,
-    "pm": 0.056
-   },
-   "BLK": {
-    "pg": 0.3,
-    "pm": 0.015
-   },
-   "TOV": {
-    "pg": 0.9,
-    "pm": 0.046
-   }
+  {
+   "date": "2026-12-01",
+   "opp": "Toronto",
+   "venue": "H",
+   "game": "2026-12-01_houston_vs_toronto",
+   "starter": false,
+   "rest": "0",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 21.0,
+   "PTS": 12.0,
+   "REB": 1.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 3.0,
+   "FGA": 4.0,
+   "3PA": 2.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l5": {
-   "games": 5,
-   "min_pg": 19.0,
-   "PTS": {
-    "pg": 11.8,
-    "pm": 0.621
-   },
-   "REB": {
-    "pg": 1.6,
-    "pm": 0.084
-   },
-   "AST": {
-    "pg": 2.2,
-    "pm": 0.116
-   },
-   "3PM": {
-    "pg": 2.4,
-    "pm": 0.126
-   },
-   "STL": {
-    "pg": 1.4,
-    "pm": 0.074
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.011
-   },
-   "TOV": {
-    "pg": 1.2,
-    "pm": 0.063
-   }
+  {
+   "date": "2026-11-30",
+   "opp": "LA Lakers",
+   "venue": "H",
+   "game": "2026-11-30_houston_vs_la-lakers",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 16.0,
+   "PTS": 13.0,
+   "REB": 1.0,
+   "AST": 0.0,
+   "3PM": 3.0,
+   "STL": 1.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 6.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "home": {
-   "games": 80,
-   "min_pg": 20.9,
-   "PTS": {
-    "pg": 10.35,
-    "pm": 0.494
-   },
-   "REB": {
-    "pg": 2.15,
-    "pm": 0.103
-   },
-   "AST": {
-    "pg": 2.6,
-    "pm": 0.124
-   },
-   "3PM": {
-    "pg": 2.25,
-    "pm": 0.107
-   },
-   "STL": {
-    "pg": 1.25,
-    "pm": 0.06
-   },
-   "BLK": {
-    "pg": 0.47,
-    "pm": 0.023
-   },
-   "TOV": {
-    "pg": 1.23,
-    "pm": 0.058
-   }
+  {
+   "date": "2026-11-28",
+   "opp": "Philadelphia",
+   "venue": "H",
+   "game": "2026-11-28_houston_vs_philadelphia",
+   "starter": false,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 19.0,
+   "PTS": 9.0,
+   "REB": 3.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 3.0,
+   "FGA": 6.0,
+   "3PA": 5.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "away": {
-   "games": 80,
-   "min_pg": 21.4,
-   "PTS": {
-    "pg": 9.69,
-    "pm": 0.452
-   },
-   "REB": {
-    "pg": 2.31,
-    "pm": 0.108
-   },
-   "AST": {
-    "pg": 2.8,
-    "pm": 0.131
-   },
-   "3PM": {
-    "pg": 1.94,
-    "pm": 0.09
-   },
-   "STL": {
-    "pg": 1.16,
-    "pm": 0.054
-   },
-   "BLK": {
-    "pg": 0.54,
-    "pm": 0.025
-   },
-   "TOV": {
-    "pg": 1.16,
-    "pm": 0.054
-   }
+  {
+   "date": "2026-11-25",
+   "opp": "Phoenix",
+   "venue": "H",
+   "game": "2026-11-25_houston_vs_phoenix",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 15.0,
+   "PTS": 7.0,
+   "REB": 1.0,
+   "AST": 1.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 3.0,
+   "FGA": 6.0,
+   "3PA": 4.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-23",
+   "opp": "LA Clippers",
+   "venue": "H",
+   "game": "2026-11-23_houston_vs_la-clippers",
+   "starter": false,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 17.0,
+   "PTS": 5.0,
+   "REB": 3.0,
+   "AST": 5.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 6.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-20",
+   "opp": "Denver",
+   "venue": "R",
+   "game": "2026-11-20_denver_vs_houston",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 14.0,
+   "PTS": 0.0,
+   "REB": 2.0,
+   "AST": 0.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 0.0,
+   "FGA": 4.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-18",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-11-18_houston_vs_indiana",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 25.0,
+   "PTS": 20.0,
+   "REB": 4.0,
+   "AST": 2.0,
+   "3PM": 6.0,
+   "STL": 1.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 7.0,
+   "FGA": 10.0,
+   "3PA": 7.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-16",
+   "opp": "Miami",
+   "venue": "R",
+   "game": "2026-11-16_houston_vs_miami",
+   "starter": false,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 19.0,
+   "PTS": 5.0,
+   "REB": 2.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 8.0,
+   "3PA": 5.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-15",
+   "opp": "Washington",
+   "venue": "R",
+   "game": "2026-11-15_houston_vs_washington",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 26.0,
+   "PTS": 11.0,
+   "REB": 1.0,
+   "AST": 6.0,
+   "3PM": 3.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 8.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
- },
- "metered": true,
- "members": "https://thedropcoverage.com/pricing"
+ ],
+ "with_without_tonight": [],
+ "opp": "LA Clippers"
 }
