@@ -2,371 +2,79 @@
  "player_id": 1630530,
  "player": "Trey Murphy III",
  "team": "New Orleans",
- "projections": {
-  "3PM": {
-   "mean": 2.67,
-   "floor": 0.27,
-   "ceiling": 4.94
-  },
-  "AST": {
-   "mean": 3.19,
-   "floor": 0.89,
-   "ceiling": 5.85
-  },
-  "BLK": {
-   "mean": 0.35,
-   "floor": 0.0,
-   "ceiling": 1.03
-  },
-  "PTS": {
-   "mean": 17.9,
-   "floor": 8.32,
-   "ceiling": 27.44
-  },
-  "REB": {
-   "mean": 4.55,
-   "floor": 1.39,
-   "ceiling": 8.03
-  },
-  "STL": {
-   "mean": 1.6,
-   "floor": 0.03,
-   "ceiling": 3.15
-  },
-  "TOV": {
-   "mean": 1.68,
-   "floor": 0.04,
-   "ceiling": 3.11
-  },
-  "PRA": {
-   "mean": 25.64,
-   "floor": 15.08,
-   "ceiling": 37.31
-  },
-  "PR": {
-   "mean": 22.45,
-   "floor": 12.75,
-   "ceiling": 33.5
-  },
-  "PA": {
-   "mean": 21.09,
-   "floor": 12.52,
-   "ceiling": 31.45
-  },
-  "RA": {
-   "mean": 7.74,
-   "floor": 3.63,
-   "ceiling": 12.47
-  }
- },
- "minutes": {
-  "value": 32,
-  "source": "model"
- },
- "splits": {
-  "season": {
-   "games": 134,
-   "min_pg": 35.0,
-   "PTS": {
-    "pg": 20.88,
-    "pm": 0.597
-   },
-   "REB": {
-    "pg": 5.34,
-    "pm": 0.153
-   },
-   "AST": {
-    "pg": 3.59,
-    "pm": 0.103
-   },
-   "3PM": {
-    "pg": 3.04,
-    "pm": 0.087
-   },
-   "STL": {
-    "pg": 1.34,
-    "pm": 0.038
-   },
-   "BLK": {
-    "pg": 0.5,
-    "pm": 0.014
-   },
-   "TOV": {
-    "pg": 1.84,
-    "pm": 0.053
-   }
-  },
-  "l10": {
-   "games": 10,
-   "min_pg": 33.1,
-   "PTS": {
-    "pg": 18.3,
-    "pm": 0.553
-   },
-   "REB": {
-    "pg": 4.9,
-    "pm": 0.148
-   },
-   "AST": {
-    "pg": 2.9,
-    "pm": 0.088
-   },
-   "3PM": {
-    "pg": 2.4,
-    "pm": 0.073
-   },
-   "STL": {
-    "pg": 2.0,
-    "pm": 0.06
-   },
-   "BLK": {
-    "pg": 0.4,
-    "pm": 0.012
-   },
-   "TOV": {
-    "pg": 1.6,
-    "pm": 0.048
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 33.8,
-   "PTS": {
-    "pg": 19.4,
-    "pm": 0.574
-   },
-   "REB": {
-    "pg": 4.8,
-    "pm": 0.142
-   },
-   "AST": {
-    "pg": 2.0,
-    "pm": 0.059
-   },
-   "3PM": {
-    "pg": 2.4,
-    "pm": 0.071
-   },
-   "STL": {
-    "pg": 2.8,
-    "pm": 0.083
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.006
-   },
-   "TOV": {
-    "pg": 1.8,
-    "pm": 0.053
-   }
-  },
-  "home": {
-   "games": 68,
-   "min_pg": 34.9,
-   "PTS": {
-    "pg": 20.69,
-    "pm": 0.592
-   },
-   "REB": {
-    "pg": 5.22,
-    "pm": 0.149
-   },
-   "AST": {
-    "pg": 3.38,
-    "pm": 0.097
-   },
-   "3PM": {
-    "pg": 2.87,
-    "pm": 0.082
-   },
-   "STL": {
-    "pg": 1.4,
-    "pm": 0.04
-   },
-   "BLK": {
-    "pg": 0.51,
-    "pm": 0.015
-   },
-   "TOV": {
-    "pg": 1.91,
-    "pm": 0.055
-   }
-  },
-  "away": {
-   "games": 66,
-   "min_pg": 35.1,
-   "PTS": {
-    "pg": 21.08,
-    "pm": 0.601
-   },
-   "REB": {
-    "pg": 5.47,
-    "pm": 0.156
-   },
-   "AST": {
-    "pg": 3.8,
-    "pm": 0.108
-   },
-   "3PM": {
-    "pg": 3.21,
-    "pm": 0.092
-   },
-   "STL": {
-    "pg": 1.29,
-    "pm": 0.037
-   },
-   "BLK": {
-    "pg": 0.48,
-    "pm": 0.014
-   },
-   "TOV": {
-    "pg": 1.77,
-    "pm": 0.051
-   }
-  }
- },
+ "opp": "Brooklyn",
  "lines": {
   "PA": {
    "line": 19.5,
-   "p_over": 0.594,
-   "p_under": 0.406,
-   "fair_over": 0.509,
-   "fair_under": 0.491,
-   "price_over": 1.83,
-   "price_under": 1.9,
-   "side": "over",
    "price": 1.83,
    "book": "pointsbetau",
-   "edge": 0.0844,
-   "tier": "A"
+   "price_over": 1.83,
+   "price_under": 1.9
   },
   "PRA": {
    "line": 24.5,
-   "p_over": 0.555,
-   "p_under": 0.445,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.87,
-   "price_under": 1.87,
-   "side": "over",
    "price": 1.87,
    "book": "pointsbetau",
-   "edge": 0.0551,
-   "tier": "B"
+   "price_over": 1.87,
+   "price_under": 1.87
   },
   "PTS": {
    "line": 16.5,
-   "p_over": 0.568,
-   "p_under": 0.432,
-   "fair_over": 0.522,
-   "fair_under": 0.478,
-   "price_over": 1.83,
-   "price_under": 2.0,
-   "side": "over",
    "price": 1.83,
    "book": "pointsbetau",
-   "edge": 0.0459,
-   "tier": "B"
+   "price_over": 1.83,
+   "price_under": 2.0
   },
   "AST": {
    "line": 2.5,
-   "p_over": 0.593,
-   "p_under": 0.407,
-   "fair_over": 0.541,
-   "fair_under": 0.459,
-   "price_over": 1.7,
-   "price_under": 2.0,
-   "side": "over",
    "price": 1.7,
    "book": "unibet",
-   "edge": 0.0523,
-   "tier": "B"
+   "price_over": 1.7,
+   "price_under": 2.0
   },
   "PR": {
    "line": 21.5,
-   "p_over": 0.55,
-   "p_under": 0.45,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.87,
-   "price_under": 1.87,
-   "side": "over",
    "price": 1.87,
    "book": "pointsbetau",
-   "edge": 0.0501,
-   "tier": "B"
+   "price_over": 1.87,
+   "price_under": 1.87
   },
   "RA": {
    "line": 7.5,
-   "p_over": 0.53,
-   "p_under": 0.47,
-   "fair_over": 0.487,
-   "fair_under": 0.513,
-   "price_over": 1.92,
-   "price_under": 1.82,
-   "side": "over",
    "price": 1.92,
    "book": "ladbrokes_au",
-   "edge": 0.0438,
-   "tier": "B"
+   "price_over": 1.92,
+   "price_under": 1.82
   },
   "3PM": {
    "line": 2.5,
-   "p_over": 0.477,
-   "p_under": 0.523,
-   "fair_over": 0.52,
-   "fair_under": 0.48,
-   "price_over": 1.77,
-   "price_under": 1.92,
-   "side": "under",
    "price": 1.92,
    "book": "unibet",
-   "edge": 0.0429,
-   "tier": "B"
+   "price_over": 1.77,
+   "price_under": 1.92
   },
   "REB": {
    "line": 4.5,
-   "p_over": 0.464,
-   "p_under": 0.536,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.88,
-   "price_under": 1.88,
-   "side": "under",
    "price": 1.88,
    "book": "sportsbet",
-   "edge": 0.0362,
-   "tier": "B"
+   "price_over": 1.88,
+   "price_under": 1.88
   }
  },
  "lines_us": {
   "PTS": {
    "line": 17.5,
-   "p_over": 0.519,
-   "p_under": 0.481,
-   "fair_over": 0.483,
-   "fair_under": 0.517,
-   "price_over": 1.95,
-   "price_under": 1.82,
-   "side": "over",
    "price": 1.95,
    "book": "betright",
-   "edge": 0.0366,
-   "tier": "B"
+   "price_over": 1.95,
+   "price_under": 1.82
   },
   "REB": {
    "line": 4.5,
-   "p_over": 0.464,
-   "p_under": 0.536,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.88,
-   "price_under": 1.88,
-   "side": "under",
    "price": 1.88,
    "book": "betright",
-   "edge": 0.0362,
-   "tier": "B"
+   "price_over": 1.88,
+   "price_under": 1.88
   }
  },
  "game_log": [

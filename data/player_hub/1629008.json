@@ -2,299 +2,42 @@
  "player_id": 1629008,
  "player": "Michael Porter Jr.",
  "team": "Brooklyn",
- "projections": {
-  "3PM": {
-   "mean": 3.74,
-   "floor": 1.35,
-   "ceiling": 6.01
-  },
-  "AST": {
-   "mean": 2.62,
-   "floor": 0.23,
-   "ceiling": 4.84
-  },
-  "BLK": {
-   "mean": 0.33,
-   "floor": 0.0,
-   "ceiling": 1.01
-  },
-  "PTS": {
-   "mean": 22.04,
-   "floor": 12.03,
-   "ceiling": 32.17
-  },
-  "REB": {
-   "mean": 7.91,
-   "floor": 4.14,
-   "ceiling": 11.99
-  },
-  "STL": {
-   "mean": 1.18,
-   "floor": 0.05,
-   "ceiling": 3.02
-  },
-  "TOV": {
-   "mean": 2.47,
-   "floor": 0.86,
-   "ceiling": 4.3
-  },
-  "PRA": {
-   "mean": 32.58,
-   "floor": 21.94,
-   "ceiling": 44.2
-  },
-  "PR": {
-   "mean": 29.96,
-   "floor": 18.3,
-   "ceiling": 40.88
-  },
-  "PA": {
-   "mean": 24.66,
-   "floor": 14.59,
-   "ceiling": 34.7
-  },
-  "RA": {
-   "mean": 10.54,
-   "floor": 5.75,
-   "ceiling": 15.56
-  }
- },
- "minutes": {
-  "value": 38,
-  "source": "model"
- },
- "splits": {
-  "season": {
-   "games": 150,
-   "min_pg": 33.2,
-   "PTS": {
-    "pg": 20.56,
-    "pm": 0.618
-   },
-   "REB": {
-    "pg": 6.99,
-    "pm": 0.21
-   },
-   "AST": {
-    "pg": 2.41,
-    "pm": 0.073
-   },
-   "3PM": {
-    "pg": 2.93,
-    "pm": 0.088
-   },
-   "STL": {
-    "pg": 0.86,
-    "pm": 0.026
-   },
-   "BLK": {
-    "pg": 0.38,
-    "pm": 0.011
-   },
-   "TOV": {
-    "pg": 1.81,
-    "pm": 0.054
-   }
-  },
-  "l10": {
-   "games": 10,
-   "min_pg": 34.5,
-   "PTS": {
-    "pg": 18.9,
-    "pm": 0.548
-   },
-   "REB": {
-    "pg": 5.9,
-    "pm": 0.171
-   },
-   "AST": {
-    "pg": 2.5,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 3.2,
-    "pm": 0.093
-   },
-   "STL": {
-    "pg": 1.0,
-    "pm": 0.029
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.006
-   },
-   "TOV": {
-    "pg": 2.2,
-    "pm": 0.064
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 35.8,
-   "PTS": {
-    "pg": 24.0,
-    "pm": 0.67
-   },
-   "REB": {
-    "pg": 5.8,
-    "pm": 0.162
-   },
-   "AST": {
-    "pg": 2.2,
-    "pm": 0.061
-   },
-   "3PM": {
-    "pg": 4.8,
-    "pm": 0.134
-   },
-   "STL": {
-    "pg": 1.0,
-    "pm": 0.028
-   },
-   "BLK": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "TOV": {
-    "pg": 2.4,
-    "pm": 0.067
-   }
-  },
-  "home": {
-   "games": 70,
-   "min_pg": 33.1,
-   "PTS": {
-    "pg": 20.84,
-    "pm": 0.63
-   },
-   "REB": {
-    "pg": 6.96,
-    "pm": 0.21
-   },
-   "AST": {
-    "pg": 2.41,
-    "pm": 0.073
-   },
-   "3PM": {
-    "pg": 2.96,
-    "pm": 0.089
-   },
-   "STL": {
-    "pg": 0.91,
-    "pm": 0.028
-   },
-   "BLK": {
-    "pg": 0.43,
-    "pm": 0.013
-   },
-   "TOV": {
-    "pg": 1.87,
-    "pm": 0.057
-   }
-  },
-  "away": {
-   "games": 80,
-   "min_pg": 33.4,
-   "PTS": {
-    "pg": 20.31,
-    "pm": 0.608
-   },
-   "REB": {
-    "pg": 7.03,
-    "pm": 0.21
-   },
-   "AST": {
-    "pg": 2.41,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 2.91,
-    "pm": 0.087
-   },
-   "STL": {
-    "pg": 0.81,
-    "pm": 0.024
-   },
-   "BLK": {
-    "pg": 0.34,
-    "pm": 0.01
-   },
-   "TOV": {
-    "pg": 1.75,
-    "pm": 0.052
-   }
-  }
- },
+ "opp": "New Orleans",
  "lines": {
   "REB": {
    "line": 6.5,
-   "p_over": 0.625,
-   "p_under": 0.375,
-   "fair_over": 0.567,
-   "fair_under": 0.433,
-   "price_over": 1.64,
-   "price_under": 2.15,
-   "side": "over",
    "price": 1.64,
    "book": "sportsbet",
-   "edge": 0.0581,
-   "tier": "B"
+   "price_over": 1.64,
+   "price_under": 2.15
   },
   "RA": {
    "line": 9.5,
-   "p_over": 0.587,
-   "p_under": 0.413,
-   "fair_over": 0.497,
-   "fair_under": 0.503,
-   "price_over": 1.89,
-   "price_under": 1.87,
-   "side": "over",
    "price": 1.89,
    "book": "sportsbet",
-   "edge": 0.0894,
-   "tier": "A"
+   "price_over": 1.89,
+   "price_under": 1.87
   },
   "PRA": {
    "line": 31.5,
-   "p_over": 0.545,
-   "p_under": 0.455,
-   "fair_over": 0.48,
-   "fair_under": 0.52,
-   "price_over": 1.95,
-   "price_under": 1.8,
-   "side": "over",
    "price": 1.95,
    "book": "tab",
-   "edge": 0.0649,
-   "tier": "A"
+   "price_over": 1.95,
+   "price_under": 1.8
   },
   "PR": {
    "line": 28.5,
-   "p_over": 0.564,
-   "p_under": 0.436,
-   "fair_over": 0.497,
-   "fair_under": 0.503,
-   "price_over": 1.85,
-   "price_under": 1.83,
-   "side": "over",
    "price": 1.85,
    "book": "unibet",
-   "edge": 0.0664,
-   "tier": "A"
+   "price_over": 1.85,
+   "price_under": 1.83
   },
   "3PM": {
    "line": 3.5,
-   "p_over": 0.489,
-   "p_under": 0.511,
-   "fair_over": 0.467,
-   "fair_under": 0.533,
-   "price_over": 2.0,
-   "price_under": 1.75,
-   "side": "over",
    "price": 2.0,
    "book": "tab",
-   "edge": 0.0224,
-   "tier": null
+   "price_over": 2.0,
+   "price_under": 1.75
   },
   "PA": {
    "line": 23.5,
@@ -312,61 +55,33 @@
   },
   "PTS": {
    "line": 21.5,
-   "p_over": 0.526,
-   "p_under": 0.474,
-   "fair_over": 0.48,
-   "fair_under": 0.52,
-   "price_over": 1.92,
-   "price_under": 1.77,
-   "side": "over",
    "price": 1.92,
    "book": "unibet",
-   "edge": 0.0468,
-   "tier": "B"
+   "price_over": 1.92,
+   "price_under": 1.77
   },
   "AST": {
    "line": 2.5,
-   "p_over": 0.473,
-   "p_under": 0.527,
-   "fair_over": 0.467,
-   "fair_under": 0.533,
-   "price_over": 2.0,
-   "price_under": 1.75,
-   "side": "over",
    "price": 2.0,
    "book": "tab",
-   "edge": 0.0066,
-   "tier": null
+   "price_over": 2.0,
+   "price_under": 1.75
   }
  },
  "lines_us": {
   "REB": {
    "line": 7.5,
-   "p_over": 0.507,
-   "p_under": 0.493,
-   "fair_over": 0.416,
-   "fair_under": 0.584,
-   "price_over": 2.25,
-   "price_under": 1.6,
-   "side": "over",
    "price": 2.25,
    "book": "betright",
-   "edge": 0.0919,
-   "tier": "A"
+   "price_over": 2.25,
+   "price_under": 1.6
   },
   "PTS": {
    "line": 21.5,
-   "p_over": 0.526,
-   "p_under": 0.474,
-   "fair_over": 0.521,
-   "fair_under": 0.479,
-   "price_over": 1.8,
-   "price_under": 1.96,
-   "side": "over",
    "price": 1.8,
    "book": "betright",
-   "edge": 0.0052,
-   "tier": null
+   "price_over": 1.8,
+   "price_under": 1.96
   }
  },
  "game_log": [
