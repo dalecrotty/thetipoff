@@ -2,89 +2,33 @@
  "player_id": -328,
  "player": "Kyrie Irving",
  "team": "Dallas",
- "opp": "Portland",
- "lines": {
-  "AST": {
-   "line": 5.5,
-   "price": 1.69,
-   "book": "pointsbetau",
-   "price_over": 2.15,
-   "price_under": 1.69
-  },
-  "3PM": {
-   "line": 2.5,
-   "price": 2.1,
-   "book": "pointsbetau",
-   "price_over": 1.71,
-   "price_under": 2.1
-  },
-  "RA": {
-   "line": 8.5,
-   "price": 2.1,
-   "book": "neds",
-   "price_over": 1.68,
-   "price_under": 2.1
-  },
-  "PRA": {
-   "line": 31.5,
-   "price": 1.8,
-   "book": "tab",
-   "price_over": 1.95,
-   "price_under": 1.8
-  },
-  "PA": {
-   "line": 27.5,
-   "price": 1.76,
-   "book": "unibet",
-   "price_over": 1.93,
-   "price_under": 1.76
-  },
-  "REB": {
-   "line": 3.5,
-   "price": 1.75,
-   "book": "neds",
-   "price_over": 1.75,
-   "price_under": 2.0
-  },
-  "PTS": {
-   "line": 21.5,
-   "price": 1.9,
-   "book": "pointsbetau",
-   "price_over": 1.9,
-   "price_under": 1.9
-  },
-  "PR": {
-   "line": 25.5,
-   "price": 1.87,
-   "book": "pointsbetau",
-   "price_over": 1.87,
-   "price_under": 1.87
-  }
- },
- "lines_us": {
-  "AST": {
-   "line": 5.5,
-   "price": 1.7,
-   "book": "betright",
-   "price_over": 2.1,
-   "price_under": 1.7
-  },
-  "REB": {
-   "line": 3.5,
-   "price": 2.15,
-   "book": "betright",
-   "price_over": 1.65,
-   "price_under": 2.15
-  },
-  "PTS": {
-   "line": 21.5,
-   "price": 1.88,
-   "book": "betright",
-   "price_over": 1.88,
-   "price_under": 1.88
-  }
- },
+ "lines": {},
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-10",
+   "opp": "Portland",
+   "venue": "H",
+   "game": "2026-12-10_dallas_vs_portland",
+   "starter": true,
+   "rest": "5",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 35.0,
+   "PTS": 18.0,
+   "REB": 4.0,
+   "AST": 6.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 6.0,
+   "FGA": 16.0,
+   "3PA": 5.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-04",
    "opp": "San Antonio",
@@ -298,30 +242,6 @@
    "FGA": 11.0,
    "3PA": 6.0,
    "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-09",
-   "opp": "Indiana",
-   "venue": "H",
-   "game": "2026-11-09_dallas_vs_indiana",
-   "starter": true,
-   "rest": "0",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 38.0,
-   "PTS": 35.0,
-   "REB": 0.0,
-   "AST": 4.0,
-   "3PM": 7.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 11.0,
-   "FGA": 18.0,
-   "3PA": 10.0,
-   "FTA": 7.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -1958,30 +1878,54 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-10",
+   "opp": "Portland",
+   "venue": "H",
+   "game": "2026-12-10_dallas_vs_portland",
+   "starter": true,
+   "rest": "5",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 35.0,
+   "PTS": 18.0,
+   "REB": 4.0,
+   "AST": 6.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 6.0,
+   "FGA": 16.0,
+   "3PA": 5.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 68,
+   "games": 69,
    "min_pg": 34.7,
    "PTS": {
-    "pg": 23.51,
-    "pm": 0.677
+    "pg": 23.43,
+    "pm": 0.675
    },
    "REB": {
     "pg": 4.51,
     "pm": 0.13
    },
    "AST": {
-    "pg": 4.71,
+    "pg": 4.72,
     "pm": 0.136
    },
    "3PM": {
-    "pg": 2.87,
-    "pm": 0.083
+    "pg": 2.83,
+    "pm": 0.081
    },
    "STL": {
-    "pg": 1.26,
+    "pg": 1.25,
     "pm": 0.036
    },
    "BLK": {
@@ -1989,104 +1933,104 @@
     "pm": 0.013
    },
    "TOV": {
-    "pg": 2.01,
-    "pm": 0.058
+    "pg": 1.99,
+    "pm": 0.057
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 32.3,
+   "min_pg": 32.0,
    "PTS": {
-    "pg": 19.4,
-    "pm": 0.601
+    "pg": 17.7,
+    "pm": 0.553
    },
    "REB": {
-    "pg": 3.8,
-    "pm": 0.118
+    "pg": 4.2,
+    "pm": 0.131
    },
    "AST": {
-    "pg": 5.4,
-    "pm": 0.167
+    "pg": 5.6,
+    "pm": 0.175
    },
    "3PM": {
-    "pg": 2.8,
-    "pm": 0.087
+    "pg": 2.1,
+    "pm": 0.066
    },
    "STL": {
     "pg": 0.9,
     "pm": 0.028
    },
    "BLK": {
-    "pg": 0.5,
-    "pm": 0.015
-   },
-   "TOV": {
-    "pg": 1.1,
-    "pm": 0.034
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 31.4,
-   "PTS": {
-    "pg": 14.6,
-    "pm": 0.465
-   },
-   "REB": {
-    "pg": 3.4,
-    "pm": 0.108
-   },
-   "AST": {
-    "pg": 6.4,
-    "pm": 0.204
-   },
-   "3PM": {
-    "pg": 1.6,
-    "pm": 0.051
-   },
-   "STL": {
-    "pg": 0.8,
-    "pm": 0.025
-   },
-   "BLK": {
     "pg": 0.6,
     "pm": 0.019
    },
    "TOV": {
-    "pg": 1.2,
-    "pm": 0.038
+    "pg": 0.9,
+    "pm": 0.028
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 33.0,
+   "PTS": {
+    "pg": 15.0,
+    "pm": 0.455
+   },
+   "REB": {
+    "pg": 4.0,
+    "pm": 0.121
+   },
+   "AST": {
+    "pg": 6.0,
+    "pm": 0.182
+   },
+   "3PM": {
+    "pg": 0.8,
+    "pm": 0.024
+   },
+   "STL": {
+    "pg": 0.6,
+    "pm": 0.018
+   },
+   "BLK": {
+    "pg": 0.8,
+    "pm": 0.024
+   },
+   "TOV": {
+    "pg": 1.0,
+    "pm": 0.03
    }
   },
   "home": {
-   "games": 36,
-   "min_pg": 33.7,
+   "games": 37,
+   "min_pg": 33.8,
    "PTS": {
-    "pg": 22.25,
-    "pm": 0.66
+    "pg": 22.14,
+    "pm": 0.656
    },
    "REB": {
-    "pg": 4.47,
-    "pm": 0.133
+    "pg": 4.46,
+    "pm": 0.132
    },
    "AST": {
-    "pg": 4.61,
-    "pm": 0.137
+    "pg": 4.65,
+    "pm": 0.138
    },
    "3PM": {
-    "pg": 2.42,
-    "pm": 0.072
+    "pg": 2.35,
+    "pm": 0.07
    },
    "STL": {
-    "pg": 1.08,
-    "pm": 0.032
+    "pg": 1.05,
+    "pm": 0.031
    },
    "BLK": {
-    "pg": 0.42,
-    "pm": 0.012
+    "pg": 0.43,
+    "pm": 0.013
    },
    "TOV": {
-    "pg": 1.67,
-    "pm": 0.049
+    "pg": 1.62,
+    "pm": 0.048
    }
   },
   "away": {
