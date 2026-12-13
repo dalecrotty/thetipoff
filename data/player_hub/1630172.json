@@ -5,13 +5,13 @@
  "projections": {
   "3PM": {
    "mean": 0.91,
-   "floor": 0.0,
+   "floor": 0.02,
    "ceiling": 2.16
   },
   "AST": {
-   "mean": 1.26,
+   "mean": 1.25,
    "floor": 0.0,
-   "ceiling": 3.04
+   "ceiling": 3.06
   },
   "BLK": {
    "mean": 0.37,
@@ -20,13 +20,13 @@
   },
   "PTS": {
    "mean": 5.26,
-   "floor": 0.18,
-   "ceiling": 10.92
+   "floor": 0.43,
+   "ceiling": 10.98
   },
   "REB": {
    "mean": 2.3,
-   "floor": 0.0,
-   "ceiling": 4.78
+   "floor": 0.04,
+   "ceiling": 4.74
   },
   "STL": {
    "mean": 0.74,
@@ -36,7 +36,7 @@
   "TOV": {
    "mean": 1.07,
    "floor": 0.0,
-   "ceiling": 2.07
+   "ceiling": 2.08
   },
   "PRA": {
    "mean": 8.82,
@@ -49,7 +49,7 @@
    "ceiling": 15.68
   },
   "PA": {
-   "mean": 6.51,
+   "mean": 6.52,
    "floor": 0.65,
    "ceiling": 13.3
   },
@@ -226,6 +226,34 @@
   }
  },
  "lines": {
+  "REB": {
+   "line": 2.5,
+   "p_over": 0.398,
+   "p_under": 0.602,
+   "fair_over": 0.437,
+   "fair_under": 0.563,
+   "price_over": 2.15,
+   "price_under": 1.67,
+   "side": "under",
+   "price": 1.67,
+   "book": "neds",
+   "edge": 0.039,
+   "tier": "B"
+  },
+  "PR": {
+   "line": 7.5,
+   "p_over": 0.505,
+   "p_under": 0.495,
+   "fair_over": 0.542,
+   "fair_under": 0.458,
+   "price_over": 1.73,
+   "price_under": 2.05,
+   "side": "under",
+   "price": 2.05,
+   "book": "neds",
+   "edge": 0.0376,
+   "tier": "B"
+  },
   "PTS": {
    "line": 5.5,
    "p_over": 0.478,
@@ -237,7 +265,7 @@
    "side": "under",
    "price": 1.9,
    "book": "neds",
-   "edge": 0.0285,
+   "edge": 0.0283,
    "tier": null
   }
  },
