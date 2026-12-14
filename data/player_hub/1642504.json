@@ -2,251 +2,231 @@
  "player_id": 1642504,
  "player": "Cormac Ryan",
  "team": "Milwaukee",
- "opp": "Dallas",
+ "projections": {
+  "3PM": {
+   "mean": 0.39,
+   "floor": 0.0,
+   "ceiling": 1.73
+  },
+  "AST": {
+   "mean": 0.26,
+   "floor": 0.0,
+   "ceiling": 1.59
+  },
+  "BLK": {
+   "mean": 0.02,
+   "floor": 0.0,
+   "ceiling": 0.91
+  },
+  "PTS": {
+   "mean": 2.01,
+   "floor": 0.0,
+   "ceiling": 7.67
+  },
+  "REB": {
+   "mean": 0.38,
+   "floor": 0.0,
+   "ceiling": 2.56
+  },
+  "STL": {
+   "mean": 0.14,
+   "floor": 0.0,
+   "ceiling": 0.94
+  },
+  "TOV": {
+   "mean": 0.24,
+   "floor": 0.0,
+   "ceiling": 1.63
+  },
+  "PRA": {
+   "mean": 2.65,
+   "floor": 0.0,
+   "ceiling": 11.36
+  },
+  "PR": {
+   "mean": 2.39,
+   "floor": 0.0,
+   "ceiling": 10.5
+  },
+  "PA": {
+   "mean": 2.27,
+   "floor": 0.0,
+   "ceiling": 9.05
+  },
+  "RA": {
+   "mean": 0.64,
+   "floor": 0.0,
+   "ceiling": 3.94
+  }
+ },
+ "minutes": {
+  "value": 3,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 12,
+   "min_pg": 23.0,
+   "PTS": {
+    "pg": 13.58,
+    "pm": 0.591
+   },
+   "REB": {
+    "pg": 2.5,
+    "pm": 0.109
+   },
+   "AST": {
+    "pg": 1.67,
+    "pm": 0.073
+   },
+   "3PM": {
+    "pg": 2.42,
+    "pm": 0.105
+   },
+   "STL": {
+    "pg": 0.92,
+    "pm": 0.04
+   },
+   "BLK": {
+    "pg": 0.25,
+    "pm": 0.011
+   },
+   "TOV": {
+    "pg": 1.5,
+    "pm": 0.065
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 26.3,
+   "PTS": {
+    "pg": 15.6,
+    "pm": 0.592
+   },
+   "REB": {
+    "pg": 3.0,
+    "pm": 0.114
+   },
+   "AST": {
+    "pg": 1.9,
+    "pm": 0.072
+   },
+   "3PM": {
+    "pg": 2.8,
+    "pm": 0.106
+   },
+   "STL": {
+    "pg": 1.0,
+    "pm": 0.038
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.008
+   },
+   "TOV": {
+    "pg": 1.8,
+    "pm": 0.068
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 27.1,
+   "PTS": {
+    "pg": 17.2,
+    "pm": 0.635
+   },
+   "REB": {
+    "pg": 4.4,
+    "pm": 0.162
+   },
+   "AST": {
+    "pg": 2.0,
+    "pm": 0.074
+   },
+   "3PM": {
+    "pg": 3.2,
+    "pm": 0.118
+   },
+   "STL": {
+    "pg": 0.4,
+    "pm": 0.015
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.007
+   },
+   "TOV": {
+    "pg": 2.0,
+    "pm": 0.074
+   }
+  },
+  "home": {
+   "games": 5,
+   "min_pg": 24.8,
+   "PTS": {
+    "pg": 14.6,
+    "pm": 0.59
+   },
+   "REB": {
+    "pg": 2.2,
+    "pm": 0.089
+   },
+   "AST": {
+    "pg": 1.6,
+    "pm": 0.065
+   },
+   "3PM": {
+    "pg": 2.6,
+    "pm": 0.105
+   },
+   "STL": {
+    "pg": 1.6,
+    "pm": 0.065
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.008
+   },
+   "TOV": {
+    "pg": 1.8,
+    "pm": 0.073
+   }
+  },
+  "away": {
+   "games": 7,
+   "min_pg": 21.7,
+   "PTS": {
+    "pg": 12.86,
+    "pm": 0.592
+   },
+   "REB": {
+    "pg": 2.71,
+    "pm": 0.125
+   },
+   "AST": {
+    "pg": 1.71,
+    "pm": 0.079
+   },
+   "3PM": {
+    "pg": 2.29,
+    "pm": 0.105
+   },
+   "STL": {
+    "pg": 0.43,
+    "pm": 0.02
+   },
+   "BLK": {
+    "pg": 0.29,
+    "pm": 0.013
+   },
+   "TOV": {
+    "pg": 1.29,
+    "pm": 0.059
+   }
+  }
+ },
  "lines": {},
  "lines_us": {},
- "recent_games": [
-  {
-   "date": "2026-12-12",
-   "opp": "Memphis",
-   "venue": "R",
-   "game": "2026-12-12_memphis_vs_milwaukee",
-   "starter": false,
-   "rest": "243",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 5.0,
-   "PTS": 6.0,
-   "REB": 2.0,
-   "AST": 1.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 3.0,
-   "3PA": 2.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-12",
-   "opp": "Philadelphia",
-   "venue": "R",
-   "game": "2026-04-12_milwaukee_vs_philadelphia",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 38.2,
-   "PTS": 22.0,
-   "REB": 10.0,
-   "AST": 4.0,
-   "3PM": 3.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 8.0,
-   "FGA": 20.0,
-   "3PA": 12.0,
-   "FTA": 3.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-10",
-   "opp": "Brooklyn",
-   "venue": "H",
-   "game": "2026-04-10_brooklyn_vs_milwaukee",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 34.0,
-   "PTS": 28.0,
-   "REB": 5.0,
-   "AST": 3.0,
-   "3PM": 5.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 3.0,
-   "FGM": 10.0,
-   "FGA": 17.0,
-   "3PA": 9.0,
-   "FTA": 3.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-08",
-   "opp": "Detroit",
-   "venue": "R",
-   "game": "2026-04-08_detroit_vs_milwaukee",
-   "starter": false,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 24.5,
-   "PTS": 16.0,
-   "REB": 0.0,
-   "AST": 0.0,
-   "3PM": 3.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 2.0,
-   "FGM": 6.0,
-   "FGA": 9.0,
-   "3PA": 6.0,
-   "FTA": 1.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-07",
-   "opp": "Brooklyn",
-   "venue": "R",
-   "game": "2026-04-07_brooklyn_vs_milwaukee",
-   "starter": false,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 33.7,
-   "PTS": 14.0,
-   "REB": 5.0,
-   "AST": 2.0,
-   "3PM": 3.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 5.0,
-   "FGA": 12.0,
-   "3PA": 6.0,
-   "FTA": 2.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-05",
-   "opp": "Memphis",
-   "venue": "H",
-   "game": "2026-04-05_memphis_vs_milwaukee",
-   "starter": false,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 29.4,
-   "PTS": 21.0,
-   "REB": 4.0,
-   "AST": 3.0,
-   "3PM": 3.0,
-   "STL": 5.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 7.0,
-   "FGA": 8.0,
-   "3PA": 4.0,
-   "FTA": 4.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-03",
-   "opp": "Boston",
-   "venue": "H",
-   "game": "2026-04-03_boston_vs_milwaukee",
-   "starter": false,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 32.8,
-   "PTS": 11.0,
-   "REB": 1.0,
-   "AST": 2.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 2.0,
-   "FGM": 2.0,
-   "FGA": 7.0,
-   "3PA": 4.0,
-   "FTA": 5.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-04-01",
-   "opp": "Houston",
-   "venue": "R",
-   "game": "2026-04-01_houston_vs_milwaukee",
-   "starter": false,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 38.2,
-   "PTS": 25.0,
-   "REB": 2.0,
-   "AST": 4.0,
-   "3PM": 4.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 9.0,
-   "FGA": 14.0,
-   "3PA": 7.0,
-   "FTA": 3.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-03-29",
-   "opp": "LA Clippers",
-   "venue": "H",
-   "game": "2026-03-29_la-clippers_vs_milwaukee",
-   "starter": false,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 20.4,
-   "PTS": 13.0,
-   "REB": 0.0,
-   "AST": 0.0,
-   "3PM": 3.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 4.0,
-   "FGA": 6.0,
-   "3PA": 5.0,
-   "FTA": 2.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-03-28",
-   "opp": "San Antonio",
-   "venue": "H",
-   "game": "2026-03-28_milwaukee_vs_san-antonio",
-   "starter": false,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 7.2,
-   "PTS": 0.0,
-   "REB": 1.0,
-   "AST": 0.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 0.0,
-   "FGA": 2.0,
-   "3PA": 1.0,
-   "FTA": 0.0,
-   "season": "2025-26",
-   "phase": "regular"
-  }
- ],
  "game_log": [
   {
    "date": "2026-03-19",
@@ -537,168 +517,248 @@
    "phase": "regular"
   }
  ],
- "splits": {
-  "season": {
-   "games": 12,
-   "min_pg": 23.0,
-   "PTS": {
-    "pg": 13.58,
-    "pm": 0.591
-   },
-   "REB": {
-    "pg": 2.5,
-    "pm": 0.109
-   },
-   "AST": {
-    "pg": 1.67,
-    "pm": 0.073
-   },
-   "3PM": {
-    "pg": 2.42,
-    "pm": 0.105
-   },
-   "STL": {
-    "pg": 0.92,
-    "pm": 0.04
-   },
-   "BLK": {
-    "pg": 0.25,
-    "pm": 0.011
-   },
-   "TOV": {
-    "pg": 1.5,
-    "pm": 0.065
-   }
+ "recent_games": [
+  {
+   "date": "2026-12-12",
+   "opp": "Memphis",
+   "venue": "R",
+   "game": "2026-12-12_memphis_vs_milwaukee",
+   "starter": false,
+   "rest": "243",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 5.0,
+   "PTS": 6.0,
+   "REB": 2.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 3.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l10": {
-   "games": 10,
-   "min_pg": 26.3,
-   "PTS": {
-    "pg": 15.6,
-    "pm": 0.592
-   },
-   "REB": {
-    "pg": 3.0,
-    "pm": 0.114
-   },
-   "AST": {
-    "pg": 1.9,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 2.8,
-    "pm": 0.106
-   },
-   "STL": {
-    "pg": 1.0,
-    "pm": 0.038
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.008
-   },
-   "TOV": {
-    "pg": 1.8,
-    "pm": 0.068
-   }
+  {
+   "date": "2026-04-12",
+   "opp": "Philadelphia",
+   "venue": "R",
+   "game": "2026-04-12_milwaukee_vs_philadelphia",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 38.2,
+   "PTS": 22.0,
+   "REB": 10.0,
+   "AST": 4.0,
+   "3PM": 3.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 8.0,
+   "FGA": 20.0,
+   "3PA": 12.0,
+   "FTA": 3.0,
+   "season": "2025-26",
+   "phase": "regular"
   },
-  "l5": {
-   "games": 5,
-   "min_pg": 27.1,
-   "PTS": {
-    "pg": 17.2,
-    "pm": 0.635
-   },
-   "REB": {
-    "pg": 4.4,
-    "pm": 0.162
-   },
-   "AST": {
-    "pg": 2.0,
-    "pm": 0.074
-   },
-   "3PM": {
-    "pg": 3.2,
-    "pm": 0.118
-   },
-   "STL": {
-    "pg": 0.4,
-    "pm": 0.015
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.007
-   },
-   "TOV": {
-    "pg": 2.0,
-    "pm": 0.074
-   }
+  {
+   "date": "2026-04-10",
+   "opp": "Brooklyn",
+   "venue": "H",
+   "game": "2026-04-10_brooklyn_vs_milwaukee",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 34.0,
+   "PTS": 28.0,
+   "REB": 5.0,
+   "AST": 3.0,
+   "3PM": 5.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 10.0,
+   "FGA": 17.0,
+   "3PA": 9.0,
+   "FTA": 3.0,
+   "season": "2025-26",
+   "phase": "regular"
   },
-  "home": {
-   "games": 5,
-   "min_pg": 24.8,
-   "PTS": {
-    "pg": 14.6,
-    "pm": 0.59
-   },
-   "REB": {
-    "pg": 2.2,
-    "pm": 0.089
-   },
-   "AST": {
-    "pg": 1.6,
-    "pm": 0.065
-   },
-   "3PM": {
-    "pg": 2.6,
-    "pm": 0.105
-   },
-   "STL": {
-    "pg": 1.6,
-    "pm": 0.065
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.008
-   },
-   "TOV": {
-    "pg": 1.8,
-    "pm": 0.073
-   }
+  {
+   "date": "2026-04-08",
+   "opp": "Detroit",
+   "venue": "R",
+   "game": "2026-04-08_detroit_vs_milwaukee",
+   "starter": false,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 24.5,
+   "PTS": 16.0,
+   "REB": 0.0,
+   "AST": 0.0,
+   "3PM": 3.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 2.0,
+   "FGM": 6.0,
+   "FGA": 9.0,
+   "3PA": 6.0,
+   "FTA": 1.0,
+   "season": "2025-26",
+   "phase": "regular"
   },
-  "away": {
-   "games": 7,
-   "min_pg": 21.7,
-   "PTS": {
-    "pg": 12.86,
-    "pm": 0.592
-   },
-   "REB": {
-    "pg": 2.71,
-    "pm": 0.125
-   },
-   "AST": {
-    "pg": 1.71,
-    "pm": 0.079
-   },
-   "3PM": {
-    "pg": 2.29,
-    "pm": 0.105
-   },
-   "STL": {
-    "pg": 0.43,
-    "pm": 0.02
-   },
-   "BLK": {
-    "pg": 0.29,
-    "pm": 0.013
-   },
-   "TOV": {
-    "pg": 1.29,
-    "pm": 0.059
-   }
+  {
+   "date": "2026-04-07",
+   "opp": "Brooklyn",
+   "venue": "R",
+   "game": "2026-04-07_brooklyn_vs_milwaukee",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 33.7,
+   "PTS": 14.0,
+   "REB": 5.0,
+   "AST": 2.0,
+   "3PM": 3.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 5.0,
+   "FGA": 12.0,
+   "3PA": 6.0,
+   "FTA": 2.0,
+   "season": "2025-26",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-04-05",
+   "opp": "Memphis",
+   "venue": "H",
+   "game": "2026-04-05_memphis_vs_milwaukee",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 29.4,
+   "PTS": 21.0,
+   "REB": 4.0,
+   "AST": 3.0,
+   "3PM": 3.0,
+   "STL": 5.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 7.0,
+   "FGA": 8.0,
+   "3PA": 4.0,
+   "FTA": 4.0,
+   "season": "2025-26",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-04-03",
+   "opp": "Boston",
+   "venue": "H",
+   "game": "2026-04-03_boston_vs_milwaukee",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 32.8,
+   "PTS": 11.0,
+   "REB": 1.0,
+   "AST": 2.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 2.0,
+   "FGM": 2.0,
+   "FGA": 7.0,
+   "3PA": 4.0,
+   "FTA": 5.0,
+   "season": "2025-26",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-04-01",
+   "opp": "Houston",
+   "venue": "R",
+   "game": "2026-04-01_houston_vs_milwaukee",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 38.2,
+   "PTS": 25.0,
+   "REB": 2.0,
+   "AST": 4.0,
+   "3PM": 4.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 9.0,
+   "FGA": 14.0,
+   "3PA": 7.0,
+   "FTA": 3.0,
+   "season": "2025-26",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-03-29",
+   "opp": "LA Clippers",
+   "venue": "H",
+   "game": "2026-03-29_la-clippers_vs_milwaukee",
+   "starter": false,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 20.4,
+   "PTS": 13.0,
+   "REB": 0.0,
+   "AST": 0.0,
+   "3PM": 3.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 6.0,
+   "3PA": 5.0,
+   "FTA": 2.0,
+   "season": "2025-26",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-03-28",
+   "opp": "San Antonio",
+   "venue": "H",
+   "game": "2026-03-28_milwaukee_vs_san-antonio",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 7.2,
+   "PTS": 0.0,
+   "REB": 1.0,
+   "AST": 0.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 0.0,
+   "FGA": 2.0,
+   "3PA": 1.0,
+   "FTA": 0.0,
+   "season": "2025-26",
+   "phase": "regular"
   }
- },
- "metered": true,
- "members": "https://thedropcoverage.com/pricing"
+ ],
+ "with_without_tonight": [],
+ "opp": "Dallas"
 }

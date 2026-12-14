@@ -2,267 +2,359 @@
  "player_id": 1628997,
  "player": "Caleb Martin",
  "team": "Dallas",
- "opp": "Milwaukee",
+ "projections": {
+  "3PM": {
+   "mean": 1.3,
+   "floor": 0.0,
+   "ceiling": 3.03
+  },
+  "AST": {
+   "mean": 3.3,
+   "floor": 1.02,
+   "ceiling": 6.01
+  },
+  "BLK": {
+   "mean": 0.31,
+   "floor": 0.01,
+   "ceiling": 1.04
+  },
+  "PTS": {
+   "mean": 7.5,
+   "floor": 0.9,
+   "ceiling": 14.05
+  },
+  "REB": {
+   "mean": 4.14,
+   "floor": 1.31,
+   "ceiling": 7.27
+  },
+  "STL": {
+   "mean": 1.4,
+   "floor": 0.0,
+   "ceiling": 2.94
+  },
+  "TOV": {
+   "mean": 0.9,
+   "floor": 0.0,
+   "ceiling": 2.03
+  },
+  "PRA": {
+   "mean": 14.94,
+   "floor": 5.56,
+   "ceiling": 24.11
+  },
+  "PR": {
+   "mean": 11.64,
+   "floor": 3.58,
+   "ceiling": 19.59
+  },
+  "PA": {
+   "mean": 10.8,
+   "floor": 2.92,
+   "ceiling": 19.1
+  },
+  "RA": {
+   "mean": 7.44,
+   "floor": 3.32,
+   "ceiling": 12.16
+  }
+ },
+ "minutes": {
+  "value": 24,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 119,
+   "min_pg": 20.3,
+   "PTS": {
+    "pg": 5.78,
+    "pm": 0.284
+   },
+   "REB": {
+    "pg": 3.16,
+    "pm": 0.155
+   },
+   "AST": {
+    "pg": 1.83,
+    "pm": 0.09
+   },
+   "3PM": {
+    "pg": 0.66,
+    "pm": 0.032
+   },
+   "STL": {
+    "pg": 0.89,
+    "pm": 0.044
+   },
+   "BLK": {
+    "pg": 0.34,
+    "pm": 0.017
+   },
+   "TOV": {
+    "pg": 0.91,
+    "pm": 0.045
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 23.6,
+   "PTS": {
+    "pg": 8.0,
+    "pm": 0.339
+   },
+   "REB": {
+    "pg": 4.3,
+    "pm": 0.182
+   },
+   "AST": {
+    "pg": 3.8,
+    "pm": 0.161
+   },
+   "3PM": {
+    "pg": 1.6,
+    "pm": 0.068
+   },
+   "STL": {
+    "pg": 1.8,
+    "pm": 0.076
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.008
+   },
+   "TOV": {
+    "pg": 0.9,
+    "pm": 0.038
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 21.8,
+   "PTS": {
+    "pg": 7.6,
+    "pm": 0.349
+   },
+   "REB": {
+    "pg": 4.0,
+    "pm": 0.183
+   },
+   "AST": {
+    "pg": 3.4,
+    "pm": 0.156
+   },
+   "3PM": {
+    "pg": 1.6,
+    "pm": 0.073
+   },
+   "STL": {
+    "pg": 2.0,
+    "pm": 0.092
+   },
+   "BLK": {
+    "pg": 0.4,
+    "pm": 0.018
+   },
+   "TOV": {
+    "pg": 1.0,
+    "pm": 0.046
+   }
+  },
+  "home": {
+   "games": 58,
+   "min_pg": 19.9,
+   "PTS": {
+    "pg": 5.9,
+    "pm": 0.296
+   },
+   "REB": {
+    "pg": 3.05,
+    "pm": 0.153
+   },
+   "AST": {
+    "pg": 1.83,
+    "pm": 0.092
+   },
+   "3PM": {
+    "pg": 0.62,
+    "pm": 0.031
+   },
+   "STL": {
+    "pg": 0.95,
+    "pm": 0.048
+   },
+   "BLK": {
+    "pg": 0.33,
+    "pm": 0.016
+   },
+   "TOV": {
+    "pg": 0.97,
+    "pm": 0.048
+   }
+  },
+  "away": {
+   "games": 61,
+   "min_pg": 20.7,
+   "PTS": {
+    "pg": 5.67,
+    "pm": 0.274
+   },
+   "REB": {
+    "pg": 3.26,
+    "pm": 0.158
+   },
+   "AST": {
+    "pg": 1.84,
+    "pm": 0.089
+   },
+   "3PM": {
+    "pg": 0.69,
+    "pm": 0.033
+   },
+   "STL": {
+    "pg": 0.84,
+    "pm": 0.04
+   },
+   "BLK": {
+    "pg": 0.34,
+    "pm": 0.017
+   },
+   "TOV": {
+    "pg": 0.85,
+    "pm": 0.041
+   }
+  }
+ },
  "lines": {
+  "RA": {
+   "line": 6.5,
+   "p_over": 0.615,
+   "p_under": 0.385,
+   "fair_over": 0.495,
+   "fair_under": 0.505,
+   "price_over": 1.9,
+   "price_under": 1.86,
+   "side": "over",
+   "price": 1.9,
+   "book": "sportsbet",
+   "edge": 0.1201,
+   "tier": "A"
+  },
+  "PRA": {
+   "line": 12.5,
+   "p_over": 0.631,
+   "p_under": 0.369,
+   "fair_over": 0.539,
+   "fair_under": 0.461,
+   "price_over": 1.73,
+   "price_under": 2.02,
+   "side": "over",
+   "price": 1.73,
+   "book": "neds",
+   "edge": 0.0919,
+   "tier": "A"
+  },
+  "PR": {
+   "line": 9.5,
+   "p_over": 0.633,
+   "p_under": 0.367,
+   "fair_over": 0.536,
+   "fair_under": 0.464,
+   "price_over": 1.75,
+   "price_under": 2.02,
+   "side": "over",
+   "price": 1.75,
+   "book": "neds",
+   "edge": 0.0975,
+   "tier": "A"
+  },
+  "PA": {
+   "line": 9.5,
+   "p_over": 0.584,
+   "p_under": 0.416,
+   "fair_over": 0.473,
+   "fair_under": 0.527,
+   "price_over": 1.94,
+   "price_under": 1.74,
+   "side": "over",
+   "price": 1.94,
+   "book": "unibet",
+   "edge": 0.1109,
+   "tier": "A"
+  },
+  "PTS": {
+   "line": 6.5,
+   "p_over": 0.577,
+   "p_under": 0.423,
+   "fair_over": 0.468,
+   "fair_under": 0.532,
+   "price_over": 2.05,
+   "price_under": 1.8,
+   "side": "over",
+   "price": 2.05,
+   "book": "pointsbetau",
+   "edge": 0.1095,
+   "tier": "A"
+  },
+  "REB": {
+   "line": 3.5,
+   "p_over": 0.566,
+   "p_under": 0.434,
+   "fair_over": 0.479,
+   "fair_under": 0.521,
+   "price_over": 1.96,
+   "price_under": 1.8,
+   "side": "over",
+   "price": 1.96,
+   "book": "sportsbet",
+   "edge": 0.0877,
+   "tier": "A"
+  },
+  "AST": {
+   "line": 2.5,
+   "p_over": 0.613,
+   "p_under": 0.387,
+   "fair_over": 0.541,
+   "fair_under": 0.459,
+   "price_over": 1.74,
+   "price_under": 2.05,
+   "side": "over",
+   "price": 1.74,
+   "book": "pointsbetau",
+   "edge": 0.0723,
+   "tier": "A"
+  },
   "3PM": {
    "line": 0.5,
-   "price": 1.44,
+   "p_over": 0.704,
+   "p_under": 0.296,
+   "fair_over": 0.641,
+   "fair_under": 0.359,
+   "price_over": 1.43,
+   "price_under": 2.55,
+   "side": "over",
+   "price": 1.43,
    "book": "unibet",
-   "price_over": 1.44,
-   "price_under": 2.55
+   "edge": 0.0629,
+   "tier": "B"
   }
  },
  "lines_us": {
-  "3PM": {
-   "line": 1.5,
-   "price": 2.64,
-   "book": "draftkings",
-   "price_over": 2.64,
-   "price_under": 1.46
+  "REB": {
+   "line": 3.5,
+   "p_over": 0.566,
+   "p_under": 0.434,
+   "fair_over": 0.515,
+   "fair_under": 0.485,
+   "price_over": 1.83,
+   "price_under": 1.94,
+   "side": "over",
+   "price": 1.83,
+   "book": "betright",
+   "edge": 0.0518,
+   "tier": "B"
   }
  },
- "recent_games": [
-  {
-   "date": "2026-12-10",
-   "opp": "Portland",
-   "venue": "H",
-   "game": "2026-12-10_dallas_vs_portland",
-   "starter": true,
-   "rest": "12",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 16.0,
-   "PTS": 7.0,
-   "REB": 3.0,
-   "AST": 2.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 6.0,
-   "3PA": 3.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-27",
-   "opp": "Phoenix",
-   "venue": "R",
-   "game": "2026-11-27_dallas_vs_phoenix",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 14.0,
-   "PTS": 5.0,
-   "REB": 3.0,
-   "AST": 4.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 6.0,
-   "3PA": 5.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-24",
-   "opp": "Denver",
-   "venue": "R",
-   "game": "2026-11-24_dallas_vs_denver",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 30.0,
-   "PTS": 13.0,
-   "REB": 4.0,
-   "AST": 4.0,
-   "3PM": 3.0,
-   "STL": 5.0,
-   "BLK": 2.0,
-   "TOV": 1.0,
-   "FGM": 5.0,
-   "FGA": 8.0,
-   "3PA": 6.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-22",
-   "opp": "Utah",
-   "venue": "R",
-   "game": "2026-11-22_dallas_vs_utah",
-   "starter": true,
-   "rest": "0",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 29.0,
-   "PTS": 13.0,
-   "REB": 6.0,
-   "AST": 4.0,
-   "3PM": 3.0,
-   "STL": 4.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 5.0,
-   "FGA": 9.0,
-   "3PA": 5.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-21",
-   "opp": "LA Clippers",
-   "venue": "H",
-   "game": "2026-11-21_dallas_vs_la-clippers",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 20.0,
-   "PTS": 0.0,
-   "REB": 4.0,
-   "AST": 3.0,
-   "3PM": 0.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 0.0,
-   "FGA": 3.0,
-   "3PA": 1.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-18",
-   "opp": "Golden State",
-   "venue": "H",
-   "game": "2026-11-18_dallas_vs_golden-state",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 20.0,
-   "PTS": 8.0,
-   "REB": 5.0,
-   "AST": 3.0,
-   "3PM": 2.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 3.0,
-   "FGA": 6.0,
-   "3PA": 4.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-15",
-   "opp": "Boston",
-   "venue": "R",
-   "game": "2026-11-15_boston_vs_dallas",
-   "starter": true,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 34.0,
-   "PTS": 12.0,
-   "REB": 5.0,
-   "AST": 5.0,
-   "3PM": 4.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 4.0,
-   "FGA": 8.0,
-   "3PA": 5.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-14",
-   "opp": "Cleveland",
-   "venue": "R",
-   "game": "2026-11-14_cleveland_vs_dallas",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 33.0,
-   "PTS": 15.0,
-   "REB": 8.0,
-   "AST": 3.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 6.0,
-   "FGA": 7.0,
-   "3PA": 2.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-12",
-   "opp": "Minnesota",
-   "venue": "R",
-   "game": "2026-11-12_dallas_vs_minnesota",
-   "starter": true,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 21.0,
-   "PTS": 7.0,
-   "REB": 2.0,
-   "AST": 5.0,
-   "3PM": 1.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 3.0,
-   "FGA": 6.0,
-   "3PA": 3.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-09",
-   "opp": "Indiana",
-   "venue": "H",
-   "game": "2026-11-09_dallas_vs_indiana",
-   "starter": true,
-   "rest": "0",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 19.0,
-   "PTS": 0.0,
-   "REB": 3.0,
-   "AST": 5.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 0.0,
-   "FGA": 2.0,
-   "3PA": 0.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  }
- ],
  "game_log": [
   {
    "date": "2024-10-23",
@@ -3121,168 +3213,256 @@
    "phase": "regular"
   }
  ],
- "splits": {
-  "season": {
-   "games": 119,
-   "min_pg": 20.3,
-   "PTS": {
-    "pg": 5.78,
-    "pm": 0.284
-   },
-   "REB": {
-    "pg": 3.16,
-    "pm": 0.155
-   },
-   "AST": {
-    "pg": 1.83,
-    "pm": 0.09
-   },
-   "3PM": {
-    "pg": 0.66,
-    "pm": 0.032
-   },
-   "STL": {
-    "pg": 0.89,
-    "pm": 0.044
-   },
-   "BLK": {
-    "pg": 0.34,
-    "pm": 0.017
-   },
-   "TOV": {
-    "pg": 0.91,
-    "pm": 0.045
-   }
+ "recent_games": [
+  {
+   "date": "2026-12-10",
+   "opp": "Portland",
+   "venue": "H",
+   "game": "2026-12-10_dallas_vs_portland",
+   "starter": true,
+   "rest": "12",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 16.0,
+   "PTS": 7.0,
+   "REB": 3.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 6.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l10": {
-   "games": 10,
-   "min_pg": 23.6,
-   "PTS": {
-    "pg": 8.0,
-    "pm": 0.339
-   },
-   "REB": {
-    "pg": 4.3,
-    "pm": 0.182
-   },
-   "AST": {
-    "pg": 3.8,
-    "pm": 0.161
-   },
-   "3PM": {
-    "pg": 1.6,
-    "pm": 0.068
-   },
-   "STL": {
-    "pg": 1.8,
-    "pm": 0.076
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.008
-   },
-   "TOV": {
-    "pg": 0.9,
-    "pm": 0.038
-   }
+  {
+   "date": "2026-11-27",
+   "opp": "Phoenix",
+   "venue": "R",
+   "game": "2026-11-27_dallas_vs_phoenix",
+   "starter": true,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 14.0,
+   "PTS": 5.0,
+   "REB": 3.0,
+   "AST": 4.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 6.0,
+   "3PA": 5.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l5": {
-   "games": 5,
-   "min_pg": 21.8,
-   "PTS": {
-    "pg": 7.6,
-    "pm": 0.349
-   },
-   "REB": {
-    "pg": 4.0,
-    "pm": 0.183
-   },
-   "AST": {
-    "pg": 3.4,
-    "pm": 0.156
-   },
-   "3PM": {
-    "pg": 1.6,
-    "pm": 0.073
-   },
-   "STL": {
-    "pg": 2.0,
-    "pm": 0.092
-   },
-   "BLK": {
-    "pg": 0.4,
-    "pm": 0.018
-   },
-   "TOV": {
-    "pg": 1.0,
-    "pm": 0.046
-   }
+  {
+   "date": "2026-11-24",
+   "opp": "Denver",
+   "venue": "R",
+   "game": "2026-11-24_dallas_vs_denver",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 30.0,
+   "PTS": 13.0,
+   "REB": 4.0,
+   "AST": 4.0,
+   "3PM": 3.0,
+   "STL": 5.0,
+   "BLK": 2.0,
+   "TOV": 1.0,
+   "FGM": 5.0,
+   "FGA": 8.0,
+   "3PA": 6.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "home": {
-   "games": 58,
-   "min_pg": 19.9,
-   "PTS": {
-    "pg": 5.9,
-    "pm": 0.296
-   },
-   "REB": {
-    "pg": 3.05,
-    "pm": 0.153
-   },
-   "AST": {
-    "pg": 1.83,
-    "pm": 0.092
-   },
-   "3PM": {
-    "pg": 0.62,
-    "pm": 0.031
-   },
-   "STL": {
-    "pg": 0.95,
-    "pm": 0.048
-   },
-   "BLK": {
-    "pg": 0.33,
-    "pm": 0.016
-   },
-   "TOV": {
-    "pg": 0.97,
-    "pm": 0.048
-   }
+  {
+   "date": "2026-11-22",
+   "opp": "Utah",
+   "venue": "R",
+   "game": "2026-11-22_dallas_vs_utah",
+   "starter": true,
+   "rest": "0",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 29.0,
+   "PTS": 13.0,
+   "REB": 6.0,
+   "AST": 4.0,
+   "3PM": 3.0,
+   "STL": 4.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 5.0,
+   "FGA": 9.0,
+   "3PA": 5.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "away": {
-   "games": 61,
-   "min_pg": 20.7,
-   "PTS": {
-    "pg": 5.67,
-    "pm": 0.274
-   },
-   "REB": {
-    "pg": 3.26,
-    "pm": 0.158
-   },
-   "AST": {
-    "pg": 1.84,
-    "pm": 0.089
-   },
-   "3PM": {
-    "pg": 0.69,
-    "pm": 0.033
-   },
-   "STL": {
-    "pg": 0.84,
-    "pm": 0.04
-   },
-   "BLK": {
-    "pg": 0.34,
-    "pm": 0.017
-   },
-   "TOV": {
-    "pg": 0.85,
-    "pm": 0.041
-   }
+  {
+   "date": "2026-11-21",
+   "opp": "LA Clippers",
+   "venue": "H",
+   "game": "2026-11-21_dallas_vs_la-clippers",
+   "starter": true,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 20.0,
+   "PTS": 0.0,
+   "REB": 4.0,
+   "AST": 3.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 0.0,
+   "FGA": 3.0,
+   "3PA": 1.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-18",
+   "opp": "Golden State",
+   "venue": "H",
+   "game": "2026-11-18_dallas_vs_golden-state",
+   "starter": true,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 20.0,
+   "PTS": 8.0,
+   "REB": 5.0,
+   "AST": 3.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 3.0,
+   "FGA": 6.0,
+   "3PA": 4.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-15",
+   "opp": "Boston",
+   "venue": "R",
+   "game": "2026-11-15_boston_vs_dallas",
+   "starter": true,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 34.0,
+   "PTS": 12.0,
+   "REB": 5.0,
+   "AST": 5.0,
+   "3PM": 4.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 8.0,
+   "3PA": 5.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-14",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-11-14_cleveland_vs_dallas",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 15.0,
+   "REB": 8.0,
+   "AST": 3.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 6.0,
+   "FGA": 7.0,
+   "3PA": 2.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-12",
+   "opp": "Minnesota",
+   "venue": "R",
+   "game": "2026-11-12_dallas_vs_minnesota",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 21.0,
+   "PTS": 7.0,
+   "REB": 2.0,
+   "AST": 5.0,
+   "3PM": 1.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 3.0,
+   "FGA": 6.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-09",
+   "opp": "Indiana",
+   "venue": "H",
+   "game": "2026-11-09_dallas_vs_indiana",
+   "starter": true,
+   "rest": "0",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 19.0,
+   "PTS": 0.0,
+   "REB": 3.0,
+   "AST": 5.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 0.0,
+   "FGA": 2.0,
+   "3PA": 0.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
- },
- "metered": true,
- "members": "https://thedropcoverage.com/pricing"
+ ],
+ "with_without_tonight": [
+  {
+   "star": "Kyrie Irving",
+   "n_without": 75,
+   "PTS": -2.1,
+   "REB": -0.6,
+   "AST": -1.0
+  }
+ ],
+ "opp": "Milwaukee"
 }
