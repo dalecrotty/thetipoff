@@ -2,10 +2,34 @@
  "player_id": 1631169,
  "player": "Josh Minott",
  "team": "Brooklyn",
- "opp": "Boston",
+ "opp": "Detroit",
  "lines": {},
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-13",
+   "opp": "Boston",
+   "venue": "H",
+   "game": "2026-12-13_boston_vs_brooklyn",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 8.0,
+   "PTS": 3.0,
+   "REB": 0.0,
+   "AST": 0.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 1.0,
+   "FGA": 3.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-07",
    "opp": "Chicago",
@@ -14,7 +38,7 @@
    "starter": false,
    "rest": "9",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 5.0,
    "PTS": 0.0,
    "REB": 1.0,
@@ -86,7 +110,7 @@
    "starter": false,
    "rest": "3",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 4.0,
    "PTS": 0.0,
    "REB": 0.0,
@@ -221,30 +245,6 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-10-25",
-   "opp": "Indiana",
-   "venue": "H",
-   "game": "2026-10-25_brooklyn_vs_indiana",
-   "starter": false,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 21.0,
-   "PTS": 15.0,
-   "REB": 8.0,
-   "AST": 2.0,
-   "3PM": 3.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 4.0,
-   "FGA": 12.0,
-   "3PA": 10.0,
-   "FTA": 4.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -304,7 +304,7 @@
    "starter": false,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 5.0,
    "PTS": 0.0,
    "REB": 1.0,
@@ -952,7 +952,7 @@
    "starter": false,
    "rest": "5",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 1.0,
    "PTS": 0.0,
    "REB": 1.0,
@@ -976,7 +976,7 @@
    "starter": false,
    "rest": "4",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 5.0,
    "PTS": 2.0,
    "REB": 3.0,
@@ -1408,7 +1408,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 32.9,
    "PTS": 11.0,
    "REB": 15.0,
@@ -1768,7 +1768,7 @@
    "starter": false,
    "rest": "0",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 12.7,
    "PTS": 0.0,
    "REB": 4.0,
@@ -2176,7 +2176,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 16.9,
    "PTS": 5.0,
    "REB": 2.0,
@@ -2512,7 +2512,7 @@
    "starter": false,
    "rest": "201",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 9.0,
    "PTS": 4.0,
    "REB": 2.0,
@@ -2680,7 +2680,7 @@
    "starter": false,
    "rest": "3",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 4.0,
    "PTS": 0.0,
    "REB": 0.0,
@@ -2752,7 +2752,7 @@
    "starter": false,
    "rest": "9",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 5.0,
    "PTS": 0.0,
    "REB": 1.0,
@@ -2767,27 +2767,51 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-13",
+   "opp": "Boston",
+   "venue": "H",
+   "game": "2026-12-13_boston_vs_brooklyn",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 8.0,
+   "PTS": 3.0,
+   "REB": 0.0,
+   "AST": 0.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 1.0,
+   "FGA": 3.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 105,
+   "games": 106,
    "min_pg": 11.3,
    "PTS": {
-    "pg": 4.92,
-    "pm": 0.434
+    "pg": 4.91,
+    "pm": 0.433
    },
    "REB": {
-    "pg": 2.11,
-    "pm": 0.186
+    "pg": 2.09,
+    "pm": 0.185
    },
    "AST": {
-    "pg": 0.65,
+    "pg": 0.64,
     "pm": 0.057
    },
    "3PM": {
     "pg": 0.8,
-    "pm": 0.07
+    "pm": 0.071
    },
    "STL": {
     "pg": 0.62,
@@ -2799,102 +2823,102 @@
    },
    "TOV": {
     "pg": 0.55,
-    "pm": 0.049
+    "pm": 0.048
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 7.1,
+   "min_pg": 5.8,
    "PTS": {
-    "pg": 3.0,
-    "pm": 0.423
+    "pg": 1.8,
+    "pm": 0.31
    },
    "REB": {
-    "pg": 1.5,
-    "pm": 0.211
+    "pg": 0.7,
+    "pm": 0.121
    },
    "AST": {
-    "pg": 0.4,
-    "pm": 0.056
+    "pg": 0.2,
+    "pm": 0.034
    },
    "3PM": {
-    "pg": 0.6,
-    "pm": 0.085
+    "pg": 0.4,
+    "pm": 0.069
    },
    "STL": {
-    "pg": 0.6,
-    "pm": 0.085
+    "pg": 0.5,
+    "pm": 0.086
    },
    "BLK": {
     "pg": 0.2,
-    "pm": 0.028
+    "pm": 0.034
    },
    "TOV": {
     "pg": 0.3,
-    "pm": 0.042
+    "pm": 0.052
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 4.4,
+   "min_pg": 5.6,
    "PTS": {
+    "pg": 1.2,
+    "pm": 0.214
+   },
+   "REB": {
+    "pg": 0.4,
+    "pm": 0.071
+   },
+   "AST": {
+    "pg": 0.2,
+    "pm": 0.036
+   },
+   "3PM": {
+    "pg": 0.4,
+    "pm": 0.071
+   },
+   "STL": {
     "pg": 0.6,
-    "pm": 0.136
-   },
-   "REB": {
-    "pg": 0.4,
-    "pm": 0.091
-   },
-   "AST": {
-    "pg": 0.2,
-    "pm": 0.045
-   },
-   "3PM": {
-    "pg": 0.2,
-    "pm": 0.045
-   },
-   "STL": {
-    "pg": 0.4,
-    "pm": 0.091
+    "pm": 0.107
    },
    "BLK": {
     "pg": 0.2,
-    "pm": 0.045
-   },
-   "TOV": {
-    "pg": 0.4,
-    "pm": 0.091
-   }
-  },
-  "home": {
-   "games": 50,
-   "min_pg": 11.7,
-   "PTS": {
-    "pg": 5.34,
-    "pm": 0.457
-   },
-   "REB": {
-    "pg": 2.18,
-    "pm": 0.186
-   },
-   "AST": {
-    "pg": 0.76,
-    "pm": 0.065
-   },
-   "3PM": {
-    "pg": 0.88,
-    "pm": 0.075
-   },
-   "STL": {
-    "pg": 0.7,
-    "pm": 0.06
-   },
-   "BLK": {
-    "pg": 0.42,
     "pm": 0.036
    },
    "TOV": {
-    "pg": 0.54,
+    "pg": 0.2,
+    "pm": 0.036
+   }
+  },
+  "home": {
+   "games": 51,
+   "min_pg": 11.6,
+   "PTS": {
+    "pg": 5.29,
+    "pm": 0.455
+   },
+   "REB": {
+    "pg": 2.14,
+    "pm": 0.184
+   },
+   "AST": {
+    "pg": 0.75,
+    "pm": 0.064
+   },
+   "3PM": {
+    "pg": 0.88,
+    "pm": 0.076
+   },
+   "STL": {
+    "pg": 0.71,
+    "pm": 0.061
+   },
+   "BLK": {
+    "pg": 0.41,
+    "pm": 0.035
+   },
+   "TOV": {
+    "pg": 0.53,
     "pm": 0.046
    }
   },

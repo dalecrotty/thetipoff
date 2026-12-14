@@ -2,10 +2,34 @@
  "player_id": 201144,
  "player": "Mike Conley",
  "team": "Boston",
- "opp": "Brooklyn",
+ "opp": "Washington",
  "lines": {},
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-13",
+   "opp": "Brooklyn",
+   "venue": "R",
+   "game": "2026-12-13_boston_vs_brooklyn",
+   "starter": false,
+   "rest": "10",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 15.0,
+   "PTS": 6.0,
+   "REB": 1.0,
+   "AST": 5.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 4.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-02",
    "opp": "Charlotte",
@@ -206,7 +230,7 @@
    "starter": false,
    "rest": "163",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 7.0,
    "PTS": 6.0,
    "REB": 0.0,
@@ -221,30 +245,6 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-05-15",
-   "opp": "San Antonio",
-   "venue": "H",
-   "game": "2026-05-15_minnesota_vs_san-antonio",
-   "starter": false,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 18.5,
-   "PTS": 6.0,
-   "REB": 0.0,
-   "AST": 4.0,
-   "3PM": 2.0,
-   "STL": 3.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 2.0,
-   "FGA": 3.0,
-   "3PA": 3.0,
-   "FTA": 0.0,
-   "season": "2025-26",
-   "phase": "playoffs"
   }
  ],
  "game_log": [
@@ -424,7 +424,7 @@
    "starter": true,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 26.0,
    "PTS": 14.0,
    "REB": 2.0,
@@ -1144,7 +1144,7 @@
    "starter": true,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 23.0,
    "PTS": 9.0,
    "REB": 3.0,
@@ -1336,7 +1336,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 26.0,
    "PTS": 8.0,
    "REB": 5.0,
@@ -2608,7 +2608,7 @@
    "starter": false,
    "rest": "3",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 17.8,
    "PTS": 2.0,
    "REB": 0.0,
@@ -2728,7 +2728,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 14.0,
    "PTS": 3.0,
    "REB": 1.0,
@@ -2872,7 +2872,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 14.3,
    "PTS": 3.0,
    "REB": 3.0,
@@ -3544,7 +3544,7 @@
    "starter": false,
    "rest": "163",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 7.0,
    "PTS": 6.0,
    "REB": 0.0,
@@ -3751,30 +3751,54 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-13",
+   "opp": "Brooklyn",
+   "venue": "R",
+   "game": "2026-12-13_boston_vs_brooklyn",
+   "starter": false,
+   "rest": "10",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 15.0,
+   "PTS": 6.0,
+   "REB": 1.0,
+   "AST": 5.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 2.0,
+   "FGA": 4.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 146,
-   "min_pg": 20.6,
+   "games": 147,
+   "min_pg": 20.5,
    "PTS": {
-    "pg": 6.38,
+    "pg": 6.37,
     "pm": 0.31
    },
    "REB": {
-    "pg": 2.06,
+    "pg": 2.05,
     "pm": 0.1
    },
    "AST": {
-    "pg": 3.58,
-    "pm": 0.174
+    "pg": 3.59,
+    "pm": 0.175
    },
    "3PM": {
     "pg": 1.44,
     "pm": 0.07
    },
    "STL": {
-    "pg": 0.89,
+    "pg": 0.88,
     "pm": 0.043
    },
    "BLK": {
@@ -3788,58 +3812,58 @@
   },
   "l10": {
    "games": 10,
-   "min_pg": 10.8,
+   "min_pg": 10.4,
    "PTS": {
     "pg": 5.7,
-    "pm": 0.53
+    "pm": 0.548
    },
    "REB": {
-    "pg": 1.1,
-    "pm": 0.102
+    "pg": 1.2,
+    "pm": 0.115
    },
    "AST": {
-    "pg": 1.8,
-    "pm": 0.167
+    "pg": 1.9,
+    "pm": 0.183
    },
    "3PM": {
     "pg": 1.6,
-    "pm": 0.149
+    "pm": 0.154
    },
    "STL": {
-    "pg": 1.1,
-    "pm": 0.102
+    "pg": 0.8,
+    "pm": 0.077
    },
    "BLK": {
     "pg": 0.1,
-    "pm": 0.009
+    "pm": 0.01
    },
    "TOV": {
-    "pg": 0.4,
-    "pm": 0.037
+    "pg": 0.5,
+    "pm": 0.048
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 11.4,
+   "min_pg": 10.8,
    "PTS": {
-    "pg": 7.8,
-    "pm": 0.684
+    "pg": 5.2,
+    "pm": 0.481
    },
    "REB": {
-    "pg": 1.6,
-    "pm": 0.14
+    "pg": 1.0,
+    "pm": 0.093
    },
    "AST": {
-    "pg": 2.4,
-    "pm": 0.211
+    "pg": 3.0,
+    "pm": 0.278
    },
    "3PM": {
-    "pg": 2.0,
-    "pm": 0.175
+    "pg": 1.6,
+    "pm": 0.148
    },
    "STL": {
-    "pg": 1.2,
-    "pm": 0.105
+    "pg": 0.6,
+    "pm": 0.056
    },
    "BLK": {
     "pg": 0.0,
@@ -3847,7 +3871,7 @@
    },
    "TOV": {
     "pg": 0.4,
-    "pm": 0.035
+    "pm": 0.037
    }
   },
   "home": {
@@ -3883,26 +3907,26 @@
    }
   },
   "away": {
-   "games": 77,
-   "min_pg": 20.0,
+   "games": 78,
+   "min_pg": 19.9,
    "PTS": {
     "pg": 6.35,
-    "pm": 0.318
+    "pm": 0.319
    },
    "REB": {
-    "pg": 1.9,
+    "pg": 1.88,
     "pm": 0.095
    },
    "AST": {
-    "pg": 3.56,
-    "pm": 0.178
+    "pg": 3.58,
+    "pm": 0.18
    },
    "3PM": {
-    "pg": 1.44,
-    "pm": 0.072
+    "pg": 1.45,
+    "pm": 0.073
    },
    "STL": {
-    "pg": 0.92,
+    "pg": 0.91,
     "pm": 0.046
    },
    "BLK": {

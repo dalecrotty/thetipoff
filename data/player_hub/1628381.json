@@ -2,10 +2,63 @@
  "player_id": 1628381,
  "player": "John Collins",
  "team": "Detroit",
- "opp": "Indiana",
- "lines": {},
+ "opp": "Brooklyn",
+ "lines": {
+  "REB": {
+   "line": 5.5,
+   "price": 1.8,
+   "book": "sportsbet",
+   "price_over": 1.96,
+   "price_under": 1.8
+  },
+  "PR": {
+   "line": 19.5,
+   "price": 1.74,
+   "book": "pointsbetau",
+   "price_over": 2.0,
+   "price_under": 1.74
+  },
+  "3PM": {
+   "line": 1.5,
+   "price": 1.83,
+   "book": "pointsbetau",
+   "price_over": 1.9,
+   "price_under": 1.83
+  },
+  "PTS": {
+   "line": 13.5,
+   "price": 1.83,
+   "book": "pointsbetau",
+   "price_over": 1.9,
+   "price_under": 1.83
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-13",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-13_detroit_vs_indiana",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 19.0,
+   "REB": 9.0,
+   "AST": 2.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 2.0,
+   "TOV": 1.0,
+   "FGM": 8.0,
+   "FGA": 13.0,
+   "3PA": 4.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-10",
    "opp": "Philadelphia",
@@ -221,30 +274,6 @@
    "FTA": 1.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-11-18",
-   "opp": "New Orleans",
-   "venue": "R",
-   "game": "2026-11-18_detroit_vs_new-orleans",
-   "starter": true,
-   "rest": "0",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 30.0,
-   "PTS": 20.0,
-   "REB": 7.0,
-   "AST": 2.0,
-   "3PM": 4.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 2.0,
-   "FGM": 6.0,
-   "FGA": 10.0,
-   "3PA": 6.0,
-   "FTA": 4.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -400,7 +429,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 31.0,
    "PTS": 28.0,
    "REB": 13.0,
@@ -1600,7 +1629,7 @@
    "starter": true,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 29.9,
    "PTS": 5.0,
    "REB": 3.0,
@@ -2152,7 +2181,7 @@
    "starter": true,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 23.7,
    "PTS": 23.0,
    "REB": 0.0,
@@ -2320,7 +2349,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 27.1,
    "PTS": 19.0,
    "REB": 7.0,
@@ -3439,18 +3468,42 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-13",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-13_detroit_vs_indiana",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 19.0,
+   "REB": 9.0,
+   "AST": 2.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 2.0,
+   "TOV": 1.0,
+   "FGM": 8.0,
+   "FGA": 13.0,
+   "3PA": 4.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 133,
-   "min_pg": 27.8,
+   "games": 134,
+   "min_pg": 27.9,
    "PTS": {
-    "pg": 14.91,
+    "pg": 14.94,
     "pm": 0.536
    },
    "REB": {
-    "pg": 6.2,
+    "pg": 6.22,
     "pm": 0.223
    },
    "AST": {
@@ -3462,80 +3515,80 @@
     "pm": 0.051
    },
    "STL": {
-    "pg": 0.88,
+    "pg": 0.89,
     "pm": 0.032
    },
    "BLK": {
-    "pg": 0.82,
-    "pm": 0.029
+    "pg": 0.83,
+    "pm": 0.03
    },
    "TOV": {
-    "pg": 1.74,
+    "pg": 1.73,
     "pm": 0.062
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 25.2,
+   "min_pg": 25.5,
    "PTS": {
-    "pg": 14.3,
-    "pm": 0.567
+    "pg": 14.2,
+    "pm": 0.557
    },
    "REB": {
-    "pg": 4.8,
-    "pm": 0.19
-   },
-   "AST": {
-    "pg": 0.8,
-    "pm": 0.032
-   },
-   "3PM": {
-    "pg": 2.3,
-    "pm": 0.091
-   },
-   "STL": {
-    "pg": 0.9,
-    "pm": 0.036
-   },
-   "BLK": {
-    "pg": 0.6,
-    "pm": 0.024
-   },
-   "TOV": {
-    "pg": 1.7,
-    "pm": 0.067
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 25.8,
-   "PTS": {
-    "pg": 15.6,
-    "pm": 0.605
-   },
-   "REB": {
-    "pg": 3.4,
-    "pm": 0.132
+    "pg": 5.0,
+    "pm": 0.196
    },
    "AST": {
     "pg": 0.8,
     "pm": 0.031
    },
    "3PM": {
-    "pg": 2.4,
-    "pm": 0.093
+    "pg": 2.1,
+    "pm": 0.082
    },
    "STL": {
-    "pg": 1.0,
-    "pm": 0.039
+    "pg": 1.1,
+    "pm": 0.043
    },
    "BLK": {
-    "pg": 0.2,
-    "pm": 0.008
+    "pg": 0.7,
+    "pm": 0.027
    },
    "TOV": {
-    "pg": 1.4,
-    "pm": 0.054
+    "pg": 1.6,
+    "pm": 0.063
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 27.6,
+   "PTS": {
+    "pg": 18.4,
+    "pm": 0.667
+   },
+   "REB": {
+    "pg": 4.6,
+    "pm": 0.167
+   },
+   "AST": {
+    "pg": 1.0,
+    "pm": 0.036
+   },
+   "3PM": {
+    "pg": 2.8,
+    "pm": 0.101
+   },
+   "STL": {
+    "pg": 1.2,
+    "pm": 0.043
+   },
+   "BLK": {
+    "pg": 0.6,
+    "pm": 0.022
+   },
+   "TOV": {
+    "pg": 1.2,
+    "pm": 0.043
    }
   },
   "home": {
@@ -3571,18 +3624,18 @@
    }
   },
   "away": {
-   "games": 70,
-   "min_pg": 27.8,
+   "games": 71,
+   "min_pg": 27.9,
    "PTS": {
-    "pg": 14.84,
-    "pm": 0.534
+    "pg": 14.9,
+    "pm": 0.535
    },
    "REB": {
-    "pg": 5.97,
-    "pm": 0.215
+    "pg": 6.01,
+    "pm": 0.216
    },
    "AST": {
-    "pg": 1.2,
+    "pg": 1.21,
     "pm": 0.043
    },
    "3PM": {
@@ -3590,16 +3643,16 @@
     "pm": 0.057
    },
    "STL": {
-    "pg": 0.84,
-    "pm": 0.03
+    "pg": 0.86,
+    "pm": 0.031
    },
    "BLK": {
-    "pg": 0.79,
-    "pm": 0.028
+    "pg": 0.8,
+    "pm": 0.029
    },
    "TOV": {
-    "pg": 1.8,
-    "pm": 0.065
+    "pg": 1.79,
+    "pm": 0.064
    }
   }
  },

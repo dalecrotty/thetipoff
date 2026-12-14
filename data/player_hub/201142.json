@@ -2,10 +2,91 @@
  "player_id": 201142,
  "player": "Kevin Durant",
  "team": "Houston",
- "opp": "Chicago",
- "lines": {},
+ "opp": "New York",
+ "lines": {
+  "PA": {
+   "line": 23.5,
+   "price": 1.96,
+   "book": "sportsbet",
+   "price_over": 1.96,
+   "price_under": 1.8
+  },
+  "PTS": {
+   "line": 18.5,
+   "price": 1.8,
+   "book": "pointsbetau",
+   "price_over": 1.8,
+   "price_under": 1.95
+  },
+  "PRA": {
+   "line": 28.5,
+   "price": 1.93,
+   "book": "sportsbet",
+   "price_over": 1.93,
+   "price_under": 1.83
+  },
+  "PR": {
+   "line": 24.5,
+   "price": 1.96,
+   "book": "sportsbet",
+   "price_over": 1.96,
+   "price_under": 1.8
+  },
+  "AST": {
+   "line": 3.5,
+   "price": 1.7,
+   "book": "unibet",
+   "price_over": 1.7,
+   "price_under": 2.0
+  },
+  "RA": {
+   "line": 8.5,
+   "price": 1.73,
+   "book": "unibet",
+   "price_over": 1.73,
+   "price_under": 1.95
+  },
+  "3PM": {
+   "line": 1.5,
+   "price": 1.78,
+   "book": "sportsbet",
+   "price_over": 1.78,
+   "price_under": 2.0
+  },
+  "REB": {
+   "line": 4.5,
+   "price": 2.1,
+   "book": "pointsbetau",
+   "price_over": 1.71,
+   "price_under": 2.1
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-13",
+   "opp": "Chicago",
+   "venue": "R",
+   "game": "2026-12-13_chicago_vs_houston",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 38.0,
+   "PTS": 26.0,
+   "REB": 3.0,
+   "AST": 6.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 1.0,
+   "TOV": 1.0,
+   "FGM": 10.0,
+   "FGA": 19.0,
+   "3PA": 7.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-10",
    "opp": "LA Clippers",
@@ -218,30 +299,6 @@
    "FGM": 7.0,
    "FGA": 9.0,
    "3PA": 5.0,
-   "FTA": 4.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-16",
-   "opp": "Miami",
-   "venue": "R",
-   "game": "2026-11-16_houston_vs_miami",
-   "starter": true,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 29.0,
-   "PTS": 22.0,
-   "REB": 2.0,
-   "AST": 3.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 1.0,
-   "FGM": 8.0,
-   "FGA": 19.0,
-   "3PA": 6.0,
    "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
@@ -1000,7 +1057,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 31.0,
    "PTS": 23.0,
    "REB": 7.0,
@@ -1264,7 +1321,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 38.0,
    "PTS": 27.0,
    "REB": 10.0,
@@ -1600,7 +1657,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 36.0,
    "PTS": 26.0,
    "REB": 4.0,
@@ -1624,7 +1681,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 39.0,
    "PTS": 42.0,
    "REB": 6.0,
@@ -2032,7 +2089,7 @@
    "starter": true,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 36.5,
    "PTS": 20.0,
    "REB": 3.0,
@@ -2368,7 +2425,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 28.7,
    "PTS": 30.0,
    "REB": 4.0,
@@ -2560,7 +2617,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 39.7,
    "PTS": 28.0,
    "REB": 10.0,
@@ -3352,7 +3409,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 39.7,
    "PTS": 40.0,
    "REB": 7.0,
@@ -4207,30 +4264,54 @@
    "FTA": 6.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-13",
+   "opp": "Chicago",
+   "venue": "R",
+   "game": "2026-12-13_chicago_vs_houston",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 38.0,
+   "PTS": 26.0,
+   "REB": 3.0,
+   "AST": 6.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 1.0,
+   "TOV": 1.0,
+   "FGM": 10.0,
+   "FGA": 19.0,
+   "3PA": 7.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 165,
+   "games": 166,
    "min_pg": 36.0,
    "PTS": {
     "pg": 25.5,
-    "pm": 0.708
+    "pm": 0.707
    },
    "REB": {
-    "pg": 5.62,
+    "pg": 5.61,
     "pm": 0.156
    },
    "AST": {
-    "pg": 4.44,
+    "pg": 4.45,
     "pm": 0.123
    },
    "3PM": {
-    "pg": 2.36,
+    "pg": 2.35,
     "pm": 0.065
    },
    "STL": {
-    "pg": 0.76,
+    "pg": 0.77,
     "pm": 0.021
    },
    "BLK": {
@@ -4238,32 +4319,32 @@
     "pm": 0.028
    },
    "TOV": {
-    "pg": 3.07,
+    "pg": 3.06,
     "pm": 0.085
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 32.2,
+   "min_pg": 33.1,
    "PTS": {
-    "pg": 21.3,
-    "pm": 0.661
+    "pg": 21.7,
+    "pm": 0.656
    },
    "REB": {
-    "pg": 4.3,
-    "pm": 0.134
+    "pg": 4.4,
+    "pm": 0.133
    },
    "AST": {
-    "pg": 4.0,
-    "pm": 0.124
+    "pg": 4.3,
+    "pm": 0.13
    },
    "3PM": {
-    "pg": 2.2,
-    "pm": 0.068
+    "pg": 2.1,
+    "pm": 0.063
    },
    "STL": {
-    "pg": 0.4,
-    "pm": 0.012
+    "pg": 0.5,
+    "pm": 0.015
    },
    "BLK": {
     "pg": 0.3,
@@ -4271,39 +4352,39 @@
    },
    "TOV": {
     "pg": 1.9,
-    "pm": 0.059
+    "pm": 0.057
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 32.0,
+   "min_pg": 34.6,
    "PTS": {
-    "pg": 20.4,
-    "pm": 0.637
+    "pg": 22.4,
+    "pm": 0.647
    },
    "REB": {
-    "pg": 3.2,
-    "pm": 0.1
+    "pg": 3.4,
+    "pm": 0.098
    },
    "AST": {
-    "pg": 4.8,
+    "pg": 5.2,
     "pm": 0.15
    },
    "3PM": {
     "pg": 2.2,
-    "pm": 0.069
+    "pm": 0.064
    },
    "STL": {
-    "pg": 0.6,
-    "pm": 0.019
+    "pg": 0.8,
+    "pm": 0.023
    },
    "BLK": {
-    "pg": 0.2,
-    "pm": 0.006
+    "pg": 0.4,
+    "pm": 0.012
    },
    "TOV": {
     "pg": 2.0,
-    "pm": 0.062
+    "pm": 0.058
    }
   },
   "home": {
@@ -4339,22 +4420,22 @@
    }
   },
   "away": {
-   "games": 78,
+   "games": 79,
    "min_pg": 36.9,
    "PTS": {
     "pg": 26.04,
     "pm": 0.706
    },
    "REB": {
-    "pg": 5.68,
-    "pm": 0.154
+    "pg": 5.65,
+    "pm": 0.153
    },
    "AST": {
-    "pg": 4.31,
+    "pg": 4.33,
     "pm": 0.117
    },
    "3PM": {
-    "pg": 2.37,
+    "pg": 2.35,
     "pm": 0.064
    },
    "STL": {
@@ -4366,8 +4447,8 @@
     "pm": 0.03
    },
    "TOV": {
-    "pg": 3.21,
-    "pm": 0.087
+    "pg": 3.18,
+    "pm": 0.086
    }
   }
  },

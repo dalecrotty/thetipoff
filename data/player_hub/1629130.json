@@ -2,10 +2,91 @@
  "player_id": 1629130,
  "player": "Duncan Robinson",
  "team": "Detroit",
- "opp": "Indiana",
- "lines": {},
+ "opp": "Brooklyn",
+ "lines": {
+  "REB": {
+   "line": 2.5,
+   "price": 1.8,
+   "book": "sportsbet",
+   "price_over": 1.96,
+   "price_under": 1.8
+  },
+  "RA": {
+   "line": 4.5,
+   "price": 2.0,
+   "book": "sportsbet",
+   "price_over": 1.78,
+   "price_under": 2.0
+  },
+  "PA": {
+   "line": 16.5,
+   "price": 1.83,
+   "book": "pointsbetau",
+   "price_over": 1.83,
+   "price_under": 1.83
+  },
+  "PTS": {
+   "line": 14.5,
+   "price": 1.9,
+   "book": "pointsbetau",
+   "price_over": 1.9,
+   "price_under": 1.83
+  },
+  "PRA": {
+   "line": 19.5,
+   "price": 1.95,
+   "book": "pointsbetau",
+   "price_over": 1.95,
+   "price_under": 1.8
+  },
+  "3PM": {
+   "line": 3.5,
+   "price": 1.59,
+   "book": "pointsbetau",
+   "price_over": 2.3,
+   "price_under": 1.59
+  },
+  "PR": {
+   "line": 17.5,
+   "price": 1.96,
+   "book": "sportsbet",
+   "price_over": 1.96,
+   "price_under": 1.8
+  },
+  "AST": {
+   "line": 2.5,
+   "price": 2.45,
+   "book": "pointsbetau",
+   "price_over": 2.45,
+   "price_under": 1.53
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-13",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-13_detroit_vs_indiana",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 32.0,
+   "PTS": 18.0,
+   "REB": 3.0,
+   "AST": 2.0,
+   "3PM": 3.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 4.0,
+   "FGA": 13.0,
+   "3PA": 11.0,
+   "FTA": 8.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-10",
    "opp": "Philadelphia",
@@ -219,30 +300,6 @@
    "FGA": 12.0,
    "3PA": 11.0,
    "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-02",
-   "opp": "Charlotte",
-   "venue": "R",
-   "game": "2026-11-02_charlotte_vs_detroit",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 32.0,
-   "PTS": 24.0,
-   "REB": 2.0,
-   "AST": 3.0,
-   "3PM": 6.0,
-   "STL": 3.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 8.0,
-   "FGA": 11.0,
-   "3PA": 9.0,
-   "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -736,7 +793,7 @@
    "starter": true,
    "rest": "0",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 28.0,
    "PTS": 23.0,
    "REB": 3.0,
@@ -1288,7 +1345,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 30.0,
    "PTS": 13.0,
    "REB": 2.0,
@@ -1336,7 +1393,7 @@
    "starter": true,
    "rest": "2",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 11.0,
    "PTS": 8.0,
    "REB": 2.0,
@@ -1624,7 +1681,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 29.0,
    "PTS": 14.0,
    "REB": 3.0,
@@ -1672,7 +1729,7 @@
    "starter": false,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 22.0,
    "PTS": 12.0,
    "REB": 1.0,
@@ -1960,7 +2017,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 18.0,
    "PTS": 2.0,
    "REB": 1.0,
@@ -2032,7 +2089,7 @@
    "starter": true,
    "rest": "3+",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 32.4,
    "PTS": 2.0,
    "REB": 0.0,
@@ -2104,7 +2161,7 @@
    "starter": true,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 26.0,
    "PTS": 8.0,
    "REB": 0.0,
@@ -2296,7 +2353,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 28.4,
    "PTS": 23.0,
    "REB": 2.0,
@@ -2800,7 +2857,7 @@
    "starter": true,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 29.5,
    "PTS": 12.0,
    "REB": 2.0,
@@ -2848,7 +2905,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 22.6,
    "PTS": 12.0,
    "REB": 1.0,
@@ -3280,7 +3337,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 24.0,
    "PTS": 17.0,
    "REB": 3.0,
@@ -3352,7 +3409,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 34.0,
    "PTS": 8.0,
    "REB": 2.0,
@@ -3400,7 +3457,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 34.2,
    "PTS": 8.0,
    "REB": 2.0,
@@ -4048,7 +4105,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 27.9,
    "PTS": 19.0,
    "REB": 0.0,
@@ -4072,7 +4129,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 36.9,
    "PTS": 17.0,
    "REB": 3.0,
@@ -4096,7 +4153,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 35.5,
    "PTS": 15.0,
    "REB": 3.0,
@@ -4120,7 +4177,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 28.9,
    "PTS": 4.0,
    "REB": 1.0,
@@ -4144,7 +4201,7 @@
    "starter": false,
    "rest": "3",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 20.2,
    "PTS": 14.0,
    "REB": 2.0,
@@ -4168,7 +4225,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 21.7,
    "PTS": 13.0,
    "REB": 1.0,
@@ -4567,23 +4624,47 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-13",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-13_detroit_vs_indiana",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 32.0,
+   "PTS": 18.0,
+   "REB": 3.0,
+   "AST": 2.0,
+   "3PM": 3.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 4.0,
+   "FGA": 13.0,
+   "3PA": 11.0,
+   "FTA": 8.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 180,
-   "min_pg": 26.4,
+   "games": 181,
+   "min_pg": 26.5,
    "PTS": {
-    "pg": 12.01,
-    "pm": 0.454
+    "pg": 12.04,
+    "pm": 0.455
    },
    "REB": {
-    "pg": 2.39,
+    "pg": 2.4,
     "pm": 0.091
    },
    "AST": {
     "pg": 2.21,
-    "pm": 0.084
+    "pm": 0.083
    },
    "3PM": {
     "pg": 2.81,
@@ -4606,64 +4687,64 @@
    "games": 10,
    "min_pg": 29.6,
    "PTS": {
-    "pg": 15.1,
-    "pm": 0.51
+    "pg": 14.5,
+    "pm": 0.49
    },
    "REB": {
-    "pg": 1.6,
-    "pm": 0.054
+    "pg": 1.7,
+    "pm": 0.057
    },
    "AST": {
-    "pg": 2.0,
-    "pm": 0.068
+    "pg": 1.9,
+    "pm": 0.064
    },
    "3PM": {
-    "pg": 3.2,
-    "pm": 0.108
+    "pg": 2.9,
+    "pm": 0.098
    },
    "STL": {
-    "pg": 1.0,
-    "pm": 0.034
+    "pg": 0.8,
+    "pm": 0.027
    },
    "BLK": {
     "pg": 0.1,
     "pm": 0.003
    },
    "TOV": {
-    "pg": 0.8,
-    "pm": 0.027
+    "pg": 0.9,
+    "pm": 0.03
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 25.0,
+   "min_pg": 28.0,
    "PTS": {
-    "pg": 10.6,
-    "pm": 0.424
+    "pg": 12.2,
+    "pm": 0.436
    },
    "REB": {
-    "pg": 1.4,
-    "pm": 0.056
+    "pg": 1.8,
+    "pm": 0.064
    },
    "AST": {
-    "pg": 1.8,
-    "pm": 0.072
+    "pg": 2.0,
+    "pm": 0.071
    },
    "3PM": {
-    "pg": 1.8,
-    "pm": 0.072
+    "pg": 2.0,
+    "pm": 0.071
    },
    "STL": {
-    "pg": 1.0,
-    "pm": 0.04
+    "pg": 1.2,
+    "pm": 0.043
    },
    "BLK": {
     "pg": 0.2,
-    "pm": 0.008
+    "pm": 0.007
    },
    "TOV": {
-    "pg": 1.0,
-    "pm": 0.04
+    "pg": 1.4,
+    "pm": 0.05
    }
   },
   "home": {
@@ -4699,11 +4780,11 @@
    }
   },
   "away": {
-   "games": 88,
-   "min_pg": 26.1,
+   "games": 89,
+   "min_pg": 26.2,
    "PTS": {
-    "pg": 10.74,
-    "pm": 0.411
+    "pg": 10.82,
+    "pm": 0.413
    },
    "REB": {
     "pg": 2.39,
@@ -4714,7 +4795,7 @@
     "pm": 0.079
    },
    "3PM": {
-    "pg": 2.43,
+    "pg": 2.44,
     "pm": 0.093
    },
    "STL": {
@@ -4722,11 +4803,11 @@
     "pm": 0.025
    },
    "BLK": {
-    "pg": 0.23,
+    "pg": 0.22,
     "pm": 0.009
    },
    "TOV": {
-    "pg": 0.95,
+    "pg": 0.97,
     "pm": 0.037
    }
   }
