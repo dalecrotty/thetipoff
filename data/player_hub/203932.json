@@ -2,308 +2,457 @@
  "player_id": 203932,
  "player": "Aaron Gordon",
  "team": "Denver",
- "opp": "Portland",
- "lines": {
-  "RA": {
-   "line": 6.5,
-   "price": 1.81,
-   "book": "unibet",
-   "price_over": 1.81,
-   "price_under": 1.87
+ "projections": {
+  "3PM": {
+   "mean": 1.03,
+   "floor": 0.0,
+   "ceiling": 2.9
   },
   "AST": {
-   "line": 2.5,
-   "price": 2.15,
-   "book": "pointsbetau",
-   "price_over": 2.15,
-   "price_under": 1.69
+   "mean": 2.71,
+   "floor": 0.31,
+   "ceiling": 5.02
   },
-  "PA": {
-   "line": 12.5,
-   "price": 2.0,
-   "book": "pointsbetau",
-   "price_over": 2.0,
-   "price_under": 1.71
+  "BLK": {
+   "mean": 0.47,
+   "floor": 0.01,
+   "ceiling": 1.08
+  },
+  "PTS": {
+   "mean": 9.74,
+   "floor": 2.71,
+   "ceiling": 17.17
+  },
+  "REB": {
+   "mean": 4.64,
+   "floor": 1.65,
+   "ceiling": 8.06
+  },
+  "STL": {
+   "mean": 0.7,
+   "floor": 0.0,
+   "ceiling": 2.0
+  },
+  "TOV": {
+   "mean": 0.89,
+   "floor": 0.0,
+   "ceiling": 2.02
   },
   "PRA": {
-   "line": 16.5,
-   "price": 1.87,
-   "book": "unibet",
-   "price_over": 1.87,
-   "price_under": 1.82
+   "mean": 17.1,
+   "floor": 6.87,
+   "ceiling": 27.37
   },
-  "3PM": {
-   "line": 0.5,
-   "price": 2.6,
-   "book": "pointsbetau",
-   "price_over": 1.48,
-   "price_under": 2.6
+  "PR": {
+   "mean": 14.39,
+   "floor": 5.28,
+   "ceiling": 23.63
+  },
+  "PA": {
+   "mean": 12.46,
+   "floor": 4.23,
+   "ceiling": 21.6
+  },
+  "RA": {
+   "mean": 7.36,
+   "floor": 3.24,
+   "ceiling": 12.08
+  }
+ },
+ "minutes": {
+  "value": 27,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 112,
+   "min_pg": 28.2,
+   "PTS": {
+    "pg": 14.16,
+    "pm": 0.502
+   },
+   "REB": {
+    "pg": 5.15,
+    "pm": 0.182
+   },
+   "AST": {
+    "pg": 2.86,
+    "pm": 0.101
+   },
+   "3PM": {
+    "pg": 1.42,
+    "pm": 0.05
+   },
+   "STL": {
+    "pg": 0.54,
+    "pm": 0.019
+   },
+   "BLK": {
+    "pg": 0.33,
+    "pm": 0.012
+   },
+   "TOV": {
+    "pg": 1.2,
+    "pm": 0.042
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 27.4,
+   "PTS": {
+    "pg": 9.0,
+    "pm": 0.328
+   },
+   "REB": {
+    "pg": 4.9,
+    "pm": 0.179
+   },
+   "AST": {
+    "pg": 3.0,
+    "pm": 0.109
+   },
+   "3PM": {
+    "pg": 0.6,
+    "pm": 0.022
+   },
+   "STL": {
+    "pg": 0.6,
+    "pm": 0.022
+   },
+   "BLK": {
+    "pg": 0.6,
+    "pm": 0.022
+   },
+   "TOV": {
+    "pg": 0.6,
+    "pm": 0.022
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 25.4,
+   "PTS": {
+    "pg": 6.4,
+    "pm": 0.252
+   },
+   "REB": {
+    "pg": 4.2,
+    "pm": 0.165
+   },
+   "AST": {
+    "pg": 2.8,
+    "pm": 0.11
+   },
+   "3PM": {
+    "pg": 0.8,
+    "pm": 0.031
+   },
+   "STL": {
+    "pg": 0.6,
+    "pm": 0.024
+   },
+   "BLK": {
+    "pg": 0.8,
+    "pm": 0.031
+   },
+   "TOV": {
+    "pg": 0.6,
+    "pm": 0.024
+   }
+  },
+  "home": {
+   "games": 51,
+   "min_pg": 28.5,
+   "PTS": {
+    "pg": 13.45,
+    "pm": 0.472
+   },
+   "REB": {
+    "pg": 5.02,
+    "pm": 0.176
+   },
+   "AST": {
+    "pg": 3.16,
+    "pm": 0.111
+   },
+   "3PM": {
+    "pg": 1.45,
+    "pm": 0.051
+   },
+   "STL": {
+    "pg": 0.43,
+    "pm": 0.015
+   },
+   "BLK": {
+    "pg": 0.29,
+    "pm": 0.01
+   },
+   "TOV": {
+    "pg": 0.86,
+    "pm": 0.03
+   }
+  },
+  "away": {
+   "games": 61,
+   "min_pg": 28.0,
+   "PTS": {
+    "pg": 14.75,
+    "pm": 0.527
+   },
+   "REB": {
+    "pg": 5.26,
+    "pm": 0.188
+   },
+   "AST": {
+    "pg": 2.61,
+    "pm": 0.093
+   },
+   "3PM": {
+    "pg": 1.39,
+    "pm": 0.05
+   },
+   "STL": {
+    "pg": 0.64,
+    "pm": 0.023
+   },
+   "BLK": {
+    "pg": 0.36,
+    "pm": 0.013
+   },
+   "TOV": {
+    "pg": 1.48,
+    "pm": 0.053
+   }
+  }
+ },
+ "lines": {
+  "AST": {
+   "line": 2.5,
+   "p_over": 0.495,
+   "p_under": 0.505,
+   "fair_over": 0.452,
+   "fair_under": 0.548,
+   "price_over": 2.04,
+   "price_under": 1.68,
+   "side": "over",
+   "price": 2.04,
+   "book": "unibet",
+   "edge": 0.0433,
+   "tier": "B"
+  },
+  "RA": {
+   "line": 6.5,
+   "p_over": 0.605,
+   "p_under": 0.395,
+   "fair_over": 0.541,
+   "fair_under": 0.459,
+   "price_over": 1.74,
+   "price_under": 2.05,
+   "side": "over",
+   "price": 1.74,
+   "book": "sportsbet",
+   "edge": 0.0645,
+   "tier": "A"
+  },
+  "PA": {
+   "line": 11.5,
+   "p_over": 0.559,
+   "p_under": 0.441,
+   "fair_over": 0.508,
+   "fair_under": 0.492,
+   "price_over": 1.85,
+   "price_under": 1.91,
+   "side": "over",
+   "price": 1.85,
+   "book": "sportsbet",
+   "edge": 0.0514,
+   "tier": "B"
   },
   "PTS": {
    "line": 9.5,
-   "price": 1.9,
-   "book": "sportsbet",
-   "price_over": 1.9,
-   "price_under": 1.86
+   "p_over": 0.518,
+   "p_under": 0.482,
+   "fair_over": 0.469,
+   "fair_under": 0.531,
+   "price_over": 2.0,
+   "price_under": 1.77,
+   "side": "over",
+   "price": 2.0,
+   "book": "pointsbetau",
+   "edge": 0.0482,
+   "tier": "B"
   },
-  "REB": {
-   "line": 4.5,
-   "price": 1.88,
+  "PRA": {
+   "line": 16.5,
+   "p_over": 0.53,
+   "p_under": 0.47,
+   "fair_over": 0.487,
+   "fair_under": 0.513,
+   "price_over": 1.93,
+   "price_under": 1.83,
+   "side": "over",
+   "price": 1.93,
    "book": "sportsbet",
-   "price_over": 1.88,
-   "price_under": 1.88
+   "edge": 0.0434,
+   "tier": "B"
+  },
+  "3PM": {
+   "line": 0.5,
+   "p_over": 0.622,
+   "p_under": 0.378,
+   "fair_over": 0.631,
+   "fair_under": 0.369,
+   "price_over": 1.45,
+   "price_under": 2.48,
+   "side": "under",
+   "price": 2.48,
+   "book": "unibet",
+   "edge": 0.0087,
+   "tier": null
   },
   "PR": {
    "line": 14.5,
-   "price": 1.96,
-   "book": "sportsbet",
-   "price_over": 1.96,
-   "price_under": 1.8
+   "p_over": 0.494,
+   "p_under": 0.506,
+   "fair_over": 0.478,
+   "fair_under": 0.522,
+   "price_over": 1.92,
+   "price_under": 1.76,
+   "side": "over",
+   "price": 1.92,
+   "book": "unibet",
+   "edge": 0.0155,
+   "tier": null
+  },
+  "REB": {
+   "line": 4.5,
+   "p_over": 0.478,
+   "p_under": 0.522,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.87,
+   "price_under": 1.87,
+   "side": "under",
+   "price": 1.87,
+   "book": "pointsbetau",
+   "edge": 0.0221,
+   "tier": null
   }
  },
- "lines_us": {},
- "recent_games": [
-  {
-   "date": "2026-12-12",
-   "opp": "Utah",
-   "venue": "R",
-   "game": "2026-12-12_denver_vs_utah",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 26.0,
-   "PTS": 5.0,
-   "REB": 4.0,
-   "AST": 3.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 1.0,
-   "TOV": 0.0,
-   "FGM": 2.0,
-   "FGA": 3.0,
-   "3PA": 2.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
+ "lines_us": {
+  "RA": {
+   "line": 6.5,
+   "p_over": 0.605,
+   "p_under": 0.395,
+   "fair_over": 0.527,
+   "fair_under": 0.473,
+   "price_over": 1.78,
+   "price_under": 1.98,
+   "side": "over",
+   "price": 1.78,
+   "book": "draftkings",
+   "edge": 0.0788,
+   "tier": "A"
   },
-  {
-   "date": "2026-12-10",
-   "opp": "Golden State",
-   "venue": "R",
-   "game": "2026-12-10_denver_vs_golden-state",
-   "starter": true,
-   "rest": "3",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 18.0,
-   "PTS": 2.0,
-   "REB": 3.0,
-   "AST": 5.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 1.0,
-   "FGA": 3.0,
-   "3PA": 0.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "AST": {
+   "line": 2.5,
+   "p_over": 0.495,
+   "p_under": 0.505,
+   "fair_over": 0.452,
+   "fair_under": 0.548,
+   "price_over": 2.06,
+   "price_under": 1.7,
+   "side": "over",
+   "price": 2.06,
+   "book": "betrivers",
+   "edge": 0.0428,
+   "tier": "B"
   },
-  {
-   "date": "2026-12-06",
-   "opp": "Sacramento",
-   "venue": "H",
-   "game": "2026-12-06_denver_vs_sacramento",
-   "starter": true,
-   "rest": "3",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 31.0,
-   "PTS": 9.0,
-   "REB": 7.0,
-   "AST": 4.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 3.0,
-   "TOV": 1.0,
-   "FGM": 4.0,
-   "FGA": 8.0,
-   "3PA": 4.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "PA": {
+   "line": 11.5,
+   "p_over": 0.559,
+   "p_under": 0.441,
+   "fair_over": 0.505,
+   "fair_under": 0.495,
+   "price_over": 1.85,
+   "price_under": 1.89,
+   "side": "over",
+   "price": 1.85,
+   "book": "fanduel",
+   "edge": 0.054,
+   "tier": "B"
   },
-  {
-   "date": "2026-12-02",
-   "opp": "Philadelphia",
-   "venue": "R",
-   "game": "2026-12-02_denver_vs_philadelphia",
-   "starter": true,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 21.0,
-   "PTS": 3.0,
-   "REB": 2.0,
-   "AST": 2.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 1.0,
-   "FGA": 4.0,
-   "3PA": 1.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "PTS": {
+   "line": 9.5,
+   "p_over": 0.518,
+   "p_under": 0.482,
+   "fair_over": 0.472,
+   "fair_under": 0.528,
+   "price_over": 1.98,
+   "price_under": 1.77,
+   "side": "over",
+   "price": 1.98,
+   "book": "fanduel",
+   "edge": 0.0457,
+   "tier": "B"
   },
-  {
-   "date": "2026-11-29",
-   "opp": "Toronto",
-   "venue": "R",
-   "game": "2026-11-29_denver_vs_toronto",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 31.0,
-   "PTS": 13.0,
-   "REB": 5.0,
-   "AST": 0.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 6.0,
-   "FGA": 13.0,
-   "3PA": 5.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "PRA": {
+   "line": 16.5,
+   "p_over": 0.53,
+   "p_under": 0.47,
+   "fair_over": 0.485,
+   "fair_under": 0.515,
+   "price_over": 1.93,
+   "price_under": 1.82,
+   "side": "over",
+   "price": 1.93,
+   "book": "fanduel",
+   "edge": 0.0448,
+   "tier": "B"
   },
-  {
-   "date": "2026-11-27",
-   "opp": "Utah",
-   "venue": "R",
-   "game": "2026-11-27_denver_vs_utah",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 28.0,
-   "PTS": 8.0,
-   "REB": 6.0,
-   "AST": 4.0,
-   "3PM": 0.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 2.0,
-   "FGA": 5.0,
-   "3PA": 1.0,
-   "FTA": 4.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "3PM": {
+   "line": 0.5,
+   "p_over": 0.622,
+   "p_under": 0.378,
+   "fair_over": 0.628,
+   "fair_under": 0.372,
+   "price_over": 1.48,
+   "price_under": 2.5,
+   "side": "under",
+   "price": 2.5,
+   "book": "betrivers",
+   "edge": 0.0058,
+   "tier": null
   },
-  {
-   "date": "2026-11-24",
-   "opp": "Dallas",
-   "venue": "H",
-   "game": "2026-11-24_dallas_vs_denver",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 24.0,
-   "PTS": 1.0,
-   "REB": 3.0,
-   "AST": 3.0,
-   "3PM": 0.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 0.0,
-   "FGM": 0.0,
-   "FGA": 3.0,
-   "3PA": 3.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "REB": {
+   "line": 4.5,
+   "p_over": 0.478,
+   "p_under": 0.522,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.87,
+   "price_under": 1.87,
+   "side": "under",
+   "price": 1.87,
+   "book": "betmgm",
+   "edge": 0.0221,
+   "tier": null
   },
-  {
-   "date": "2026-11-22",
-   "opp": "Chicago",
-   "venue": "R",
-   "game": "2026-11-22_chicago_vs_denver",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 33.0,
-   "PTS": 18.0,
-   "REB": 8.0,
-   "AST": 5.0,
-   "3PM": 1.0,
-   "STL": 2.0,
-   "BLK": 1.0,
-   "TOV": 1.0,
-   "FGM": 8.0,
-   "FGA": 19.0,
-   "3PA": 5.0,
-   "FTA": 1.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-20",
-   "opp": "Houston",
-   "venue": "H",
-   "game": "2026-11-20_denver_vs_houston",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 31.0,
-   "PTS": 18.0,
-   "REB": 3.0,
-   "AST": 2.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 6.0,
-   "FGA": 9.0,
-   "3PA": 4.0,
-   "FTA": 5.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-18",
-   "opp": "Boston",
-   "venue": "H",
-   "game": "2026-11-18_boston_vs_denver",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 31.0,
-   "PTS": 13.0,
-   "REB": 8.0,
-   "AST": 2.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 5.0,
-   "FGA": 10.0,
-   "3PA": 2.0,
-   "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
+  "PR": {
+   "line": 13.5,
+   "p_over": 0.55,
+   "p_under": 0.45,
+   "fair_over": 0.528,
+   "fair_under": 0.472,
+   "price_over": 1.77,
+   "price_under": 1.98,
+   "side": "over",
+   "price": 1.77,
+   "book": "fanduel",
+   "edge": 0.0217,
+   "tier": null
   }
- ],
+ },
  "game_log": [
   {
    "date": "2024-10-24",
@@ -2994,168 +3143,248 @@
    "phase": "regular"
   }
  ],
- "splits": {
-  "season": {
-   "games": 112,
-   "min_pg": 28.2,
-   "PTS": {
-    "pg": 14.16,
-    "pm": 0.502
-   },
-   "REB": {
-    "pg": 5.15,
-    "pm": 0.182
-   },
-   "AST": {
-    "pg": 2.86,
-    "pm": 0.101
-   },
-   "3PM": {
-    "pg": 1.42,
-    "pm": 0.05
-   },
-   "STL": {
-    "pg": 0.54,
-    "pm": 0.019
-   },
-   "BLK": {
-    "pg": 0.33,
-    "pm": 0.012
-   },
-   "TOV": {
-    "pg": 1.2,
-    "pm": 0.042
-   }
+ "recent_games": [
+  {
+   "date": "2026-12-12",
+   "opp": "Utah",
+   "venue": "R",
+   "game": "2026-12-12_denver_vs_utah",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 26.0,
+   "PTS": 5.0,
+   "REB": 4.0,
+   "AST": 3.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 2.0,
+   "FGA": 3.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l10": {
-   "games": 10,
-   "min_pg": 27.4,
-   "PTS": {
-    "pg": 9.0,
-    "pm": 0.328
-   },
-   "REB": {
-    "pg": 4.9,
-    "pm": 0.179
-   },
-   "AST": {
-    "pg": 3.0,
-    "pm": 0.109
-   },
-   "3PM": {
-    "pg": 0.6,
-    "pm": 0.022
-   },
-   "STL": {
-    "pg": 0.6,
-    "pm": 0.022
-   },
-   "BLK": {
-    "pg": 0.6,
-    "pm": 0.022
-   },
-   "TOV": {
-    "pg": 0.6,
-    "pm": 0.022
-   }
+  {
+   "date": "2026-12-10",
+   "opp": "Golden State",
+   "venue": "R",
+   "game": "2026-12-10_denver_vs_golden-state",
+   "starter": true,
+   "rest": "3",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 18.0,
+   "PTS": 2.0,
+   "REB": 3.0,
+   "AST": 5.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 1.0,
+   "FGA": 3.0,
+   "3PA": 0.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l5": {
-   "games": 5,
-   "min_pg": 25.4,
-   "PTS": {
-    "pg": 6.4,
-    "pm": 0.252
-   },
-   "REB": {
-    "pg": 4.2,
-    "pm": 0.165
-   },
-   "AST": {
-    "pg": 2.8,
-    "pm": 0.11
-   },
-   "3PM": {
-    "pg": 0.8,
-    "pm": 0.031
-   },
-   "STL": {
-    "pg": 0.6,
-    "pm": 0.024
-   },
-   "BLK": {
-    "pg": 0.8,
-    "pm": 0.031
-   },
-   "TOV": {
-    "pg": 0.6,
-    "pm": 0.024
-   }
+  {
+   "date": "2026-12-06",
+   "opp": "Sacramento",
+   "venue": "H",
+   "game": "2026-12-06_denver_vs_sacramento",
+   "starter": true,
+   "rest": "3",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 31.0,
+   "PTS": 9.0,
+   "REB": 7.0,
+   "AST": 4.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 3.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 8.0,
+   "3PA": 4.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "home": {
-   "games": 51,
-   "min_pg": 28.5,
-   "PTS": {
-    "pg": 13.45,
-    "pm": 0.472
-   },
-   "REB": {
-    "pg": 5.02,
-    "pm": 0.176
-   },
-   "AST": {
-    "pg": 3.16,
-    "pm": 0.111
-   },
-   "3PM": {
-    "pg": 1.45,
-    "pm": 0.051
-   },
-   "STL": {
-    "pg": 0.43,
-    "pm": 0.015
-   },
-   "BLK": {
-    "pg": 0.29,
-    "pm": 0.01
-   },
-   "TOV": {
-    "pg": 0.86,
-    "pm": 0.03
-   }
+  {
+   "date": "2026-12-02",
+   "opp": "Philadelphia",
+   "venue": "R",
+   "game": "2026-12-02_denver_vs_philadelphia",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 21.0,
+   "PTS": 3.0,
+   "REB": 2.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 1.0,
+   "FGA": 4.0,
+   "3PA": 1.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "away": {
-   "games": 61,
-   "min_pg": 28.0,
-   "PTS": {
-    "pg": 14.75,
-    "pm": 0.527
-   },
-   "REB": {
-    "pg": 5.26,
-    "pm": 0.188
-   },
-   "AST": {
-    "pg": 2.61,
-    "pm": 0.093
-   },
-   "3PM": {
-    "pg": 1.39,
-    "pm": 0.05
-   },
-   "STL": {
-    "pg": 0.64,
-    "pm": 0.023
-   },
-   "BLK": {
-    "pg": 0.36,
-    "pm": 0.013
-   },
-   "TOV": {
-    "pg": 1.48,
-    "pm": 0.053
-   }
+  {
+   "date": "2026-11-29",
+   "opp": "Toronto",
+   "venue": "R",
+   "game": "2026-11-29_denver_vs_toronto",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 31.0,
+   "PTS": 13.0,
+   "REB": 5.0,
+   "AST": 0.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 6.0,
+   "FGA": 13.0,
+   "3PA": 5.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-27",
+   "opp": "Utah",
+   "venue": "R",
+   "game": "2026-11-27_denver_vs_utah",
+   "starter": true,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 28.0,
+   "PTS": 8.0,
+   "REB": 6.0,
+   "AST": 4.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 2.0,
+   "FGA": 5.0,
+   "3PA": 1.0,
+   "FTA": 4.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-24",
+   "opp": "Dallas",
+   "venue": "H",
+   "game": "2026-11-24_dallas_vs_denver",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 24.0,
+   "PTS": 1.0,
+   "REB": 3.0,
+   "AST": 3.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 0.0,
+   "FGM": 0.0,
+   "FGA": 3.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-22",
+   "opp": "Chicago",
+   "venue": "R",
+   "game": "2026-11-22_chicago_vs_denver",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 33.0,
+   "PTS": 18.0,
+   "REB": 8.0,
+   "AST": 5.0,
+   "3PM": 1.0,
+   "STL": 2.0,
+   "BLK": 1.0,
+   "TOV": 1.0,
+   "FGM": 8.0,
+   "FGA": 19.0,
+   "3PA": 5.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-20",
+   "opp": "Houston",
+   "venue": "H",
+   "game": "2026-11-20_denver_vs_houston",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 31.0,
+   "PTS": 18.0,
+   "REB": 3.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 6.0,
+   "FGA": 9.0,
+   "3PA": 4.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-11-18",
+   "opp": "Boston",
+   "venue": "H",
+   "game": "2026-11-18_boston_vs_denver",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 31.0,
+   "PTS": 13.0,
+   "REB": 8.0,
+   "AST": 2.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 5.0,
+   "FGA": 10.0,
+   "3PA": 2.0,
+   "FTA": 6.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
- },
- "metered": true,
- "members": "https://thedropcoverage.com/pricing"
+ ],
+ "with_without_tonight": [],
+ "opp": "Portland"
 }
