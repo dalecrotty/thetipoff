@@ -2,16 +2,230 @@
  "player_id": 1631107,
  "player": "Nikola Jovic",
  "team": "Miami",
- "opp": "Chicago",
- "lines": {
+ "projections": {
+  "3PM": {
+   "mean": 0.6,
+   "floor": 0.0,
+   "ceiling": 1.93
+  },
+  "AST": {
+   "mean": 1.68,
+   "floor": 0.0,
+   "ceiling": 3.8
+  },
+  "BLK": {
+   "mean": 0.25,
+   "floor": 0.0,
+   "ceiling": 0.98
+  },
   "PTS": {
-   "line": 3.5,
-   "price": 1.95,
-   "book": "tab",
-   "price_over": 1.8,
-   "price_under": 1.95
+   "mean": 3.59,
+   "floor": 0.0,
+   "ceiling": 9.31
+  },
+  "REB": {
+   "mean": 1.83,
+   "floor": 0.06,
+   "ceiling": 4.04
+  },
+  "STL": {
+   "mean": 0.28,
+   "floor": 0.0,
+   "ceiling": 1.08
+  },
+  "TOV": {
+   "mean": 0.62,
+   "floor": 0.01,
+   "ceiling": 2.02
+  },
+  "PRA": {
+   "mean": 7.11,
+   "floor": 0.0,
+   "ceiling": 15.82
+  },
+  "PR": {
+   "mean": 5.42,
+   "floor": 0.0,
+   "ceiling": 13.54
+  },
+  "PA": {
+   "mean": 5.28,
+   "floor": 0.0,
+   "ceiling": 12.06
+  },
+  "RA": {
+   "mean": 3.51,
+   "floor": 0.76,
+   "ceiling": 6.82
   }
  },
+ "minutes": {
+  "value": 10,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 108,
+   "min_pg": 20.1,
+   "PTS": {
+    "pg": 8.36,
+    "pm": 0.416
+   },
+   "REB": {
+    "pg": 3.47,
+    "pm": 0.173
+   },
+   "AST": {
+    "pg": 2.46,
+    "pm": 0.122
+   },
+   "3PM": {
+    "pg": 1.24,
+    "pm": 0.062
+   },
+   "STL": {
+    "pg": 0.64,
+    "pm": 0.032
+   },
+   "BLK": {
+    "pg": 0.35,
+    "pm": 0.017
+   },
+   "TOV": {
+    "pg": 1.26,
+    "pm": 0.063
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 13.8,
+   "PTS": {
+    "pg": 5.1,
+    "pm": 0.37
+   },
+   "REB": {
+    "pg": 2.5,
+    "pm": 0.181
+   },
+   "AST": {
+    "pg": 2.6,
+    "pm": 0.188
+   },
+   "3PM": {
+    "pg": 1.0,
+    "pm": 0.072
+   },
+   "STL": {
+    "pg": 0.3,
+    "pm": 0.022
+   },
+   "BLK": {
+    "pg": 0.6,
+    "pm": 0.043
+   },
+   "TOV": {
+    "pg": 0.9,
+    "pm": 0.065
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 15.0,
+   "PTS": {
+    "pg": 5.4,
+    "pm": 0.36
+   },
+   "REB": {
+    "pg": 2.8,
+    "pm": 0.187
+   },
+   "AST": {
+    "pg": 3.2,
+    "pm": 0.213
+   },
+   "3PM": {
+    "pg": 1.2,
+    "pm": 0.08
+   },
+   "STL": {
+    "pg": 0.2,
+    "pm": 0.013
+   },
+   "BLK": {
+    "pg": 0.4,
+    "pm": 0.027
+   },
+   "TOV": {
+    "pg": 0.6,
+    "pm": 0.04
+   }
+  },
+  "home": {
+   "games": 51,
+   "min_pg": 19.6,
+   "PTS": {
+    "pg": 8.08,
+    "pm": 0.411
+   },
+   "REB": {
+    "pg": 3.49,
+    "pm": 0.178
+   },
+   "AST": {
+    "pg": 2.49,
+    "pm": 0.127
+   },
+   "3PM": {
+    "pg": 1.22,
+    "pm": 0.062
+   },
+   "STL": {
+    "pg": 0.63,
+    "pm": 0.032
+   },
+   "BLK": {
+    "pg": 0.41,
+    "pm": 0.021
+   },
+   "TOV": {
+    "pg": 1.41,
+    "pm": 0.072
+   }
+  },
+  "away": {
+   "games": 57,
+   "min_pg": 20.5,
+   "PTS": {
+    "pg": 8.61,
+    "pm": 0.419
+   },
+   "REB": {
+    "pg": 3.46,
+    "pm": 0.168
+   },
+   "AST": {
+    "pg": 2.44,
+    "pm": 0.119
+   },
+   "3PM": {
+    "pg": 1.26,
+    "pm": 0.062
+   },
+   "STL": {
+    "pg": 0.65,
+    "pm": 0.032
+   },
+   "BLK": {
+    "pg": 0.3,
+    "pm": 0.015
+   },
+   "TOV": {
+    "pg": 1.12,
+    "pm": 0.055
+   }
+  }
+ },
+ "lines": {},
  "lines_us": {},
  "recent_games": [
   {
