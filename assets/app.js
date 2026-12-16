@@ -2698,7 +2698,7 @@ function signupBox(where) {
 
 // a box near the top of these pages too (owner, 10 Nov 2026), under the
 // page's opening paragraph
-const SIGNUP_TOP = [/^\/api(\.html)?$/, /^\/nba\/tips-today\/?(index\.html)?$/, /^\/teams\/(?!index(\.html)?$)[a-z0-9-]+(\.html)?$/];
+const SIGNUP_TOP = [/^\/api(\.html)?$/, /^\/teams\/(?!index(\.html)?$)[a-z0-9-]+(\.html)?$/];
 
 function mountSignup() {
   const foot = $("footer.rg");
