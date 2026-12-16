@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="assets/style.css?v=afd31555">
 <meta name="google-site-verification" content="IVbNidC2M0lhbTdu--Wp42ezV7IYYM9X9KUvdADQcZU">
 <script src="assets/analytics.js?v=6172de6f" defer></script>
-<script src="assets/app.js?v=4d4a5fdf" defer></script>
+<script src="assets/app.js?v=a4e9b4ce" defer></script>
 </head>
 <body data-page="player">
 <header class="site">
@@ -53,6 +53,9 @@
     </div>
   </div>
   <div id="wwTonight" hidden></div>
+  <!-- the drawn page (owner, 16 Dec 2026): hidden until the script has
+       filled it, so a phone doesn't see the empty frame jump (app.js showDraw) -->
+  <div id="pdraw" hidden>
 
   <div class="section"><h2>Tonight's predictions</h2></div>
   <div class="pstrip" id="projCards"></div>
@@ -163,6 +166,7 @@
       </tr></thead>
       <tbody></tbody>
     </table>
+  </div>
   </div>
 </main>
 <footer class="rg">

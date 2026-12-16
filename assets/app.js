@@ -1137,6 +1137,12 @@ async function initPlayers() {
   });
 }
 
+// The player page's drawn sections sit in #pdraw, hidden in the HTML until
+// the script fills them (owner, 16 Dec 2026: on a phone the empty frame and
+// the open filter box jumped when the data drew). Every way out of
+// initPlayer shows it, so the finished page is as before.
+function showDraw() { const d = $("#pdraw"); if (d) d.hidden = false; }
+
 async function initPlayer() {
   // a name page carries its player's id; the ID address forwards to the
   // name page where there is one, and to the players list with no id
@@ -1155,15 +1161,18 @@ async function initPlayer() {
   const cur = idx.find(p => String(p.player_id) === want) || (pinned ? null : idx[0]);
   if (!cur) {
     // no hub tonight: the page's own tables stand, on the same meter
-    if (pinned && !(await meterTake(`p${pinned}`))) return;
-    const st = $("#pstatic"); if (st) st.hidden = false; return;
+    if (pinned && !(await meterTake(`p${pinned}`))) return showDraw();
+    const st = $("#pstatic"); if (st) st.hidden = false; return showDraw();
   }
   wirePlayerSearch(idx, cur.player_id);
   const pid = cur.player_id;
-  if (!(await meterTake(`p${pid}`))) return;
+  if (!(await meterTake(`p${pid}`))) return showDraw();
   const h = await loadData(`hub/${pid}`);
   const st = $("#pstatic");
   if (st) st.hidden = true;          // the page draws its own from here
+  // shown in the same step as it is drawn (nothing below awaits), so the
+  // first paint after the data is the finished page (16 Dec 2026)
+  showDraw();
   if (US) h.lines = h.lines_us || {};          // the US site: US books' lines
 
   $("#pname").textContent = h.player;
@@ -2977,6 +2986,7 @@ addEventListener("DOMContentLoaded", () => {
                  matchups: initMatchups, boxscore: initBoxscore }[page];
   if (boot) playerPagesReady.then(() => boot()).catch(e => {
     console.error(e);
+    showDraw();
     const st = $("#pstatic");
     if (st) { st.hidden = false; return; }      // a name page: its own tables stand
     const m = $("main");
