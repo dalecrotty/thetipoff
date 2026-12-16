@@ -2,89 +2,56 @@
  "player_id": 1641705,
  "player": "Victor Wembanyama",
  "team": "San Antonio",
- "opp": "Cleveland",
+ "opp": "Toronto",
  "lines": {
-  "PRA": {
-   "line": 49.5,
-   "price": 1.83,
-   "book": "unibet",
-   "price_over": 1.83,
-   "price_under": 1.83
-  },
-  "PR": {
-   "line": 46.5,
-   "price": 1.89,
-   "book": "unibet",
-   "price_over": 1.89,
-   "price_under": 1.78
-  },
-  "RA": {
-   "line": 15.5,
-   "price": 1.65,
+  "3PM": {
+   "line": 1.5,
+   "price": 1.55,
    "book": "neds",
-   "price_over": 1.65,
-   "price_under": 2.15
-  },
-  "PA": {
-   "line": 36.5,
-   "price": 1.85,
-   "book": "unibet",
-   "price_over": 1.85,
-   "price_under": 1.83
+   "price_over": 1.55,
+   "price_under": 2.25
   },
   "PTS": {
    "line": 32.5,
-   "price": 1.79,
-   "book": "unibet",
-   "price_over": 1.79,
-   "price_under": 1.88
-  },
-  "3PM": {
-   "line": 2.5,
-   "price": 2.3,
-   "book": "pointsbetau",
-   "price_over": 2.3,
-   "price_under": 1.59
-  },
-  "REB": {
-   "line": 12.5,
-   "price": 1.83,
+   "price": 1.92,
    "book": "neds",
-   "price_over": 1.83,
-   "price_under": 1.91
-  },
-  "AST": {
-   "line": 3.5,
-   "price": 2.0,
-   "book": "unibet",
-   "price_over": 2.0,
-   "price_under": 1.7
-  }
- },
- "lines_us": {
-  "PTS": {
-   "line": 33.5,
-   "price": 1.83,
-   "book": "betright",
-   "price_over": 1.83,
-   "price_under": 1.94
+   "price_over": 1.92,
+   "price_under": 1.82
   },
   "REB": {
    "line": 12.5,
-   "price": 1.73,
-   "book": "betright",
-   "price_over": 1.73,
-   "price_under": 2.05
-  },
-  "AST": {
-   "line": 3.5,
-   "price": 1.91,
-   "book": "betright",
-   "price_over": 1.91,
-   "price_under": 1.86
+   "price": 2.02,
+   "book": "neds",
+   "price_over": 2.02,
+   "price_under": 1.75
   }
  },
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-15",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-15_cleveland_vs_san-antonio",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 31.0,
+   "PTS": 39.0,
+   "REB": 12.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 14.0,
+   "FGA": 27.0,
+   "3PA": 5.0,
+   "FTA": 10.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-13",
    "opp": "LA Clippers",
@@ -298,30 +265,6 @@
    "FGA": 29.0,
    "3PA": 11.0,
    "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-19",
-   "opp": "LA Clippers",
-   "venue": "H",
-   "game": "2026-11-19_la-clippers_vs_san-antonio",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 33.0,
-   "PTS": 32.0,
-   "REB": 11.0,
-   "AST": 3.0,
-   "3PM": 2.0,
-   "STL": 1.0,
-   "BLK": 1.0,
-   "TOV": 3.0,
-   "FGM": 13.0,
-   "FGA": 26.0,
-   "3PA": 7.0,
-   "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -4118,103 +4061,127 @@
    "FTA": 9.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-15",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-15_cleveland_vs_san-antonio",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 31.0,
+   "PTS": 39.0,
+   "REB": 12.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 14.0,
+   "FGA": 27.0,
+   "3PA": 5.0,
+   "FTA": 10.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 158,
+   "games": 159,
    "min_pg": 31.4,
    "PTS": {
-    "pg": 25.7,
-    "pm": 0.817
+    "pg": 25.78,
+    "pm": 0.82
    },
    "REB": {
     "pg": 11.38,
     "pm": 0.362
    },
    "AST": {
-    "pg": 3.2,
-    "pm": 0.102
+    "pg": 3.19,
+    "pm": 0.101
    },
    "3PM": {
     "pg": 2.28,
     "pm": 0.072
    },
    "STL": {
-    "pg": 1.11,
-    "pm": 0.035
+    "pg": 1.12,
+    "pm": 0.036
    },
    "BLK": {
-    "pg": 3.42,
-    "pm": 0.109
+    "pg": 3.4,
+    "pm": 0.108
    },
    "TOV": {
-    "pg": 2.65,
+    "pg": 2.64,
     "pm": 0.084
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 35.0,
+   "min_pg": 34.8,
    "PTS": {
-    "pg": 37.6,
-    "pm": 1.074
+    "pg": 38.3,
+    "pm": 1.101
    },
    "REB": {
-    "pg": 13.1,
-    "pm": 0.374
+    "pg": 13.2,
+    "pm": 0.379
    },
    "AST": {
-    "pg": 2.9,
-    "pm": 0.083
+    "pg": 2.7,
+    "pm": 0.078
    },
    "3PM": {
     "pg": 2.7,
-    "pm": 0.077
+    "pm": 0.078
    },
    "STL": {
-    "pg": 1.9,
-    "pm": 0.054
+    "pg": 2.0,
+    "pm": 0.057
    },
    "BLK": {
-    "pg": 2.7,
-    "pm": 0.077
+    "pg": 2.6,
+    "pm": 0.075
    },
    "TOV": {
-    "pg": 2.3,
-    "pm": 0.066
+    "pg": 2.1,
+    "pm": 0.06
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 36.8,
+   "min_pg": 36.0,
    "PTS": {
-    "pg": 37.0,
-    "pm": 1.005
+    "pg": 38.0,
+    "pm": 1.056
    },
    "REB": {
-    "pg": 12.0,
-    "pm": 0.326
+    "pg": 12.2,
+    "pm": 0.339
    },
    "AST": {
-    "pg": 3.4,
-    "pm": 0.092
+    "pg": 2.6,
+    "pm": 0.072
    },
    "3PM": {
-    "pg": 2.8,
-    "pm": 0.076
+    "pg": 2.6,
+    "pm": 0.072
    },
    "STL": {
     "pg": 1.4,
-    "pm": 0.038
+    "pm": 0.039
    },
    "BLK": {
-    "pg": 2.0,
-    "pm": 0.054
+    "pg": 1.6,
+    "pm": 0.044
    },
    "TOV": {
-    "pg": 2.2,
-    "pm": 0.06
+    "pg": 2.0,
+    "pm": 0.056
    }
   },
   "home": {
@@ -4250,35 +4217,35 @@
    }
   },
   "away": {
-   "games": 79,
+   "games": 80,
    "min_pg": 31.7,
    "PTS": {
-    "pg": 25.06,
-    "pm": 0.79
+    "pg": 25.24,
+    "pm": 0.796
    },
    "REB": {
-    "pg": 11.0,
+    "pg": 11.01,
     "pm": 0.347
    },
    "AST": {
-    "pg": 3.16,
-    "pm": 0.1
+    "pg": 3.14,
+    "pm": 0.099
    },
    "3PM": {
-    "pg": 2.18,
+    "pg": 2.17,
     "pm": 0.069
    },
    "STL": {
-    "pg": 1.13,
+    "pg": 1.14,
     "pm": 0.036
    },
    "BLK": {
-    "pg": 3.24,
-    "pm": 0.102
+    "pg": 3.2,
+    "pm": 0.101
    },
    "TOV": {
-    "pg": 2.53,
-    "pm": 0.08
+    "pg": 2.51,
+    "pm": 0.079
    }
   }
  },
