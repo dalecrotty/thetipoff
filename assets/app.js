@@ -1963,20 +1963,18 @@ async function initRecord() {
   const earlier = ea && (ea.n_graded ?? 0)
     ? `<p class="sub">Under the earlier rules (20 to 27 October, a 5-point then a 15-point edge over the bookmaker):
        <b>${ea.won ?? 0}–${ea.lost ?? 0}</b>, ${ea.push ?? 0} push, ${ea.void ?? 0} void, hit rate <b>${pct(ea.hit)}</b>,
-       average CLV ${pct(ea.avg_clv)} over ${ea.n_clv ?? 0} closed, ${fmt(ea.units, 1)} units flat (${pct(ea.roi)}).
+       average CLV ${pct(ea.avg_clv)} over ${ea.n_clv ?? 0} closed.
        Kept on the record.</p>`
     : "";
   $("#rplays").innerHTML = `
     <div class="card"><div class="k">Covered–not</div><div class="v">${pl.won ?? 0}–${pl.lost ?? 0}</div><div class="r">${pl.push ?? 0} push · ${pl.void ?? 0} void · ${pl.open ?? 0} open${since}</div></div>
     <div class="card"><div class="k">Hit rate</div><div class="v">${pct(pl.hit)}</div><div class="r">${graded} graded under the rule in force${pl.avg_price ? ` · average price ${odds(pl.avg_price)}, breaks even at ${pct(pl.break_even)}` : ""}</div></div>
-    <div class="card"><div class="k">Avg CLV</div><div class="v">${pct(pl.avg_clv)}</div><div class="r">${pl.n_clv ?? 0} closed · beat the close ${pct(pl.beat_close)}</div></div>
-    <div class="card"><div class="k">Units</div><div class="v ${unitsCls(pl.units)}">${pl.roi_public ? unitsTxt(pl.units) : "—"}</div><div class="r">${pl.roi_public ? `${pl.roi > 0 ? "+" : ""}${pct(pl.roi)} return on stake · 1 unit each` : "from the first graded prop"}</div></div>`;
+    <div class="card"><div class="k">Avg CLV</div><div class="v">${pct(pl.avg_clv)}</div><div class="r">${pl.n_clv ?? 0} closed · beat the close ${pct(pl.beat_close)}</div></div>`;
   $("#rplays").insertAdjacentHTML("afterend", earlier);
   const t = d.tips;
   const tOpen = t?.averages_public, tLater = dropsLater(t);
   $("#rtip").innerHTML = `
     <div class="card"><div class="k">Covered–not</div><div class="v">${t ? `${t.wins}–${t.losses}` : "0–0"}</div><div class="r"><a href="/tip">Every Drop →</a></div></div>
-    <div class="card"><div class="k">Units</div><div class="v ${unitsCls(t?.units)}">${unitsTxt(t?.units ?? 0)}</div><div class="r">1 unit on every Drop</div></div>
     <div class="card"><div class="k">Line moved our way</div><div class="v">${tOpen ? pct(t.beat_close) : "—"}</div><div class="r">${tOpen ? `of ${t.n_clv ?? 0} graded at the close` : tLater}</div></div>
     <div class="card"><div class="k">Avg CLV</div><div class="v">${tOpen ? pct(t.avg_clv) : "—"}</div>${tOpen ? `<div class="r">the market's move towards our side</div>` : `<div class="r">${tLater}</div>`}</div>`;
   const e = d.edges || {};
@@ -2058,8 +2056,6 @@ async function initTip() {
   const open = s.averages_public, later = `<div class="r">${dropsLater(s)}</div>`;
   $("#tcards").innerHTML = `
     <div class="card"><div class="k">Covered–not</div><div class="v">${s.wins}–${s.losses}</div><div class="r">${s.pushes} push · ${s.voids} void</div></div>
-    <div class="card"><div class="k">Units</div><div class="v ${unitsCls(s.units)}">${unitsTxt(s.units ?? 0)}</div><div class="r">1 unit on every Drop · ${s.n_graded ?? 0} graded</div></div>
-    <div class="card"><div class="k">Return (flat)</div><div class="v">${open ? pct(s.roi) : "—"}</div>${open ? "" : later}</div>
     <div class="card"><div class="k">Line moved our way</div><div class="v">${open ? pct(s.beat_close) : "—"}</div>${open ? `<div class="r">of ${s.n_clv} graded at the close · avg CLV ${pct(s.avg_clv)}</div>` : later}</div>`;
   const tb = $("#tips tbody");
   tb.innerHTML = tipsShown.length ? tipsShown.map(r => `<tr class="${r.trial ? "trial" : ""}">
@@ -2070,9 +2066,8 @@ async function initTip() {
       <td class="num opt">${r.closing_price != null ? (r.closing_line !== r.line ? fmt(r.closing_line) + " @ " : "") + odds(r.closing_price) : "—"}</td>
       <td class="num ${r.clv > 0 ? "pos" : r.clv < 0 ? "neg" : ""}">${pct(r.clv)}</td>
       <td class="num">${stamp(r.result)}${r.actual != null && r.result ? `<div class="sm dim">${fmt(r.actual)}</div>` : ""}</td>
-      <td class="num ${unitsCls(r.units)}">${r.units != null ? unitsTxt(r.units) : `<span class="dim">${fmt(r.stake ?? 1, 0)}u</span>`}</td>
     </tr>`).join("")
-    : `<tr><td colspan="8" class="empty">No Drops yet. The first goes up the
+    : `<tr><td colspan="7" class="empty">No Drops yet. The first goes up the
        night before the first preseason games.</td></tr>`;
 }
 
@@ -2129,7 +2124,7 @@ async function initHome() {
     loadData("projections").catch(() => null),
     loadData("games").catch(() => null),
     loadJSON("data/track_record.json").catch(() => null)]);
-  // the record, in the open (brief §10): accuracy first, then the Drop's record and units (owner, 27 Nov 2026)
+  // the record, in the open (brief §10): accuracy first, then the Drop's record (owner, 27 Nov 2026); no units anywhere public (owner, 16 Dec 2026)
   const pts = ((trackRec?.calibration?.markets) || []).find(m => m.stat === "PTS");
   const ps = pts?.windows?.season || {};
   const ts = tips?.summary || {};
@@ -2137,7 +2132,7 @@ async function initHome() {
     <div class="card"><div class="k">Points: average miss</div><div class="v">${fmt(ps.mae)}</div><div class="r">${ps.n.toLocaleString("en-AU")} player games</div></div>
     <div class="card"><div class="k">Inside our range</div><div class="v">${pct(ps.coverage)}</div><div class="r">target 80%</div></div>
     <div class="card"><div class="k">The Drop: covered–not</div><div class="v">${ts.wins ?? 0}–${ts.losses ?? 0}</div><div class="r"><a href="/track-record">Full record →</a></div></div>
-    <div class="card"><div class="k">The Drop: units</div><div class="v ${unitsCls(ts.units)}">${unitsTxt(ts.units ?? 0)}</div><div class="r">${ts.averages_public ? `line moved our way on ${pct(ts.beat_close)}` : "1 unit on every Drop"}</div></div></div>`
+    <div class="card"><div class="k">The Drop: line moved our way</div><div class="v">${ts.averages_public ? pct(ts.beat_close) : "—"}</div><div class="r">${ts.averages_public ? `of ${ts.n_clv ?? 0} graded at the close` : dropsLater(ts)}</div></div></div>`
     : `<p class="dim">Every prediction is graded in the open from opening night, 20 October (21 October AEDT): how far off, whether the ranges hold, and the Drop's closing-line value. <a href="/track-record">How it's graded →</a></p>`;
   const games = gd?.games || [];
   if (games.length && games[0].start) $("#hday").textContent = `Tonight · ${slateDay(games[0].start)}`;
@@ -2147,11 +2142,11 @@ async function initHome() {
   $("#hTip").innerHTML = `<div class="ph2"><span>The Drop</span><a href="/tip">Record →</a></div>` + (t
     ? `<div class="tipmini">
         <div class="who">${esc(t.player)}</div>
-        <div class="bet">${esc(t.market_label)} ${t.side === "over" ? "Over" : "Under"} <b>${fmt(t.line)}</b> @ <b>${odds(t.price)}</b>, ${esc(t.book_label)} · ${fmt(t.stake ?? 1, 0)} unit</div>
+        <div class="bet">${esc(t.market_label)} ${t.side === "over" ? "Over" : "Under"} <b>${fmt(t.line)}</b> @ <b>${odds(t.price)}</b>, ${esc(t.book_label)}</div>
         <div class="sm">Our projection <b class="ours ${sideCls(t.side)}">${fmt(t.model_proj)}</b> · edge ${edgeSpan(t)}${t.trial ? ` · <span class="tag trial">Preseason trial</span>` : ""}</div>
       </div>`
     : `<p class="dim">${noDropYet(tips)}</p>`)
-    + (rec && rec.n_tips ? `<div class="sm dim">Season: ${rec.wins}–${rec.losses}, ${unitsTxt(rec.units ?? 0)} (1 unit each)</div>` : "");
+    + (rec && rec.n_tips ? `<div class="sm dim">Season: ${rec.wins} covered, ${rec.losses} not covered</div>` : "");
 
   const rows = regionLines(board?.rows || []).map(favour).filter(r => r.edge != null && r.line != null && r.tier)
     .sort((a, b) => b.edge - a.edge).slice(0, 6);
