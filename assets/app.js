@@ -2925,7 +2925,7 @@ function drawMember(box, me, back) {
         <div class="plan"><h3>Season pass</h3><div class="price">${seasonPrice}</div>
           <div class="what">Until 15 June 2027, after the 2027 Finals. Pay once; doesn't renew.${me.early_bird ? " Your early-bird price is applied at checkout." : ""}</div>
           <button type="button" data-plan="season"${closed ? " disabled" : ""}>Join for the season</button>
-          <p class="pcode">Got an early-bird code? It takes this to A$59 (US$45) at checkout, until 31 January.</p></div>
+          <p class="pcode">Got an early-bird code? It takes this to ${p.early} (${PLAN_PRICES[cur === "USD" ? "AUD" : "USD"].early}) at checkout, until 31 January.</p></div>
         <div class="plan"><h3>Monthly</h3><div class="price">${p.monthly}</div>
           <div class="what">Every month until you cancel. Cancel any time.</div>
           <button type="button" data-plan="monthly"${closed ? " disabled" : ""}>Join monthly</button></div>
