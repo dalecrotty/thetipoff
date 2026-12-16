@@ -3028,7 +3028,9 @@ addEventListener("DOMContentLoaded", () => {
 /* phone: the menu scrolls sideways, so bring the page you're on into view */
 addEventListener("DOMContentLoaded", () => {
   const nav = $("nav.site"), on = nav?.querySelector("a.on");
-  if (!nav || !on || nav.scrollWidth <= nav.clientWidth) return;
+  // pages carry a script right after the menu that does this before the
+  // first paint (16 Dec 2026); this stays for a page without one
+  if (!nav || !on || nav.dataset.centred || nav.scrollWidth <= nav.clientWidth) return;
   nav.scrollLeft = Math.max(0, on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2);
 });
 /* ... and drop the right-hand fade once it is scrolled to the end */

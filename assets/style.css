@@ -954,6 +954,10 @@ td .ov { color: var(--over-ink); } td .un { color: var(--under-ink); }
   header.site { flex-wrap: wrap; height: auto; row-gap: 2px; padding: 8px 12px 0; }
   header.site .logo { margin-right: auto; }
   header.site .acctbtn { margin-right: 0; }
+  /* the logo's row is as tall as Sign in and the day/night switch from the
+     first paint (16 Dec 2026: the script adds them, and the row grew 6px,
+     moving the whole page) */
+  header.site .logo { min-height: 32px; align-items: center; }
   nav.site { order: 3; flex: 1 0 100%; margin: 0 -12px; padding: 0 6px 2px;
     mask-image: linear-gradient(90deg, #000 85%, transparent); }
   nav.site a { padding: 10px 8px; }
