@@ -4,63 +4,63 @@
  "team": "Philadelphia",
  "projections": {
   "3PM": {
-   "mean": 1.63,
-   "floor": 0.0,
-   "ceiling": 3.81
+   "mean": 1.55,
+   "floor": 0.04,
+   "ceiling": 3.13
   },
   "AST": {
-   "mean": 0.96,
+   "mean": 0.91,
    "floor": 0.0,
-   "ceiling": 2.29
+   "ceiling": 2.24
   },
   "BLK": {
-   "mean": 0.04,
+   "mean": 0.03,
    "floor": 0.0,
    "ceiling": 0.92
   },
   "PTS": {
-   "mean": 6.76,
-   "floor": 0.55,
-   "ceiling": 13.64
+   "mean": 6.41,
+   "floor": 0.2,
+   "ceiling": 13.28
   },
   "REB": {
-   "mean": 1.2,
+   "mean": 1.14,
    "floor": 0.0,
-   "ceiling": 3.38
+   "ceiling": 3.32
   },
   "STL": {
-   "mean": 0.33,
+   "mean": 0.32,
    "floor": 0.0,
-   "ceiling": 1.13
+   "ceiling": 1.11
   },
   "TOV": {
-   "mean": 0.5,
+   "mean": 0.47,
    "floor": 0.0,
-   "ceiling": 1.88
+   "ceiling": 1.86
   },
   "PRA": {
-   "mean": 8.93,
-   "floor": 1.21,
-   "ceiling": 17.64
+   "mean": 8.46,
+   "floor": 0.74,
+   "ceiling": 17.17
   },
   "PR": {
-   "mean": 7.97,
-   "floor": 1.2,
-   "ceiling": 16.08
+   "mean": 7.55,
+   "floor": 0.78,
+   "ceiling": 15.66
   },
   "PA": {
-   "mean": 7.73,
-   "floor": 1.04,
-   "ceiling": 14.71
+   "mean": 7.32,
+   "floor": 1.46,
+   "ceiling": 14.11
   },
   "RA": {
-   "mean": 2.16,
+   "mean": 2.05,
    "floor": 0.0,
-   "ceiling": 5.47
+   "ceiling": 5.35
   }
  },
  "minutes": {
-  "value": 16,
+  "value": 15,
   "source": "model"
  },
  "splits": {
@@ -228,34 +228,63 @@
  "lines": {
   "PTS": {
    "line": 7.5,
-   "p_over": 0.445,
-   "p_under": 0.555,
-   "fair_over": 0.491,
-   "fair_under": 0.509,
-   "price_over": 1.9,
-   "price_under": 1.83,
+   "p_over": 0.419,
+   "p_under": 0.581,
+   "fair_over": 0.504,
+   "fair_under": 0.496,
+   "price_over": 1.85,
+   "price_under": 1.88,
    "side": "under",
-   "price": 1.83,
-   "book": "pointsbetau",
-   "edge": 0.0452,
-   "tier": "B"
+   "price": 1.88,
+   "book": "neds",
+   "edge": 0.0846,
+   "tier": "A"
   },
   "3PM": {
    "line": 1.5,
-   "p_over": 0.469,
-   "p_under": 0.531,
-   "fair_over": 0.504,
-   "fair_under": 0.496,
-   "price_over": 1.86,
-   "price_under": 1.89,
+   "p_over": 0.444,
+   "p_under": 0.556,
+   "fair_over": 0.521,
+   "fair_under": 0.479,
+   "price_over": 1.8,
+   "price_under": 1.96,
    "side": "under",
-   "price": 1.89,
+   "price": 1.96,
    "book": "sportsbet",
-   "edge": 0.035,
-   "tier": null
+   "edge": 0.0776,
+   "tier": "A"
   }
  },
- "lines_us": {},
+ "lines_us": {
+  "PTS": {
+   "line": 7.5,
+   "p_over": 0.419,
+   "p_under": 0.581,
+   "fair_over": 0.511,
+   "fair_under": 0.489,
+   "price_over": 1.83,
+   "price_under": 1.91,
+   "side": "under",
+   "price": 1.91,
+   "book": "bovada",
+   "edge": 0.0913,
+   "tier": "A"
+  },
+  "3PM": {
+   "line": 1.5,
+   "p_over": 0.444,
+   "p_under": 0.556,
+   "fair_over": 0.52,
+   "fair_under": 0.48,
+   "price_over": 1.79,
+   "price_under": 1.94,
+   "side": "under",
+   "price": 1.94,
+   "book": "williamhill_us",
+   "edge": 0.0764,
+   "tier": "A"
+  }
+ },
  "game_log": [
   {
    "date": "2024-10-23",
