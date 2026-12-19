@@ -2,10 +2,63 @@
  "player_id": 1629684,
  "player": "Grant Williams",
  "team": "Charlotte",
- "opp": "Oklahoma City",
- "lines": {},
+ "opp": "Portland",
+ "lines": {
+  "REB": {
+   "line": 4.5,
+   "price": 1.67,
+   "book": "pointsbetau",
+   "price_over": 2.2,
+   "price_under": 1.67
+  },
+  "PR": {
+   "line": 13.5,
+   "price": 1.85,
+   "book": "pointsbetau",
+   "price_over": 1.85,
+   "price_under": 1.85
+  },
+  "PTS": {
+   "line": 9.5,
+   "price": 1.77,
+   "book": "pointsbetau",
+   "price_over": 2.0,
+   "price_under": 1.77
+  },
+  "3PM": {
+   "line": 1.5,
+   "price": 1.95,
+   "book": "pointsbetau",
+   "price_over": 1.8,
+   "price_under": 1.95
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-18",
+   "opp": "Oklahoma City",
+   "venue": "H",
+   "game": "2026-12-18_charlotte_vs_oklahoma-city",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 29.0,
+   "PTS": 11.0,
+   "REB": 4.0,
+   "AST": 1.0,
+   "3PM": 3.0,
+   "STL": 0.0,
+   "BLK": 2.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 8.0,
+   "3PA": 7.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-16",
    "opp": "LA Clippers",
@@ -221,30 +274,6 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-11-17",
-   "opp": "LA Lakers",
-   "venue": "R",
-   "game": "2026-11-17_charlotte_vs_la-lakers",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 30.0,
-   "PTS": 12.0,
-   "REB": 4.0,
-   "AST": 0.0,
-   "3PM": 2.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 5.0,
-   "FGA": 14.0,
-   "3PA": 9.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -424,7 +453,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 27.0,
    "PTS": 12.0,
    "REB": 7.0,
@@ -592,7 +621,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 40.0,
    "PTS": 12.0,
    "REB": 3.0,
@@ -928,7 +957,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 25.3,
    "PTS": 12.0,
    "REB": 2.0,
@@ -1072,7 +1101,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 14.2,
    "PTS": 0.0,
    "REB": 3.0,
@@ -1168,7 +1197,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 13.6,
    "PTS": 3.0,
    "REB": 1.0,
@@ -1456,7 +1485,7 @@
    "starter": false,
    "rest": "2",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 22.2,
    "PTS": 2.0,
    "REB": 4.0,
@@ -1831,135 +1860,159 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-18",
+   "opp": "Oklahoma City",
+   "venue": "H",
+   "game": "2026-12-18_charlotte_vs_oklahoma-city",
+   "starter": false,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 29.0,
+   "PTS": 11.0,
+   "REB": 4.0,
+   "AST": 1.0,
+   "3PM": 3.0,
+   "STL": 0.0,
+   "BLK": 2.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 8.0,
+   "3PA": 7.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 66,
-   "min_pg": 22.3,
+   "games": 67,
+   "min_pg": 22.4,
    "PTS": {
-    "pg": 7.79,
-    "pm": 0.349
+    "pg": 7.84,
+    "pm": 0.35
    },
    "REB": {
-    "pg": 3.92,
-    "pm": 0.176
+    "pg": 3.93,
+    "pm": 0.175
    },
    "AST": {
-    "pg": 1.56,
-    "pm": 0.07
+    "pg": 1.55,
+    "pm": 0.069
    },
    "3PM": {
-    "pg": 1.52,
-    "pm": 0.068
+    "pg": 1.54,
+    "pm": 0.069
    },
    "STL": {
-    "pg": 0.65,
+    "pg": 0.64,
     "pm": 0.029
    },
    "BLK": {
-    "pg": 0.56,
-    "pm": 0.025
+    "pg": 0.58,
+    "pm": 0.026
    },
    "TOV": {
-    "pg": 1.02,
-    "pm": 0.046
+    "pg": 1.01,
+    "pm": 0.045
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 21.2,
+   "min_pg": 21.1,
    "PTS": {
-    "pg": 6.8,
-    "pm": 0.321
+    "pg": 6.7,
+    "pm": 0.318
    },
    "REB": {
     "pg": 2.7,
-    "pm": 0.127
+    "pm": 0.128
    },
    "AST": {
-    "pg": 0.8,
-    "pm": 0.038
+    "pg": 0.9,
+    "pm": 0.043
    },
    "3PM": {
-    "pg": 1.5,
-    "pm": 0.071
+    "pg": 1.6,
+    "pm": 0.076
    },
    "STL": {
+    "pg": 0.6,
+    "pm": 0.028
+   },
+   "BLK": {
     "pg": 0.7,
     "pm": 0.033
    },
-   "BLK": {
-    "pg": 0.5,
-    "pm": 0.024
-   },
    "TOV": {
-    "pg": 0.6,
-    "pm": 0.028
+    "pg": 0.7,
+    "pm": 0.033
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 19.8,
+   "min_pg": 21.8,
    "PTS": {
-    "pg": 5.4,
-    "pm": 0.273
+    "pg": 7.6,
+    "pm": 0.349
    },
    "REB": {
     "pg": 2.0,
-    "pm": 0.101
+    "pm": 0.092
    },
    "AST": {
     "pg": 1.2,
-    "pm": 0.061
+    "pm": 0.055
    },
    "3PM": {
-    "pg": 1.4,
-    "pm": 0.071
+    "pg": 2.0,
+    "pm": 0.092
    },
    "STL": {
-    "pg": 0.6,
-    "pm": 0.03
+    "pg": 0.4,
+    "pm": 0.018
    },
    "BLK": {
-    "pg": 0.8,
-    "pm": 0.04
+    "pg": 1.2,
+    "pm": 0.055
    },
    "TOV": {
-    "pg": 1.2,
-    "pm": 0.061
+    "pg": 1.4,
+    "pm": 0.064
    }
   },
   "home": {
-   "games": 34,
-   "min_pg": 22.6,
+   "games": 35,
+   "min_pg": 22.8,
    "PTS": {
-    "pg": 7.38,
-    "pm": 0.327
+    "pg": 7.49,
+    "pm": 0.329
    },
    "REB": {
-    "pg": 4.15,
-    "pm": 0.184
+    "pg": 4.14,
+    "pm": 0.182
    },
    "AST": {
-    "pg": 1.56,
-    "pm": 0.069
+    "pg": 1.54,
+    "pm": 0.068
    },
    "3PM": {
-    "pg": 1.44,
-    "pm": 0.064
+    "pg": 1.49,
+    "pm": 0.065
    },
    "STL": {
-    "pg": 0.68,
-    "pm": 0.03
+    "pg": 0.66,
+    "pm": 0.029
    },
    "BLK": {
-    "pg": 0.38,
-    "pm": 0.017
+    "pg": 0.43,
+    "pm": 0.019
    },
    "TOV": {
     "pg": 1.03,
-    "pm": 0.046
+    "pm": 0.045
    }
   },
   "away": {
