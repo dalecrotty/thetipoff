@@ -2,10 +2,91 @@
  "player_id": -778,
  "player": "Kingston Flemings",
  "team": "Atlanta",
- "opp": "Orlando",
- "lines": {},
+ "opp": "Oklahoma City",
+ "lines": {
+  "RA": {
+   "line": 10.5,
+   "price": 2.05,
+   "book": "sportsbet",
+   "price_over": 2.05,
+   "price_under": 1.74
+  },
+  "AST": {
+   "line": 6.5,
+   "price": 2.1,
+   "book": "neds",
+   "price_over": 2.1,
+   "price_under": 1.7
+  },
+  "REB": {
+   "line": 3.5,
+   "price": 1.78,
+   "book": "neds",
+   "price_over": 1.78,
+   "price_under": 1.96
+  },
+  "PTS": {
+   "line": 12.5,
+   "price": 1.9,
+   "book": "pointsbetau",
+   "price_over": 1.83,
+   "price_under": 1.9
+  },
+  "PRA": {
+   "line": 22.5,
+   "price": 1.8,
+   "book": "pointsbetau",
+   "price_over": 1.8,
+   "price_under": 1.95
+  },
+  "3PM": {
+   "line": 0.5,
+   "price": 2.45,
+   "book": "sportsbet",
+   "price_over": 1.5,
+   "price_under": 2.45
+  },
+  "PR": {
+   "line": 16.5,
+   "price": 1.85,
+   "book": "pointsbetau",
+   "price_over": 1.85,
+   "price_under": 1.85
+  },
+  "PA": {
+   "line": 19.5,
+   "price": 2.0,
+   "book": "sportsbet",
+   "price_over": 2.0,
+   "price_under": 1.78
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-19",
+   "opp": "Orlando",
+   "venue": "H",
+   "game": "2026-12-19_atlanta_vs_orlando",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 33.0,
+   "PTS": 12.0,
+   "REB": 2.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 5.0,
+   "FGA": 8.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-17",
    "opp": "Denver",
@@ -62,7 +143,7 @@
    "starter": true,
    "rest": "3",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 39.0,
    "PTS": 16.0,
    "REB": 4.0,
@@ -219,30 +300,6 @@
    "FGA": 3.0,
    "3PA": 0.0,
    "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-22",
-   "opp": "Detroit",
-   "venue": "H",
-   "game": "2026-11-22_atlanta_vs_detroit",
-   "starter": true,
-   "rest": "8",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 27.0,
-   "PTS": 10.0,
-   "REB": 5.0,
-   "AST": 6.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 3.0,
-   "FGA": 10.0,
-   "3PA": 4.0,
-   "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -544,7 +601,7 @@
    "starter": true,
    "rest": "8",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 27.0,
    "PTS": 10.0,
    "REB": 5.0,
@@ -712,7 +769,7 @@
    "starter": true,
    "rest": "3",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 39.0,
    "PTS": 16.0,
    "REB": 4.0,
@@ -775,135 +832,159 @@
    "FTA": 1.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-19",
+   "opp": "Orlando",
+   "venue": "H",
+   "game": "2026-12-19_atlanta_vs_orlando",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 33.0,
+   "PTS": 12.0,
+   "REB": 2.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 5.0,
+   "FGA": 8.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 22,
-   "min_pg": 25.0,
+   "games": 23,
+   "min_pg": 25.3,
    "PTS": {
-    "pg": 8.36,
-    "pm": 0.335
+    "pg": 8.52,
+    "pm": 0.336
    },
    "REB": {
-    "pg": 3.05,
-    "pm": 0.122
+    "pg": 3.0,
+    "pm": 0.118
    },
    "AST": {
-    "pg": 4.95,
-    "pm": 0.198
+    "pg": 5.0,
+    "pm": 0.197
    },
    "3PM": {
-    "pg": 0.59,
-    "pm": 0.024
+    "pg": 0.65,
+    "pm": 0.026
    },
    "STL": {
-    "pg": 0.73,
-    "pm": 0.029
+    "pg": 0.7,
+    "pm": 0.027
    },
    "BLK": {
-    "pg": 0.23,
+    "pg": 0.22,
     "pm": 0.009
    },
    "TOV": {
-    "pg": 2.23,
-    "pm": 0.089
+    "pg": 2.17,
+    "pm": 0.086
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 29.2,
+   "min_pg": 29.8,
    "PTS": {
-    "pg": 9.1,
+    "pg": 9.3,
     "pm": 0.312
    },
    "REB": {
-    "pg": 3.7,
-    "pm": 0.127
+    "pg": 3.4,
+    "pm": 0.114
    },
    "AST": {
     "pg": 6.0,
-    "pm": 0.205
+    "pm": 0.201
    },
    "3PM": {
-    "pg": 0.4,
-    "pm": 0.014
+    "pg": 0.5,
+    "pm": 0.017
    },
    "STL": {
-    "pg": 0.8,
-    "pm": 0.027
+    "pg": 0.7,
+    "pm": 0.023
    },
    "BLK": {
     "pg": 0.1,
     "pm": 0.003
    },
    "TOV": {
-    "pg": 2.3,
-    "pm": 0.079
+    "pg": 2.2,
+    "pm": 0.074
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 32.8,
+   "min_pg": 33.2,
    "PTS": {
-    "pg": 12.4,
-    "pm": 0.378
+    "pg": 14.0,
+    "pm": 0.422
    },
    "REB": {
-    "pg": 3.6,
-    "pm": 0.11
+    "pg": 2.8,
+    "pm": 0.084
    },
    "AST": {
-    "pg": 7.6,
-    "pm": 0.232
+    "pg": 7.0,
+    "pm": 0.211
    },
    "3PM": {
-    "pg": 0.6,
-    "pm": 0.018
-   },
-   "STL": {
     "pg": 1.0,
     "pm": 0.03
    },
+   "STL": {
+    "pg": 0.8,
+    "pm": 0.024
+   },
    "BLK": {
-    "pg": 0.2,
-    "pm": 0.006
+    "pg": 0.0,
+    "pm": 0.0
    },
    "TOV": {
-    "pg": 2.8,
-    "pm": 0.085
+    "pg": 2.6,
+    "pm": 0.078
    }
   },
   "home": {
-   "games": 10,
-   "min_pg": 24.3,
+   "games": 11,
+   "min_pg": 25.1,
    "PTS": {
-    "pg": 8.6,
-    "pm": 0.354
+    "pg": 8.91,
+    "pm": 0.355
    },
    "REB": {
-    "pg": 2.9,
-    "pm": 0.119
+    "pg": 2.82,
+    "pm": 0.112
    },
    "AST": {
-    "pg": 4.5,
+    "pg": 4.64,
     "pm": 0.185
    },
    "3PM": {
-    "pg": 0.7,
-    "pm": 0.029
+    "pg": 0.82,
+    "pm": 0.033
    },
    "STL": {
-    "pg": 0.6,
-    "pm": 0.025
+    "pg": 0.55,
+    "pm": 0.022
    },
    "BLK": {
-    "pg": 0.4,
-    "pm": 0.016
+    "pg": 0.36,
+    "pm": 0.014
    },
    "TOV": {
-    "pg": 1.8,
-    "pm": 0.074
+    "pg": 1.73,
+    "pm": 0.069
    }
   },
   "away": {
