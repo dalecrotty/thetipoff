@@ -1105,7 +1105,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 31
+   "rank": 30
   },
   {
    "player_id": 1630166,
@@ -2121,7 +2121,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 49
+   "rank": 50
   },
   {
    "player_id": 1642275,
@@ -3644,11 +3644,11 @@
    "opp": "Chicago",
    "game": "Chicago vs Dallas",
    "stat": "AST",
-   "line": 3.5,
-   "price": 1.53,
-   "book": "unibet",
-   "price_over": 2.3,
-   "price_under": 1.53,
+   "line": 2.5,
+   "price": 2.02,
+   "book": "neds",
+   "price_over": 1.75,
+   "price_under": 2.02,
    "pos": "SF",
    "pos_usual": "SF",
    "early": null,
@@ -3907,7 +3907,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 38
+   "rank": 37
   },
   {
    "player_id": 1631108,
@@ -5272,7 +5272,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 8
+   "rank": 7
   },
   {
    "player_id": 1629060,
@@ -6244,7 +6244,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 18
+   "rank": 17
   },
   {
    "player_id": 1641710,
@@ -11311,7 +11311,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 23
+   "rank": 22
   },
   {
    "player_id": 1641750,
@@ -13191,7 +13191,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 17
+   "rank": 16
   },
   {
    "player_id": 1631222,
@@ -13377,7 +13377,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 23
+   "rank": 22
   },
   {
    "player_id": 1641750,
@@ -15151,7 +15151,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 25
+   "rank": 26
   },
   {
    "player_id": 1631222,
@@ -16749,7 +16749,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 18
+   "rank": 17
   },
   {
    "player_id": 1629680,
@@ -17024,7 +17024,7 @@
    "game": "Chicago vs Dallas",
    "stat": "PRA",
    "line": 19.5,
-   "price": 1.85,
+   "price": 1.9,
    "book": "tab",
    "price_over": 1.9,
    "price_under": 1.85,
@@ -17738,7 +17738,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 29
+   "rank": 30
   },
   {
    "player_id": 1641750,
@@ -18027,7 +18027,7 @@
    "pos": "SF",
    "pos_usual": "SF",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": {
     "line": 46.5,
     "price": 1.88,
@@ -19624,7 +19624,7 @@
     "book": "dabble_au",
     "price_over": 1.88,
     "price_under": 1.88,
-    "gate_status": "failed:edge_below_tier"
+    "gate_status": "passed"
    }
   },
   {
@@ -20484,21 +20484,21 @@
    "game": "Chicago vs Dallas",
    "stat": "PR",
    "line": 36.5,
-   "price": 1.83,
+   "price": 1.9,
    "book": "neds",
    "price_over": 1.83,
    "price_under": 1.9,
    "pos": "SF",
    "pos_usual": "SF",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": {
     "line": 36.5,
     "price": 1.88,
     "book": "dabble_au",
     "price_over": 1.88,
     "price_under": 1.88,
-    "gate_status": "passed"
+    "gate_status": "failed:edge_below_tier"
    }
   },
   {
@@ -21945,7 +21945,7 @@
    "pos": "SF",
    "pos_usual": "SF",
    "early": null,
-   "gate_status": "failed:edge_below_tier",
+   "gate_status": "passed",
    "us": {
     "line": 15.5,
     "price": 1.82,
@@ -22923,17 +22923,17 @@
    "game": "Chicago vs Dallas",
    "stat": "PA",
    "line": 38.5,
-   "price": 1.9,
-   "book": "pointsbetau",
-   "price_over": 1.9,
-   "price_under": 1.83,
+   "price": 1.92,
+   "book": "sportsbet",
+   "price_over": 1.84,
+   "price_under": 1.92,
    "pos": "SF",
    "pos_usual": "SF",
    "early": null,
-   "gate_status": "failed:edge_below_tier",
+   "gate_status": "passed",
    "us": {
     "line": 38.5,
-    "price": 1.85,
+    "price": 1.9,
     "book": "dabble_au",
     "price_over": 1.85,
     "price_under": 1.9,
@@ -25573,6 +25573,10 @@
   {
    "run_at": "2026-12-20T00:31+00:00",
    "trigger": "pretip"
+  },
+  {
+   "run_at": "2026-12-20T00:34+00:00",
+   "trigger": "lineups"
   }
  ]
 }
