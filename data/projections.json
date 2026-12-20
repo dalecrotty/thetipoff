@@ -2121,7 +2121,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 50
+   "rank": 49
   },
   {
    "player_id": 1642275,
@@ -3651,15 +3651,15 @@
    "opp": "Denver",
    "game": "Denver vs LA Lakers",
    "stat": "AST",
-   "line": null,
-   "price": null,
-   "book": null,
-   "price_over": null,
-   "price_under": null,
+   "line": 1.5,
+   "price": 2.05,
+   "book": "unibet",
+   "price_over": 2.05,
+   "price_under": 1.67,
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": null,
+   "gate_status": "passed",
    "us": null
   },
   {
@@ -9815,7 +9815,7 @@
    "pos": "SG",
    "pos_usual": "SG",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -10014,7 +10014,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 46
+   "rank": 47
   },
   {
    "player_id": 1629632,
@@ -10630,7 +10630,7 @@
    "game": "Denver vs LA Lakers",
    "stat": "REB",
    "line": 4.5,
-   "price": 1.92,
+   "price": 1.82,
    "book": "neds",
    "price_over": 1.82,
    "price_under": 1.92,
@@ -11200,7 +11200,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 22
+   "rank": 23
   },
   {
    "player_id": 1641710,
@@ -11311,7 +11311,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 22
+   "rank": 24
   },
   {
    "player_id": 1641750,
@@ -13377,7 +13377,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 22
+   "rank": 23
   },
   {
    "player_id": 1641750,
@@ -17049,7 +17049,7 @@
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": null,
+   "gate_status": "passed",
    "us": {
     "line": 13.5,
     "price": 1.88,
@@ -21977,7 +21977,7 @@
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": null,
+   "gate_status": "passed",
    "us": {
     "line": 10.5,
     "price": 1.85,
@@ -24423,7 +24423,7 @@
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": null,
+   "gate_status": "passed",
    "us": {
     "line": 4.5,
     "price": 2.02,
@@ -24664,7 +24664,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 58
+   "rank": 59
   },
   {
    "player_id": 1631108,
@@ -25595,6 +25595,10 @@
   {
    "run_at": "2026-12-20T00:37+00:00",
    "trigger": "lines"
+  },
+  {
+   "run_at": "2026-12-20T00:39+00:00",
+   "trigger": "lineups"
   }
  ]
 }
