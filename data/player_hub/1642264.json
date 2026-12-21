@@ -2,10 +2,63 @@
  "player_id": 1642264,
  "player": "Stephon Castle",
  "team": "San Antonio",
- "opp": "New Orleans",
- "lines": {},
+ "opp": "Milwaukee",
+ "lines": {
+  "3PM": {
+   "line": 1.5,
+   "price": 1.57,
+   "book": "neds",
+   "price_over": 1.57,
+   "price_under": 2.25
+  },
+  "REB": {
+   "line": 5.5,
+   "price": 2.1,
+   "book": "neds",
+   "price_over": 2.1,
+   "price_under": 1.67
+  },
+  "PTS": {
+   "line": 20.5,
+   "price": 1.82,
+   "book": "neds",
+   "price_over": 1.92,
+   "price_under": 1.82
+  },
+  "AST": {
+   "line": 8.5,
+   "price": 1.91,
+   "book": "neds",
+   "price_over": 1.91,
+   "price_under": 1.83
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-20",
+   "opp": "New Orleans",
+   "venue": "R",
+   "game": "2026-12-20_new-orleans_vs_san-antonio",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 32.0,
+   "PTS": 16.0,
+   "REB": 4.0,
+   "AST": 9.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 1.0,
+   "TOV": 3.0,
+   "FGM": 7.0,
+   "FGA": 17.0,
+   "3PA": 4.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-18",
    "opp": "Chicago",
@@ -219,30 +272,6 @@
    "FGA": 11.0,
    "3PA": 6.0,
    "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-27",
-   "opp": "LA Lakers",
-   "venue": "H",
-   "game": "2026-11-27_la-lakers_vs_san-antonio",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Top 10",
-   "min": 36.0,
-   "PTS": 26.0,
-   "REB": 4.0,
-   "AST": 9.0,
-   "3PM": 4.0,
-   "STL": 2.0,
-   "BLK": 1.0,
-   "TOV": 6.0,
-   "FGM": 10.0,
-   "FGA": 15.0,
-   "3PA": 7.0,
-   "FTA": 3.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -5095,11 +5124,35 @@
    "FTA": 8.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-20",
+   "opp": "New Orleans",
+   "venue": "R",
+   "game": "2026-12-20_new-orleans_vs_san-antonio",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 32.0,
+   "PTS": 16.0,
+   "REB": 4.0,
+   "AST": 9.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 1.0,
+   "TOV": 3.0,
+   "FGM": 7.0,
+   "FGA": 17.0,
+   "3PA": 4.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 202,
+   "games": 203,
    "min_pg": 29.3,
    "PTS": {
     "pg": 16.16,
@@ -5110,8 +5163,8 @@
     "pm": 0.158
    },
    "AST": {
-    "pg": 5.87,
-    "pm": 0.2
+    "pg": 5.88,
+    "pm": 0.201
    },
    "3PM": {
     "pg": 1.39,
@@ -5122,7 +5175,7 @@
     "pm": 0.035
    },
    "BLK": {
-    "pg": 0.31,
+    "pg": 0.32,
     "pm": 0.011
    },
    "TOV": {
@@ -5132,22 +5185,22 @@
   },
   "l10": {
    "games": 10,
-   "min_pg": 34.5,
+   "min_pg": 34.1,
    "PTS": {
-    "pg": 19.5,
-    "pm": 0.565
+    "pg": 18.5,
+    "pm": 0.543
    },
    "REB": {
     "pg": 5.5,
-    "pm": 0.159
+    "pm": 0.161
    },
    "AST": {
     "pg": 7.7,
-    "pm": 0.223
+    "pm": 0.226
    },
    "3PM": {
-    "pg": 2.6,
-    "pm": 0.075
+    "pg": 2.4,
+    "pm": 0.07
    },
    "STL": {
     "pg": 1.4,
@@ -5158,40 +5211,40 @@
     "pm": 0.026
    },
    "TOV": {
-    "pg": 2.9,
-    "pm": 0.084
+    "pg": 2.6,
+    "pm": 0.076
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 35.2,
+   "min_pg": 34.4,
    "PTS": {
-    "pg": 18.2,
-    "pm": 0.517
+    "pg": 18.4,
+    "pm": 0.535
    },
    "REB": {
-    "pg": 4.6,
-    "pm": 0.131
+    "pg": 4.4,
+    "pm": 0.128
    },
    "AST": {
-    "pg": 8.6,
-    "pm": 0.244
+    "pg": 9.4,
+    "pm": 0.273
    },
    "3PM": {
-    "pg": 1.8,
-    "pm": 0.051
+    "pg": 1.6,
+    "pm": 0.047
    },
    "STL": {
-    "pg": 1.6,
-    "pm": 0.045
+    "pg": 2.0,
+    "pm": 0.058
    },
    "BLK": {
-    "pg": 0.6,
-    "pm": 0.017
+    "pg": 0.8,
+    "pm": 0.023
    },
    "TOV": {
-    "pg": 3.4,
-    "pm": 0.097
+    "pg": 3.8,
+    "pm": 0.11
    }
   },
   "home": {
@@ -5227,30 +5280,30 @@
    }
   },
   "away": {
-   "games": 103,
+   "games": 104,
    "min_pg": 29.0,
    "PTS": {
     "pg": 16.36,
-    "pm": 0.564
+    "pm": 0.563
    },
    "REB": {
     "pg": 4.61,
     "pm": 0.159
    },
    "AST": {
-    "pg": 5.75,
-    "pm": 0.198
+    "pg": 5.78,
+    "pm": 0.199
    },
    "3PM": {
     "pg": 1.39,
     "pm": 0.048
    },
    "STL": {
-    "pg": 0.98,
+    "pg": 0.99,
     "pm": 0.034
    },
    "BLK": {
-    "pg": 0.28,
+    "pg": 0.29,
     "pm": 0.01
    },
    "TOV": {

@@ -2,10 +2,49 @@
  "player_id": 1630530,
  "player": "Trey Murphy III",
  "team": "Brooklyn",
- "opp": "Washington",
- "lines": {},
+ "opp": "Portland",
+ "lines": {
+  "PTS": {
+   "line": 16.5,
+   "price": 1.85,
+   "book": "neds",
+   "price_over": 1.85,
+   "price_under": 1.9
+  },
+  "3PM": {
+   "line": 2.5,
+   "price": 1.88,
+   "book": "neds",
+   "price_over": 1.88,
+   "price_under": 1.78
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-20",
+   "opp": "Washington",
+   "venue": "H",
+   "game": "2026-12-20_brooklyn_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 22.0,
+   "REB": 0.0,
+   "AST": 2.0,
+   "3PM": 5.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 6.0,
+   "FGA": 9.0,
+   "3PA": 8.0,
+   "FTA": 6.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-18",
    "opp": "Orlando",
@@ -219,30 +258,6 @@
    "FGA": 14.0,
    "3PA": 6.0,
    "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-11-20",
-   "opp": "Oklahoma City",
-   "venue": "R",
-   "game": "2026-11-20_new-orleans_vs_oklahoma-city",
-   "starter": false,
-   "rest": "11",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 29.0,
-   "PTS": 17.0,
-   "REB": 4.0,
-   "AST": 1.0,
-   "3PM": 3.0,
-   "STL": 2.0,
-   "BLK": 1.0,
-   "TOV": 0.0,
-   "FGM": 5.0,
-   "FGA": 10.0,
-   "3PA": 8.0,
-   "FTA": 5.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -3559,27 +3574,51 @@
    "FTA": 1.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-20",
+   "opp": "Washington",
+   "venue": "H",
+   "game": "2026-12-20_brooklyn_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 22.0,
+   "REB": 0.0,
+   "AST": 2.0,
+   "3PM": 5.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 6.0,
+   "FGA": 9.0,
+   "3PA": 8.0,
+   "FTA": 6.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 138,
+   "games": 139,
    "min_pg": 35.0,
    "PTS": {
-    "pg": 20.75,
-    "pm": 0.593
+    "pg": 20.76,
+    "pm": 0.594
    },
    "REB": {
-    "pg": 5.33,
-    "pm": 0.152
+    "pg": 5.29,
+    "pm": 0.151
    },
    "AST": {
-    "pg": 3.56,
-    "pm": 0.102
+    "pg": 3.55,
+    "pm": 0.101
    },
    "3PM": {
-    "pg": 3.05,
-    "pm": 0.087
+    "pg": 3.06,
+    "pm": 0.088
    },
    "STL": {
     "pg": 1.33,
@@ -3590,103 +3629,103 @@
     "pm": 0.014
    },
    "TOV": {
-    "pg": 1.85,
+    "pg": 1.84,
     "pm": 0.053
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 33.4,
+   "min_pg": 33.8,
    "PTS": {
-    "pg": 18.0,
-    "pm": 0.539
+    "pg": 18.5,
+    "pm": 0.547
    },
    "REB": {
-    "pg": 4.7,
-    "pm": 0.141
+    "pg": 4.3,
+    "pm": 0.127
    },
    "AST": {
-    "pg": 2.1,
-    "pm": 0.063
+    "pg": 2.2,
+    "pm": 0.065
    },
    "3PM": {
-    "pg": 2.9,
-    "pm": 0.087
+    "pg": 3.1,
+    "pm": 0.092
    },
    "STL": {
     "pg": 1.9,
-    "pm": 0.057
+    "pm": 0.056
+   },
+   "BLK": {
+    "pg": 0.3,
+    "pm": 0.009
+   },
+   "TOV": {
+    "pg": 1.8,
+    "pm": 0.053
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 33.8,
+   "PTS": {
+    "pg": 17.6,
+    "pm": 0.521
+   },
+   "REB": {
+    "pg": 3.8,
+    "pm": 0.112
+   },
+   "AST": {
+    "pg": 2.4,
+    "pm": 0.071
+   },
+   "3PM": {
+    "pg": 3.8,
+    "pm": 0.112
+   },
+   "STL": {
+    "pg": 1.0,
+    "pm": 0.03
    },
    "BLK": {
     "pg": 0.4,
     "pm": 0.012
    },
    "TOV": {
-    "pg": 1.7,
-    "pm": 0.051
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 33.2,
-   "PTS": {
-    "pg": 15.6,
-    "pm": 0.47
-   },
-   "REB": {
-    "pg": 4.2,
-    "pm": 0.127
-   },
-   "AST": {
-    "pg": 2.4,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 3.0,
-    "pm": 0.09
-   },
-   "STL": {
-    "pg": 1.4,
-    "pm": 0.042
-   },
-   "BLK": {
-    "pg": 0.6,
-    "pm": 0.018
-   },
-   "TOV": {
-    "pg": 2.0,
-    "pm": 0.06
+    "pg": 1.8,
+    "pm": 0.053
    }
   },
   "home": {
-   "games": 71,
+   "games": 72,
    "min_pg": 34.9,
    "PTS": {
-    "pg": 20.44,
-    "pm": 0.586
+    "pg": 20.46,
+    "pm": 0.587
    },
    "REB": {
-    "pg": 5.2,
-    "pm": 0.149
+    "pg": 5.12,
+    "pm": 0.147
    },
    "AST": {
-    "pg": 3.35,
+    "pg": 3.33,
     "pm": 0.096
    },
    "3PM": {
-    "pg": 2.87,
-    "pm": 0.082
+    "pg": 2.9,
+    "pm": 0.083
    },
    "STL": {
-    "pg": 1.37,
+    "pg": 1.38,
     "pm": 0.039
    },
    "BLK": {
-    "pg": 0.52,
+    "pg": 0.51,
     "pm": 0.015
    },
    "TOV": {
-    "pg": 1.93,
+    "pg": 1.92,
     "pm": 0.055
    }
   },
