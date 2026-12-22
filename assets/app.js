@@ -327,16 +327,19 @@ const DATA_API = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data";
 window.DATA_LOCKED = false;
 // the paywall before 1 January (owner, 10 Dec 2026): ?preview=gate on any
 // page shows the site as it will be with the gate on, for this tab;
-// ?preview=off ends it. It only ever locks more.
-const PREVIEW_GATE = (() => {
+// ?preview=off ends it. It only ever locks more. ?preview=trial and
+// ?preview=trial-ended show the free trial's pages the same way (owner, 23 Dec
+// 2026); only a tester's sign-in opens anything.
+const PREVIEW = (() => {
   try {
     const q = new URLSearchParams(location.search).get("preview");
-    if (q === "gate") sessionStorage.setItem("dc.preview", "gate");
+    if (["gate", "trial", "trial-ended"].includes(q)) sessionStorage.setItem("dc.preview", q);
     if (q === "off") sessionStorage.removeItem("dc.preview");
-    return sessionStorage.getItem("dc.preview") === "gate";
-  } catch { return false; }
+    return sessionStorage.getItem("dc.preview") || "";
+  } catch { return ""; }
 })();
-const PREVIEW_Q = PREVIEW_GATE ? "&preview=gate" : "";
+const PREVIEW_GATE = !!PREVIEW;
+const PREVIEW_Q = PREVIEW ? `&preview=${PREVIEW}` : "";
 
 /* ---------- sign-in (Supabase Auth) ----------
    A magic link by email, through Supabase Auth's own endpoints (no
@@ -2653,7 +2656,9 @@ const SIGNUP = {
    answer never says whether an address was already on the list. */
 const SIGNED_UP = "dc.signed_up";
 const signedUp = () => { try { return localStorage.getItem(SIGNED_UP) === "1"; } catch { return false; } };
-const ON_LIST = "You're in. Your first Monday email is on its way, and your early-bird offer arrives before 1 January.";
+const ON_LIST = Date.now() < Date.UTC(2026, 11, 31, 13, 0)
+  ? "You're in. Your first Monday email is on its way, and your early-bird offer arrives before 1 January."
+  : "You're in. The next Monday email is on its way.";
 
 function signupBox(where) {
   const id = where === "footer" ? "signup" : `signup-${where}`;
@@ -2661,9 +2666,11 @@ function signupBox(where) {
   const el = document.createElement("section");
   el.className = `signup su-${where}`;
   el.id = id;
+  const over = Date.now() >= PROMO.until || PREVIEW;      // the early-bird list closes with the free months
   el.innerHTML = `
-    <div class="su-copy"><b>Email before 1 January: season one for ${US ? "US$45 (A$59), not US$59" : "A$59 (US$45), not A$79"}.</b>
-      <span>Leave your email for the Monday email, plus the early-bird offer when memberships open. One email a week. That's it.</span></div>
+    <div class="su-copy">${over ? `<b>One email a week, on Mondays.</b>
+      <span>How the Drop went, the week ahead, and who gains when a teammate sits. That's it.</span></div>` : `<b>Email before 1 January: season one for ${US ? "US$45 (A$59), not US$59" : "A$59 (US$45), not A$79"}.</b>
+      <span>Leave your email for the Monday email, plus the early-bird offer when memberships open. One email a week. That's it.</span></div>`}
     <form class="su-form" novalidate>
       <label class="vh" for="suEmail-${where}">Email address</label>
       <input id="suEmail-${where}" class="su-email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -2671,7 +2678,13 @@ function signupBox(where) {
       <button class="su-btn" type="submit">Sign up</button>
     </form>
     <p class="su-msg" role="status"></p>
-    <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime. The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate. <a href="/privacy">Privacy</a> · <a href="/pricing">Membership prices</a></p>`;
+    <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime.${over ? "" : ` The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate.`} <a href="/privacy">Privacy</a> · <a href="/pricing">Membership prices</a></p>`;
+  if (over) offer().then(o => {
+    if (!o?.trial?.on) return;
+    const day = trialDay(o.trial.until);
+    el.querySelector(".su-copy").innerHTML = `<b>Free until ${day}: <a href="/account">sign in with your email</a>.</b>
+      <span>That opens every prediction, chance and edge. No card, and nothing to cancel. The box here is for the Monday email, one a week.</span>`;
+  });
   const form = el.querySelector("form"), msg = el.querySelector(".su-msg"), btn = el.querySelector(".su-btn");
   if (signedUp()) { form.hidden = true; msg.textContent = ON_LIST; msg.className = "su-msg ok"; }
   let busy = false;
@@ -2733,8 +2746,35 @@ addEventListener("DOMContentLoaded", mountSignup);
    offer. The reader can close it (dc.promo, per browser); it removes
    itself on the day. */
 const PROMO = { id: "free-jan", until: Date.UTC(2026, 11, 31, 13, 0) };   // 1 Jan 2027, midnight AEDT
+
+/* What's on offer (owner, 23 Dec 2026): is live checkout open, and is there a
+   free trial. Asked for only once the free months are over, or in a preview,
+   and kept for five minutes; null when it can't be read, and the pages then
+   say what they say today. Both switches are off until the owner's word. */
+let OFFER_P = null;
+function offer() {
+  if (PREVIEW) return Promise.resolve({ gate: true, payments: PREVIEW === "gate",
+    trial: { on: PREVIEW === "trial", ended: PREVIEW === "trial-ended", until: "2027-01-15" } });
+  if (Date.now() < PROMO.until) return Promise.resolve(null);
+  if (!OFFER_P) OFFER_P = (async () => {
+    try {
+      const k = JSON.parse(sessionStorage.getItem("dc.offer") || "null");
+      if (k && Date.now() - k.at < 5 * 60 * 1000) return k.v;
+    } catch { /* ask */ }
+    try {
+      const r = await fetch(`${DATA_API}?name=offer`, { headers: { "Authorization": `Bearer ${SIGNUP.key}` } });
+      if (!r.ok) return null;
+      const v = await r.json();
+      try { sessionStorage.setItem("dc.offer", JSON.stringify({ at: Date.now(), v })); } catch { /* full */ }
+      return v;
+    } catch { return null; }
+  })();
+  return OFFER_P;
+}
+// "15 January": the trial's last day, a plain date with no clock
+const trialDay = d => new Date(`${d}T12:00:00Z`).toLocaleDateString(US ? "en-US" : "en-AU", { day: "numeric", month: "long", timeZone: "UTC" });
 function mountPromo() {
-  if (Date.now() >= PROMO.until || document.getElementById("promo")) return;
+  if (Date.now() >= PROMO.until || PREVIEW || document.getElementById("promo")) return;
   try { if (localStorage.getItem("dc.promo") === PROMO.id) return; } catch {}
   const head = $("header.site");
   if (!head) return;
@@ -2755,8 +2795,9 @@ addEventListener("DOMContentLoaded", mountPromo);
 
 /* From 1 January the members' columns are locked for anyone who isn't one:
    say so once, under the header, with the prices and a way in. */
-function membersNote() {
+async function membersNote() {
   if (document.getElementById("membersNote")) return;
+  const o = await offer(), t = o?.trial;
   const put = () => {
     if (document.getElementById("membersNote")) return;
     const head = $("header.site");
@@ -2765,9 +2806,12 @@ function membersNote() {
     const signed = !!memberToken();
     const el = document.createElement("aside");
     el.id = "membersNote"; el.className = "promo members-note"; el.setAttribute("aria-label", "Members");
-    el.innerHTML = `<div class="promo-in"><b class="promo-tag">Members</b>
-      <span class="promo-copy">Predictions, chances, edges and hit rates are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, game trends and the track record stay free.</span>
-      <a class="promo-cta" href="/pricing">${signed ? "Join" : "See membership"}</a></div>`;
+    el.innerHTML = t?.on ? `<div class="promo-in"><b class="promo-tag">Free until ${trialDay(t.until)}</b>
+      <span class="promo-copy">Sign in with your email and every prediction, chance and edge is open. No card, and nothing to cancel.</span>
+      <a class="promo-cta" href="/account">Start free</a></div>`
+      : `<div class="promo-in"><b class="promo-tag">Members</b>
+      <span class="promo-copy">${t?.ended ? "The free trial has ended. " : ""}Predictions, chances, edges and hit rates are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, game trends and the track record stay free.</span>
+      <a class="promo-cta" href="/pricing">${o?.payments === false ? "See the prices" : signed ? "Join" : "See membership"}</a></div>`;
     el.querySelector(".promo-cta").addEventListener("click", () => window.dcEvent?.("members_note_click", { source_page: location.pathname }));
     ($("#promo") || head).after(el);
   };
@@ -2799,7 +2843,7 @@ async function billing(action, body) {
   const tok = await freshMemberToken();
   // the paywall preview runs checkout, the portal and the account page on
   // Stripe's sandbox, for testers (billing function, sql/0091)
-  const r = await fetch(`${BILLING}?action=${action}${PREVIEW_GATE ? "&mode=test" : ""}`, {
+  const r = await fetch(`${BILLING}?action=${action}${PREVIEW_GATE ? `&mode=test${PREVIEW_Q}` : ""}`, {
     method: body === undefined ? "GET" : "POST",
     headers: { "Authorization": `Bearer ${tok}`, "apikey": SIGNUP.key, "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body) });
@@ -2834,10 +2878,18 @@ async function initAccount() {
   // through to the sandbox checkout instead.
   if (intent && Date.now() < Date.parse(MEMBERS_OPEN) && !PREVIEW_GATE) return drawNotYet(box, intent);
 
-  if (!memberToken()) return drawSignIn(box, intent);
+  const o = await offer(), free = o?.trial;
+  // a code link while checkout is shut (owner, 23 Dec 2026): the code is kept
+  // and nothing is started. In the trial they sign in to that instead
+  if (intent && o && (free?.on || o.payments === false)) {
+    ls.del(INTENT);
+    if (intent.code) ls.set(CODE, intent.code);
+    if (!free?.on && !memberToken()) return drawNotYet(box, intent, true);
+  }
+  if (!memberToken()) return drawSignIn(box, free?.on ? null : intent, free?.on ? free : null);
   box.innerHTML = `<div class="acct-box"><p>Loading your membership…</p></div>`;
   let r = await billing("me");
-  if (r.status === 401) return drawSignIn(box);
+  if (r.status === 401) return drawSignIn(box, null, free?.on ? free : null);
   // just back from paying: Stripe's word can take a few seconds to arrive
   for (let i = 0; back === "success" && r.ok && !r.d.member && i < 6; i++) {
     await new Promise(res => setTimeout(res, 2000));
@@ -2851,7 +2903,7 @@ async function initAccount() {
   // second one (owner, 22 Dec 2026): no checkout, the page below says how
   const pastDue = r.d.status === "past_due";
   if (intent && pastDue) ls.del(INTENT);
-  if (intent && !r.d.member && !pastDue && r.d.open !== false && back !== "cancelled") {
+  if (intent && !r.d.member && !pastDue && !r.d.trial?.on && r.d.open !== false && back !== "cancelled") {
     ls.del(INTENT);
     box.innerHTML = `<div class="acct-box"><p>Taking you to checkout…</p></div>`;
     const attempt = (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "");
@@ -2866,9 +2918,17 @@ async function initAccount() {
 }
 
 const MEMBERS_OPEN = "2026-12-31T13:00:00Z";       // 00:00 AEDT, 1 January 2027 (billing OPENS)
-function drawNotYet(box, intent) {
+function drawNotYet(box, intent, late) {
   const code = intent.code || keptCode();
   if (code) ls.set(CODE, code);
+  if (late) {
+    box.innerHTML = `<div class="acct-box notyet">
+      <h2>Memberships aren't open yet</h2>
+      <p>${code ? `Your code <b class="mono">${esc(code)}</b> is saved. ` : ""}We'll email the list when they are${code ? ", with how long your code works for" : ""}.</p>
+      <p><a class="pbtn" href="/pricing${code ? `?code=${encodeURIComponent(code)}` : ""}">See the membership prices</a></p></div>`;
+    window.dcEvent?.("members_not_open", { plan: intent.plan, with_code: !!code });
+    return;
+  }
   box.innerHTML = `<div class="acct-box notyet">
     <h2>Memberships open 1 January</h2>
     ${code ? `<p>Your code <b class="mono">${esc(code)}</b> is saved and works until 31 January.</p>
@@ -2880,11 +2940,11 @@ function drawNotYet(box, intent) {
   window.dcEvent?.("members_not_open", { plan: intent.plan, with_code: !!code });
 }
 
-function drawSignIn(box, intent) {
+function drawSignIn(box, intent, trial) {
   const what = intent ? (intent.plan === "season" ? "the season pass" : "the monthly plan") : null;
   box.innerHTML = `<div class="acct-box">
-    <h2>${what ? "First, your email" : "Sign in"}</h2>
-    <p>${what ? `We'll email you a link; it signs you in and takes you to checkout for ${what}. No password.` : "We'll email you a link. No password."}</p>
+    <h2>${trial ? "Start your free trial" : what ? "First, your email" : "Sign in"}</h2>
+    <p>${trial ? `We'll email you a link; it signs you in and opens every prediction, chance and edge until ${trialDay(trial.until)}. No card, no password, and nothing to cancel.${keptCode() ? " Your early-bird code is saved for when memberships open." : ""}` : what ? `We'll email you a link; it signs you in and takes you to checkout for ${what}. No password.` : "We'll email you a link. No password."}</p>
     <form novalidate><label class="vh" for="acctEmail">Email address</label>
       <input id="acctEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
       <button type="submit">Email me a link</button></form>
@@ -2947,16 +3007,25 @@ function drawMember(box, me, back) {
       <p><button type="button" data-act="portal">Manage membership</button></p>
       <p class="sub">You can cancel the plan on the same page.</p>`;
   } else {
-    const closed = me.open === false;
+    const closed = me.open === false, trial = me.trial;
     const status = me.status === "cancelled" ? `<p>Your membership has ended. Join again any time.</p>` : "";
     const seasonPrice = me.early_bird ? `${p.early}<s>${p.season}</s>` : p.season;
-    body = `<h2>Join</h2>${status}
-      ${closed ? `<p class="note">Memberships open on 1 January 2027. Everything on the site is free until then.</p>` : ""}
+    const codeEnds = me.code_until ? new Date(me.code_until).toLocaleDateString(US ? "en-US" : "en-AU", { day: "numeric", month: "long", timeZone: "Australia/Sydney" }) : "31 January";
+    const head = trial?.on ? `<h2>Your free trial is on</h2>
+      <p>Every prediction, chance and edge is open to you until the end of ${trialDay(trial.until)}. We don't have your card, so you can't be charged. After that you go back to the free pages, unless you choose to join.</p>
+      <p><a class="pbtn" href="/predictions">Tonight's predictions</a></p>
+      <h3>If you'd like to stay on</h3>`
+      : trial?.ended ? `<h2>Your free trial has ended</h2><p>You weren't charged. Join to keep every prediction, or carry on with the free pages.</p>`
+      : `<h2>Join</h2>`;
+    const shut = Date.now() < Date.parse(MEMBERS_OPEN) && !trial ? "Memberships open on 1 January 2027. Everything on the site is free until then."
+      : "Memberships aren't open yet. We'll email the list when they are.";
+    body = `${head}${status}
+      ${closed ? `<p class="note">${shut}</p>` : ""}
       <div class="plans">
         <div class="plan"><h3>Season pass</h3><div class="price">${seasonPrice}</div>
           <div class="what">Until 15 June 2027, after the 2027 Finals. Pay once; doesn't renew.${me.early_bird ? " Your early-bird price is applied at checkout." : ""}</div>
           <button type="button" data-plan="season"${closed ? " disabled" : ""}>Join for the season</button>
-          <p class="pcode">Got an early-bird code? It takes this to ${p.early} (${PLAN_PRICES[cur === "USD" ? "AUD" : "USD"].early}) at checkout, until 31 January.</p></div>
+          <p class="pcode">Got an early-bird code? It takes this to ${p.early} (${PLAN_PRICES[cur === "USD" ? "AUD" : "USD"].early}) at checkout, until ${codeEnds}.</p></div>
         <div class="plan"><h3>Monthly</h3><div class="price">${p.monthly}</div>
           <div class="what">Every month until you cancel. Cancel any time.</div>
           <button type="button" data-plan="monthly"${closed ? " disabled" : ""}>Join monthly</button></div>
@@ -3199,7 +3268,7 @@ function initPricing() {
     set("season", p.season); set("season-alt", o.season);
     set("early", p.early); set("early-alt", o.early);
     $$(".curswitch button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.cur === cur)));
-    $$(".pbtn").forEach(a => {
+    $$(".pcard .pbtn").forEach(a => {
       const q = new URLSearchParams({ plan: a.dataset.plan, cur: cur.toLowerCase() });
       if (code && a.dataset.plan === "season") q.set("code", code);
       a.href = `/account?${q}`;
@@ -3211,9 +3280,17 @@ function initPricing() {
     eb.hidden = false;
     if (code) $("#ebCode").innerHTML = ` Your code: <b class="mono">${esc(code)}</b>, applied at checkout.`;
   }
-  $$(".pbtn").forEach(a => a.addEventListener("click", () =>
+  $$(".pcard .pbtn").forEach(a => a.addEventListener("click", () =>
     window.dcEvent?.("select_plan", { plan: a.dataset.plan, currency: cur })));
   draw();
+  offer().then(o => {
+    const t = o?.trial, box = $("#offerNote");
+    if (!box || !o || (!t?.on && o.payments !== false)) return;
+    box.hidden = false;
+    box.innerHTML = t?.on ? `<b>Free until ${trialDay(t.until)}.</b> Sign in with your email and the full board is open. No card, nothing to cancel, and you're never charged unless you choose to join. <a class="pbtn" href="/account">Start free</a>`
+      : `${t?.ended ? "The free trial has ended. " : ""}Memberships aren't open yet. We'll email the list when they are.`;
+    $$(".pcard .pbtn").forEach(a => { a.hidden = true; });
+  });
 }
 addEventListener("DOMContentLoaded", () => { if (document.body.dataset.page === "pricing") initPricing(); });
 
