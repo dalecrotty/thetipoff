@@ -2919,10 +2919,11 @@ function drawMember(box, me, back) {
     const plan = me.plan === "season" ? "Season pass" : "Monthly";
     const end = me.current_period_end ? fmtDay(me.current_period_end) : null;
     const when = me.plan === "season" ? (end ? `Runs to ${end}.` : "")
+      : me.cancel_at ? `Cancelled. You have access until ${fmtDay(me.cancel_at)}, and it won't renew.`
       : (end ? `Renews ${end} unless you cancel.` : "");
     body = `<h2>You're a member</h2><p><b>${plan}.</b> ${when}</p>
       ${me.can_manage ? `<p><button type="button" data-act="portal">Manage membership</button></p>
-      <p class="sub">Cancel, change your card or download receipts on Stripe's page.</p>` : ""}`;
+      <p class="sub">${me.cancel_at ? "Restart your plan" : "Cancel, change your card"} or download receipts on Stripe's page.</p>` : ""}`;
   } else {
     const closed = me.open === false;
     const status = me.status === "past_due" ? `<p class="note">Your last payment didn't go through. Update your card under Manage membership and Stripe will try again.</p>`
