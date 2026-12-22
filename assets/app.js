@@ -1205,7 +1205,12 @@ async function initPlayer() {
                  ["REB", P.REB?.mean], ["AST", P.AST?.mean]].filter(x => x[1] != null);
   $("#projCards").innerHTML = strip.length
     ? strip.map(([k, v]) => `<span class="pst"><span class="k">${k}</span><b>${fmt(v, k === "MIN" ? 0 : 1)}</b></span>`).join("")
-    : `<span class="dim">No prediction tonight.</span>`;
+    // locked for this reader (the gate, 1 January): he has a game and a
+    // prediction, it is the members' (22 Dec 2026: the page read "No
+    // prediction tonight." to a non-member on a game night)
+    : window.DATA_LOCKED && h.opp
+      ? `<span class="dim">Members see tonight's projection, minutes and edge. <a href="/pricing">See membership</a></span>`
+      : `<span class="dim">No prediction tonight.</span>`;
 
   /* --- seasons (owner, 16 Oct 2026) ---
      "This season" and "Last season" are exact NBA seasons, never a mix;
@@ -2761,7 +2766,7 @@ function membersNote() {
     const el = document.createElement("aside");
     el.id = "membersNote"; el.className = "promo members-note"; el.setAttribute("aria-label", "Members");
     el.innerHTML = `<div class="promo-in"><b class="promo-tag">Members</b>
-      <span class="promo-copy">Predictions, chances and edges are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, hit rates, game trends and the track record stay free.</span>
+      <span class="promo-copy">Predictions, chances, edges and hit rates are for members: ${p.monthly} a month, or ${p.season} for the season to the end of the Finals. The Drop, game trends and the track record stay free.</span>
       <a class="promo-cta" href="/pricing">${signed ? "Join" : "See membership"}</a></div>`;
     el.querySelector(".promo-cta").addEventListener("click", () => window.dcEvent?.("members_note_click", { source_page: location.pathname }));
     ($("#promo") || head).after(el);
@@ -2842,7 +2847,11 @@ async function initAccount() {
     box.innerHTML = `<div class="acct-box"><p class="msg err">We couldn't load your membership. Try again in a minute.</p></div>`;
     return;
   }
-  if (intent && !r.d.member && r.d.open !== false && back !== "cancelled") {
+  // a plan whose payment failed is fixed on Stripe's page, never by buying a
+  // second one (owner, 22 Dec 2026): no checkout, the page below says how
+  const pastDue = r.d.status === "past_due";
+  if (intent && pastDue) ls.del(INTENT);
+  if (intent && !r.d.member && !pastDue && r.d.open !== false && back !== "cancelled") {
     ls.del(INTENT);
     box.innerHTML = `<div class="acct-box"><p>Taking you to checkout…</p></div>`;
     const attempt = (crypto.randomUUID?.() || String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "");
@@ -2924,10 +2933,16 @@ function drawMember(box, me, back) {
     body = `<h2>You're a member</h2><p><b>${plan}.</b> ${when}</p>
       ${me.can_manage ? `<p><button type="button" data-act="portal">Manage membership</button></p>
       <p class="sub">${me.cancel_at ? "Restart your plan" : "Cancel, change your card"} or download receipts on Stripe's page.</p>` : ""}`;
+  } else if (me.status === "past_due") {
+    // no Join buttons: a second plan on top of the unpaid one is how a
+    // member came to hold two subscriptions (owner, 22 Dec 2026)
+    body = `<h2>Your last payment didn't go through</h2>
+      <p>Your monthly plan is on hold until it's paid. Update your card under Manage membership and Stripe will try again; your access comes back as soon as the payment goes through.</p>
+      <p><button type="button" data-act="portal">Manage membership</button></p>
+      <p class="sub">You can cancel the plan on the same page.</p>`;
   } else {
     const closed = me.open === false;
-    const status = me.status === "past_due" ? `<p class="note">Your last payment didn't go through. Update your card under Manage membership and Stripe will try again.</p>`
-      : me.status === "cancelled" ? `<p>Your membership has ended. Join again any time.</p>` : "";
+    const status = me.status === "cancelled" ? `<p>Your membership has ended. Join again any time.</p>` : "";
     const seasonPrice = me.early_bird ? `${p.early}<s>${p.season}</s>` : p.season;
     body = `<h2>Join</h2>${status}
       ${closed ? `<p class="note">Memberships open on 1 January 2027. Everything on the site is free until then.</p>` : ""}
@@ -2970,6 +2985,9 @@ function drawMember(box, me, back) {
       }
       if (r?.ok && r.d.url) { location.assign(r.d.url); return; }
       if (r?.status === 401) return drawSignIn(box);
+      // the plan's payment has failed since this page was drawn: show the
+      // way to fix it in place of the Join buttons
+      if (r?.status === 409 && r.d?.past_due) { location.assign("/account"); return; }
       fail(r?.d?.error ? String(r.d.error).replace(/^./, c => c.toUpperCase()) + "." : "That didn't go through. Try again in a minute.");
     } catch { fail("That didn't go through. Try again in a minute."); }
     b.disabled = false; b.textContent = label;
