@@ -4,63 +4,63 @@
  "team": "Oklahoma City",
  "projections": {
   "3PM": {
-   "mean": 0.0,
+   "mean": 0.02,
    "floor": 0.0,
-   "ceiling": 0.0
+   "ceiling": 0.02
   },
   "AST": {
-   "mean": 0.0,
+   "mean": 0.11,
    "floor": 0.0,
-   "ceiling": 1.33
+   "ceiling": 1.44
   },
   "BLK": {
-   "mean": 0.0,
+   "mean": 0.02,
    "floor": 0.0,
-   "ceiling": 0.89
+   "ceiling": 0.91
   },
   "PTS": {
-   "mean": 0.0,
+   "mean": 0.34,
    "floor": 0.0,
-   "ceiling": 5.67
+   "ceiling": 6.0
   },
   "REB": {
-   "mean": 0.0,
+   "mean": 0.32,
    "floor": 0.0,
-   "ceiling": 2.18
+   "ceiling": 2.5
   },
   "STL": {
-   "mean": 0.0,
+   "mean": 0.04,
    "floor": 0.0,
-   "ceiling": 0.79
+   "ceiling": 0.84
   },
   "TOV": {
-   "mean": 0.0,
+   "mean": 0.06,
    "floor": 0.0,
-   "ceiling": 1.38
+   "ceiling": 1.44
   },
   "PRA": {
-   "mean": 0.0,
+   "mean": 0.77,
    "floor": 0.0,
-   "ceiling": 8.71
+   "ceiling": 9.48
   },
   "PR": {
-   "mean": 0.0,
+   "mean": 0.66,
    "floor": 0.0,
-   "ceiling": 8.11
+   "ceiling": 8.77
   },
   "PA": {
-   "mean": 0.0,
+   "mean": 0.45,
    "floor": 0.0,
-   "ceiling": 6.78
+   "ceiling": 7.24
   },
   "RA": {
-   "mean": 0.0,
+   "mean": 0.43,
    "floor": 0.0,
-   "ceiling": 3.3
+   "ceiling": 3.74
   }
  },
  "minutes": {
-  "value": 0,
+  "value": 1,
   "source": "model"
  },
  "splits": {
@@ -225,7 +225,22 @@
    }
   }
  },
- "lines": {},
+ "lines": {
+  "PTS": {
+   "line": 1.5,
+   "p_over": 0.396,
+   "p_under": 0.604,
+   "fair_over": 0.544,
+   "fair_under": 0.456,
+   "price_over": 1.72,
+   "price_under": 2.05,
+   "side": "under",
+   "price": 2.05,
+   "book": "tab",
+   "edge": 0.1475,
+   "tier": "A"
+  }
+ },
  "lines_us": {},
  "game_log": [
   {
