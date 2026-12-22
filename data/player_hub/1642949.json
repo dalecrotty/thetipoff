@@ -2,18 +2,33 @@
  "player_id": 1642949,
  "player": "Yanic Konan Niederhauser",
  "team": "LA Clippers",
- "opp": "Denver",
- "lines": {
-  "PTS": {
-   "line": 7.5,
-   "price": 2.0,
-   "book": "tab",
-   "price_over": 2.0,
-   "price_under": 1.75
-  }
- },
+ "lines": {},
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-21",
+   "opp": "Denver",
+   "venue": "H",
+   "game": "2026-12-21_denver_vs_la-clippers",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 20.0,
+   "PTS": 10.0,
+   "REB": 6.0,
+   "AST": 0.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 2.0,
+   "FGM": 4.0,
+   "FGA": 6.0,
+   "3PA": 1.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-18",
    "opp": "Miami",
@@ -118,7 +133,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 16.0,
    "PTS": 6.0,
    "REB": 6.0,
@@ -166,7 +181,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 8.2,
    "PTS": 6.0,
    "REB": 4.0,
@@ -227,30 +242,6 @@
    "FGA": 3.0,
    "3PA": 0.0,
    "FTA": 3.0,
-   "season": "2025-26",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-02-26",
-   "opp": "Minnesota",
-   "venue": "H",
-   "game": "2026-02-26_la-clippers_vs_minnesota",
-   "starter": false,
-   "rest": "3",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 15.7,
-   "PTS": 10.0,
-   "REB": 4.0,
-   "AST": 0.0,
-   "3PM": 0.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 5.0,
-   "3PA": 0.0,
-   "FTA": 6.0,
    "season": "2025-26",
    "phase": "regular"
   }
@@ -432,7 +423,7 @@
    "starter": false,
    "rest": "0",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 3.5,
    "PTS": 0.0,
    "REB": 3.0,
@@ -576,7 +567,7 @@
    "starter": false,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 12.4,
    "PTS": 0.0,
    "REB": 2.0,
@@ -792,7 +783,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 13.6,
    "PTS": 5.0,
    "REB": 2.0,
@@ -816,7 +807,7 @@
    "starter": false,
    "rest": "3",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 12.0,
    "PTS": 4.0,
    "REB": 4.0,
@@ -960,7 +951,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 24.9,
    "PTS": 10.0,
    "REB": 8.0,
@@ -1224,7 +1215,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Bottom 10",
    "min": 8.2,
    "PTS": 6.0,
    "REB": 4.0,
@@ -1272,7 +1263,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 16.0,
    "PTS": 6.0,
    "REB": 6.0,
@@ -1383,135 +1374,159 @@
    "FTA": 5.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-21",
+   "opp": "Denver",
+   "venue": "H",
+   "game": "2026-12-21_denver_vs_la-clippers",
+   "starter": false,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 20.0,
+   "PTS": 10.0,
+   "REB": 6.0,
+   "AST": 0.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 2.0,
+   "FGM": 4.0,
+   "FGA": 6.0,
+   "3PA": 1.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 47,
-   "min_pg": 10.8,
+   "games": 48,
+   "min_pg": 11.0,
    "PTS": {
-    "pg": 4.28,
-    "pm": 0.397
+    "pg": 4.4,
+    "pm": 0.401
    },
    "REB": {
-    "pg": 2.94,
-    "pm": 0.272
+    "pg": 3.0,
+    "pm": 0.273
    },
    "AST": {
-    "pg": 0.3,
-    "pm": 0.028
+    "pg": 0.29,
+    "pm": 0.027
    },
    "3PM": {
-    "pg": 0.02,
-    "pm": 0.002
+    "pg": 0.04,
+    "pm": 0.004
    },
    "STL": {
     "pg": 0.15,
-    "pm": 0.014
+    "pm": 0.013
    },
    "BLK": {
     "pg": 0.77,
-    "pm": 0.071
+    "pm": 0.07
    },
    "TOV": {
-    "pg": 0.68,
-    "pm": 0.063
+    "pg": 0.71,
+    "pm": 0.065
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 14.8,
+   "min_pg": 15.2,
    "PTS": {
     "pg": 5.9,
-    "pm": 0.399
+    "pm": 0.387
    },
    "REB": {
-    "pg": 4.4,
-    "pm": 0.297
+    "pg": 4.6,
+    "pm": 0.302
    },
    "AST": {
     "pg": 0.2,
-    "pm": 0.014
+    "pm": 0.013
    },
    "3PM": {
-    "pg": 0.0,
-    "pm": 0.0
+    "pg": 0.1,
+    "pm": 0.007
    },
    "STL": {
     "pg": 0.4,
-    "pm": 0.027
+    "pm": 0.026
    },
    "BLK": {
-    "pg": 1.3,
-    "pm": 0.088
+    "pg": 1.4,
+    "pm": 0.092
    },
    "TOV": {
-    "pg": 1.0,
-    "pm": 0.068
+    "pg": 1.1,
+    "pm": 0.072
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 14.4,
+   "min_pg": 15.2,
    "PTS": {
-    "pg": 4.6,
-    "pm": 0.319
+    "pg": 5.4,
+    "pm": 0.355
    },
    "REB": {
     "pg": 3.6,
-    "pm": 0.25
+    "pm": 0.237
    },
    "AST": {
-    "pg": 0.4,
-    "pm": 0.028
+    "pg": 0.2,
+    "pm": 0.013
    },
    "3PM": {
+    "pg": 0.2,
+    "pm": 0.013
+   },
+   "STL": {
     "pg": 0.0,
     "pm": 0.0
    },
-   "STL": {
-    "pg": 0.2,
-    "pm": 0.014
-   },
    "BLK": {
-    "pg": 1.2,
-    "pm": 0.083
+    "pg": 1.0,
+    "pm": 0.066
    },
    "TOV": {
-    "pg": 1.4,
-    "pm": 0.097
+    "pg": 1.8,
+    "pm": 0.118
    }
   },
   "home": {
-   "games": 19,
-   "min_pg": 13.4,
+   "games": 20,
+   "min_pg": 13.7,
    "PTS": {
-    "pg": 5.68,
-    "pm": 0.424
+    "pg": 5.9,
+    "pm": 0.43
    },
    "REB": {
-    "pg": 3.63,
-    "pm": 0.271
+    "pg": 3.75,
+    "pm": 0.273
    },
    "AST": {
-    "pg": 0.32,
-    "pm": 0.024
+    "pg": 0.3,
+    "pm": 0.022
    },
    "3PM": {
-    "pg": 0.05,
-    "pm": 0.004
+    "pg": 0.1,
+    "pm": 0.007
    },
    "STL": {
-    "pg": 0.11,
-    "pm": 0.008
+    "pg": 0.1,
+    "pm": 0.007
    },
    "BLK": {
-    "pg": 0.79,
-    "pm": 0.059
+    "pg": 0.8,
+    "pm": 0.058
    },
    "TOV": {
-    "pg": 0.74,
-    "pm": 0.055
+    "pg": 0.8,
+    "pm": 0.058
    }
   },
   "away": {
