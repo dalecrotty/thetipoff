@@ -2916,6 +2916,11 @@ function drawSignIn(box, intent) {
   });
 }
 
+// A monthly member can't buy the season pass at checkout (a second plan on top
+// of the first would charge them twice), so until the switch is built it is
+// done by hand: docs/stripe-plan.md, "Monthly to season pass, by hand".
+const SEASON_SWITCH = `<p class="sub">Want the season pass instead? Email <a href="mailto:hello@thedropcoverage.com">hello@thedropcoverage.com</a> and we'll switch you.</p>`;
+
 function drawMember(box, me, back) {
   const cur = US ? "USD" : "AUD", p = PLAN_PRICES[cur];
   const notes = [];
@@ -2932,7 +2937,8 @@ function drawMember(box, me, back) {
       : (end ? `Renews ${end} unless you cancel.` : "");
     body = `<h2>You're a member</h2><p><b>${plan}.</b> ${when}</p>
       ${me.can_manage ? `<p><button type="button" data-act="portal">Manage membership</button></p>
-      <p class="sub">${me.cancel_at ? "Restart your plan" : "Cancel, change your card"} or download receipts on Stripe's page.</p>` : ""}`;
+      <p class="sub">${me.cancel_at ? "Restart your plan" : "Cancel, change your card"} or download receipts on Stripe's page.</p>` : ""}
+      ${me.plan === "season" ? "" : SEASON_SWITCH}`;
   } else if (me.status === "past_due") {
     // no Join buttons: a second plan on top of the unpaid one is how a
     // member came to hold two subscriptions (owner, 22 Dec 2026)
