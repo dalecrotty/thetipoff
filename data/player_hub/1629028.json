@@ -9,58 +9,58 @@
    "ceiling": 0.0
   },
   "AST": {
-   "mean": 0.0,
+   "mean": 0.42,
    "floor": 0.0,
-   "ceiling": 1.33
+   "ceiling": 1.75
   },
   "BLK": {
-   "mean": 0.0,
+   "mean": 0.32,
    "floor": 0.0,
-   "ceiling": 0.89
+   "ceiling": 0.99
   },
   "PTS": {
-   "mean": 0.0,
+   "mean": 3.9,
    "floor": 0.0,
-   "ceiling": 5.67
+   "ceiling": 9.57
   },
   "REB": {
-   "mean": 0.0,
-   "floor": 0.0,
-   "ceiling": 2.18
+   "mean": 4.04,
+   "floor": 1.21,
+   "ceiling": 7.18
   },
   "STL": {
-   "mean": 0.0,
+   "mean": 0.14,
    "floor": 0.0,
-   "ceiling": 0.79
+   "ceiling": 0.93
   },
   "TOV": {
-   "mean": 0.0,
+   "mean": 0.51,
    "floor": 0.0,
-   "ceiling": 1.38
+   "ceiling": 1.89
   },
   "PRA": {
-   "mean": 0.0,
-   "floor": 0.0,
-   "ceiling": 8.71
+   "mean": 8.37,
+   "floor": 0.64,
+   "ceiling": 17.08
   },
   "PR": {
-   "mean": 0.0,
-   "floor": 0.0,
-   "ceiling": 8.11
+   "mean": 7.95,
+   "floor": 1.18,
+   "ceiling": 16.06
   },
   "PA": {
-   "mean": 0.0,
+   "mean": 4.32,
    "floor": 0.0,
-   "ceiling": 6.78
+   "ceiling": 11.11
   },
   "RA": {
-   "mean": 0.0,
-   "floor": 0.0,
-   "ceiling": 3.3
+   "mean": 4.46,
+   "floor": 1.1,
+   "ceiling": 7.91
   }
  },
  "minutes": {
-  "value": 0,
+  "value": 12,
   "source": "model"
  },
  "splits": {
@@ -228,8 +228,8 @@
  "lines": {
   "PTS": {
    "line": 4.5,
-   "p_over": 0.154,
-   "p_under": 0.846,
+   "p_over": 0.446,
+   "p_under": 0.554,
    "fair_over": 0.5,
    "fair_under": 0.5,
    "price_over": 1.87,
@@ -237,8 +237,8 @@
    "side": "under",
    "price": 1.87,
    "book": "tab",
-   "edge": 0.3456,
-   "tier": "A"
+   "edge": 0.0537,
+   "tier": "B"
   }
  },
  "lines_us": {},
@@ -3966,6 +3966,14 @@
    "phase": "regular"
   }
  ],
- "with_without_tonight": [],
+ "with_without_tonight": [
+  {
+   "star": "Anthony Davis",
+   "n_without": 4,
+   "PTS": 2.2,
+   "REB": 4.0,
+   "AST": 0.2
+  }
+ ],
  "opp": "Cleveland"
 }

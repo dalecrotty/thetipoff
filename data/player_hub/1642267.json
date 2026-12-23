@@ -4,63 +4,63 @@
  "team": "Washington",
  "projections": {
   "3PM": {
-   "mean": 0.6,
-   "floor": 0.0,
-   "ceiling": 1.93
+   "mean": 0.96,
+   "floor": 0.05,
+   "ceiling": 2.22
   },
   "AST": {
-   "mean": 0.8,
+   "mean": 1.29,
    "floor": 0.0,
-   "ceiling": 2.13
+   "ceiling": 3.07
   },
   "BLK": {
-   "mean": 0.08,
-   "floor": 0.0,
-   "ceiling": 0.96
+   "mean": 0.12,
+   "floor": 0.01,
+   "ceiling": 1.01
   },
   "PTS": {
-   "mean": 2.3,
+   "mean": 3.85,
    "floor": 0.0,
-   "ceiling": 7.96
+   "ceiling": 9.52
   },
   "REB": {
-   "mean": 0.71,
+   "mean": 1.23,
    "floor": 0.0,
-   "ceiling": 2.9
+   "ceiling": 3.41
   },
   "STL": {
-   "mean": 0.17,
+   "mean": 0.28,
    "floor": 0.0,
-   "ceiling": 0.97
+   "ceiling": 1.07
   },
   "TOV": {
-   "mean": 0.44,
+   "mean": 0.71,
    "floor": 0.0,
-   "ceiling": 1.82
+   "ceiling": 1.96
   },
   "PRA": {
-   "mean": 3.81,
+   "mean": 6.37,
    "floor": 0.0,
-   "ceiling": 12.52
+   "ceiling": 15.08
   },
   "PR": {
-   "mean": 3.01,
+   "mean": 5.08,
    "floor": 0.0,
-   "ceiling": 11.13
+   "ceiling": 13.19
   },
   "PA": {
-   "mean": 3.1,
+   "mean": 5.14,
    "floor": 0.0,
-   "ceiling": 9.88
+   "ceiling": 11.92
   },
   "RA": {
-   "mean": 1.51,
+   "mean": 2.52,
    "floor": 0.0,
-   "ceiling": 4.81
+   "ceiling": 5.82
   }
  },
  "minutes": {
-  "value": 7,
+  "value": 11,
   "source": "model"
  },
  "splits": {
@@ -228,17 +228,17 @@
  "lines": {
   "PTS": {
    "line": 3.5,
-   "p_over": 0.393,
-   "p_under": 0.607,
+   "p_over": 0.546,
+   "p_under": 0.454,
    "fair_over": 0.544,
    "fair_under": 0.456,
    "price_over": 1.72,
    "price_under": 2.05,
-   "side": "under",
-   "price": 2.05,
+   "side": "over",
+   "price": 1.72,
    "book": "tab",
-   "edge": 0.1509,
-   "tier": "A"
+   "edge": 0.0025,
+   "tier": null
   }
  },
  "lines_us": {},
@@ -4998,6 +4998,14 @@
    "phase": "regular"
   }
  ],
- "with_without_tonight": [],
+ "with_without_tonight": [
+  {
+   "star": "Anthony Davis",
+   "n_without": 4,
+   "PTS": 0.0,
+   "REB": 1.4,
+   "AST": -0.5
+  }
+ ],
  "opp": "Cleveland"
 }

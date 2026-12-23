@@ -4,63 +4,63 @@
  "team": "Washington",
  "projections": {
   "3PM": {
-   "mean": 0.74,
+   "mean": 0.91,
    "floor": 0.0,
-   "ceiling": 1.99
+   "ceiling": 2.16
   },
   "AST": {
-   "mean": 0.81,
-   "floor": 0.0,
-   "ceiling": 2.14
+   "mean": 0.99,
+   "floor": 0.01,
+   "ceiling": 2.32
   },
   "BLK": {
-   "mean": 0.56,
+   "mean": 0.69,
    "floor": 0.0,
-   "ceiling": 1.96
+   "ceiling": 2.0
   },
   "PTS": {
-   "mean": 5.58,
-   "floor": 0.5,
-   "ceiling": 11.25
+   "mean": 7.15,
+   "floor": 0.94,
+   "ceiling": 14.03
   },
   "REB": {
-   "mean": 2.65,
-   "floor": 0.27,
-   "ceiling": 5.12
+   "mean": 3.44,
+   "floor": 0.99,
+   "ceiling": 6.22
   },
   "STL": {
-   "mean": 0.71,
+   "mean": 0.87,
    "floor": 0.0,
-   "ceiling": 2.01
+   "ceiling": 2.03
   },
   "TOV": {
-   "mean": 0.72,
+   "mean": 0.89,
    "floor": 0.0,
-   "ceiling": 1.98
+   "ceiling": 2.02
   },
   "PRA": {
-   "mean": 9.03,
-   "floor": 1.31,
-   "ceiling": 17.75
+   "mean": 11.59,
+   "floor": 2.97,
+   "ceiling": 20.37
   },
   "PR": {
-   "mean": 8.23,
-   "floor": 1.46,
-   "ceiling": 16.34
+   "mean": 10.6,
+   "floor": 2.87,
+   "ceiling": 18.94
   },
   "PA": {
-   "mean": 6.39,
-   "floor": 0.52,
-   "ceiling": 13.17
+   "mean": 8.15,
+   "floor": 1.46,
+   "ceiling": 15.13
   },
   "RA": {
-   "mean": 3.45,
-   "floor": 0.7,
-   "ceiling": 6.76
+   "mean": 4.44,
+   "floor": 1.08,
+   "ceiling": 7.88
   }
  },
  "minutes": {
-  "value": 20,
+  "value": 24,
   "source": "model"
  },
  "splits": {
@@ -228,8 +228,8 @@
  "lines": {
   "PTS": {
    "line": 4.5,
-   "p_over": 0.607,
-   "p_under": 0.393,
+   "p_over": 0.708,
+   "p_under": 0.292,
    "fair_over": 0.53,
    "fair_under": 0.47,
    "price_over": 1.73,
@@ -237,36 +237,36 @@
    "side": "over",
    "price": 1.73,
    "book": "unibet",
-   "edge": 0.0775,
+   "edge": 0.1782,
    "tier": "A"
-  },
-  "REB": {
-   "line": 2.5,
-   "p_over": 0.48,
-   "p_under": 0.52,
-   "fair_over": 0.531,
-   "fair_under": 0.469,
-   "price_over": 1.77,
-   "price_under": 2.0,
-   "side": "under",
-   "price": 2.0,
-   "book": "pointsbetau",
-   "edge": 0.0509,
-   "tier": "B"
   },
   "PR": {
    "line": 7.5,
-   "p_over": 0.555,
-   "p_under": 0.445,
+   "p_over": 0.696,
+   "p_under": 0.304,
    "fair_over": 0.563,
    "fair_under": 0.437,
    "price_over": 1.67,
    "price_under": 2.15,
-   "side": "under",
-   "price": 2.15,
+   "side": "over",
+   "price": 1.67,
    "book": "neds",
-   "edge": 0.0081,
-   "tier": null
+   "edge": 0.1335,
+   "tier": "A"
+  },
+  "REB": {
+   "line": 2.5,
+   "p_over": 0.64,
+   "p_under": 0.36,
+   "fair_over": 0.524,
+   "fair_under": 0.476,
+   "price_over": 1.78,
+   "price_under": 1.96,
+   "side": "over",
+   "price": 1.78,
+   "book": "neds",
+   "edge": 0.1155,
+   "tier": "A"
   }
  },
  "lines_us": {},
@@ -3970,6 +3970,14 @@
    "phase": "regular"
   }
  ],
- "with_without_tonight": [],
+ "with_without_tonight": [
+  {
+   "star": "Anthony Davis",
+   "n_without": 4,
+   "PTS": 1.3,
+   "REB": 1.1,
+   "AST": -0.6
+  }
+ ],
  "opp": "Cleveland"
 }
