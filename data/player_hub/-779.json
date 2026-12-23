@@ -2,10 +2,63 @@
  "player_id": -779,
  "player": "Allen Graves",
  "team": "Toronto",
- "opp": "Washington",
- "lines": {},
+ "opp": "Memphis",
+ "lines": {
+  "PTS": {
+   "line": 8.5,
+   "price": 1.83,
+   "book": "pointsbetau",
+   "price_over": 1.9,
+   "price_under": 1.83
+  },
+  "3PM": {
+   "line": 0.5,
+   "price": 2.5,
+   "book": "unibet",
+   "price_over": 1.44,
+   "price_under": 2.5
+  },
+  "PR": {
+   "line": 13.5,
+   "price": 1.85,
+   "book": "pointsbetau",
+   "price_over": 1.85,
+   "price_under": 1.85
+  },
+  "REB": {
+   "line": 5.5,
+   "price": 1.67,
+   "book": "neds",
+   "price_over": 2.1,
+   "price_under": 1.67
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-22",
+   "opp": "Washington",
+   "venue": "R",
+   "game": "2026-12-22_toronto_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 24.0,
+   "PTS": 2.0,
+   "REB": 4.0,
+   "AST": 0.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 1.0,
+   "FGA": 7.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-20",
    "opp": "Houston",
@@ -221,30 +274,6 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-11-29",
-   "opp": "Denver",
-   "venue": "H",
-   "game": "2026-11-29_denver_vs_toronto",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 23.0,
-   "PTS": 7.0,
-   "REB": 3.0,
-   "AST": 1.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 2.0,
-   "FGA": 6.0,
-   "3PA": 4.0,
-   "FTA": 3.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -256,7 +285,7 @@
    "starter": false,
    "rest": "",
    "result": "W",
-   "opp_tier": "Bottom 10",
+   "opp_tier": "Middle 10",
    "min": 19.0,
    "PTS": 5.0,
    "REB": 5.0,
@@ -919,59 +948,83 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-22",
+   "opp": "Washington",
+   "venue": "R",
+   "game": "2026-12-22_toronto_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 24.0,
+   "PTS": 2.0,
+   "REB": 4.0,
+   "AST": 0.0,
+   "3PM": 0.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 1.0,
+   "FGA": 7.0,
+   "3PA": 3.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 28,
-   "min_pg": 20.1,
+   "games": 29,
+   "min_pg": 20.2,
    "PTS": {
-    "pg": 6.36,
-    "pm": 0.317
+    "pg": 6.21,
+    "pm": 0.307
    },
    "REB": {
-    "pg": 4.11,
-    "pm": 0.205
+    "pg": 4.1,
+    "pm": 0.203
    },
    "AST": {
-    "pg": 0.75,
-    "pm": 0.037
+    "pg": 0.72,
+    "pm": 0.036
    },
    "3PM": {
-    "pg": 0.86,
-    "pm": 0.043
+    "pg": 0.83,
+    "pm": 0.041
    },
    "STL": {
-    "pg": 0.75,
-    "pm": 0.037
+    "pg": 0.72,
+    "pm": 0.036
    },
    "BLK": {
-    "pg": 0.29,
+    "pg": 0.28,
     "pm": 0.014
    },
    "TOV": {
-    "pg": 0.29,
+    "pg": 0.28,
     "pm": 0.014
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 24.2,
+   "min_pg": 24.3,
    "PTS": {
-    "pg": 7.3,
-    "pm": 0.302
+    "pg": 6.8,
+    "pm": 0.28
    },
    "REB": {
-    "pg": 5.2,
-    "pm": 0.215
+    "pg": 5.3,
+    "pm": 0.218
    },
    "AST": {
-    "pg": 0.7,
-    "pm": 0.029
+    "pg": 0.6,
+    "pm": 0.025
    },
    "3PM": {
-    "pg": 0.8,
-    "pm": 0.033
+    "pg": 0.7,
+    "pm": 0.029
    },
    "STL": {
     "pg": 0.8,
@@ -982,32 +1035,32 @@
     "pm": 0.004
    },
    "TOV": {
-    "pg": 0.4,
-    "pm": 0.017
+    "pg": 0.3,
+    "pm": 0.012
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 23.4,
+   "min_pg": 25.6,
    "PTS": {
-    "pg": 5.4,
-    "pm": 0.231
+    "pg": 5.8,
+    "pm": 0.227
    },
    "REB": {
-    "pg": 5.4,
-    "pm": 0.231
+    "pg": 5.6,
+    "pm": 0.219
    },
    "AST": {
     "pg": 0.4,
-    "pm": 0.017
+    "pm": 0.016
    },
    "3PM": {
     "pg": 0.4,
-    "pm": 0.017
+    "pm": 0.016
    },
    "STL": {
     "pg": 0.2,
-    "pm": 0.009
+    "pm": 0.008
    },
    "BLK": {
     "pg": 0.0,
@@ -1051,35 +1104,35 @@
    }
   },
   "away": {
-   "games": 13,
-   "min_pg": 17.6,
+   "games": 14,
+   "min_pg": 18.1,
    "PTS": {
-    "pg": 6.92,
-    "pm": 0.393
+    "pg": 6.57,
+    "pm": 0.364
    },
    "REB": {
-    "pg": 3.62,
-    "pm": 0.205
+    "pg": 3.64,
+    "pm": 0.202
    },
    "AST": {
-    "pg": 0.92,
-    "pm": 0.052
+    "pg": 0.86,
+    "pm": 0.047
    },
    "3PM": {
-    "pg": 0.77,
-    "pm": 0.044
+    "pg": 0.71,
+    "pm": 0.04
    },
    "STL": {
-    "pg": 0.77,
-    "pm": 0.044
+    "pg": 0.71,
+    "pm": 0.04
    },
    "BLK": {
-    "pg": 0.31,
-    "pm": 0.017
+    "pg": 0.29,
+    "pm": 0.016
    },
    "TOV": {
-    "pg": 0.23,
-    "pm": 0.013
+    "pg": 0.21,
+    "pm": 0.012
    }
   }
  },

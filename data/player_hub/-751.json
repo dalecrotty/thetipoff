@@ -2,10 +2,34 @@
  "player_id": -751,
  "player": "Josh Dix",
  "team": "Oklahoma City",
- "opp": "Detroit",
+ "opp": "New Orleans",
  "lines": {},
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-22",
+   "opp": "Detroit",
+   "venue": "H",
+   "game": "2026-12-22_detroit_vs_oklahoma-city",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 16.0,
+   "PTS": 0.0,
+   "REB": 5.0,
+   "AST": 2.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 0.0,
+   "FGA": 2.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-20",
    "opp": "Atlanta",
@@ -218,30 +242,6 @@
    "FGM": 0.0,
    "FGA": 0.0,
    "3PA": 0.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-10-31",
-   "opp": "Houston",
-   "venue": "R",
-   "game": "2026-10-31_houston_vs_oklahoma-city",
-   "starter": false,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 9.0,
-   "PTS": 7.0,
-   "REB": 0.0,
-   "AST": 0.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 3.0,
-   "FGA": 3.0,
-   "3PA": 1.0,
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
@@ -535,135 +535,159 @@
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-22",
+   "opp": "Detroit",
+   "venue": "H",
+   "game": "2026-12-22_detroit_vs_oklahoma-city",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 16.0,
+   "PTS": 0.0,
+   "REB": 5.0,
+   "AST": 2.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 0.0,
+   "FGA": 2.0,
+   "3PA": 2.0,
+   "FTA": 0.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 12,
+   "games": 13,
    "min_pg": 15.8,
    "PTS": {
-    "pg": 2.67,
-    "pm": 0.168
+    "pg": 2.46,
+    "pm": 0.155
    },
    "REB": {
-    "pg": 1.58,
-    "pm": 0.1
+    "pg": 1.85,
+    "pm": 0.117
    },
    "AST": {
-    "pg": 0.83,
-    "pm": 0.053
+    "pg": 0.92,
+    "pm": 0.058
+   },
+   "3PM": {
+    "pg": 0.46,
+    "pm": 0.029
+   },
+   "STL": {
+    "pg": 0.31,
+    "pm": 0.019
+   },
+   "BLK": {
+    "pg": 0.15,
+    "pm": 0.01
+   },
+   "TOV": {
+    "pg": 0.23,
+    "pm": 0.015
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 15.1,
+   "PTS": {
+    "pg": 2.3,
+    "pm": 0.152
+   },
+   "REB": {
+    "pg": 2.1,
+    "pm": 0.139
+   },
+   "AST": {
+    "pg": 1.2,
+    "pm": 0.079
    },
    "3PM": {
     "pg": 0.5,
+    "pm": 0.033
+   },
+   "STL": {
+    "pg": 0.3,
+    "pm": 0.02
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.013
+   },
+   "TOV": {
+    "pg": 0.1,
+    "pm": 0.007
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 10.8,
+   "PTS": {
+    "pg": 0.6,
+    "pm": 0.056
+   },
+   "REB": {
+    "pg": 1.6,
+    "pm": 0.148
+   },
+   "AST": {
+    "pg": 0.6,
+    "pm": 0.056
+   },
+   "3PM": {
+    "pg": 0.2,
+    "pm": 0.019
+   },
+   "STL": {
+    "pg": 0.4,
+    "pm": 0.037
+   },
+   "BLK": {
+    "pg": 0.2,
+    "pm": 0.019
+   },
+   "TOV": {
+    "pg": 0.2,
+    "pm": 0.019
+   }
+  },
+  "home": {
+   "games": 4,
+   "min_pg": 15.5,
+   "PTS": {
+    "pg": 0.5,
     "pm": 0.032
+   },
+   "REB": {
+    "pg": 1.75,
+    "pm": 0.113
+   },
+   "AST": {
+    "pg": 0.75,
+    "pm": 0.048
+   },
+   "3PM": {
+    "pg": 0.0,
+    "pm": 0.0
    },
    "STL": {
     "pg": 0.25,
     "pm": 0.016
    },
    "BLK": {
-    "pg": 0.17,
-    "pm": 0.011
-   },
-   "TOV": {
-    "pg": 0.17,
-    "pm": 0.011
-   }
-  },
-  "l10": {
-   "games": 10,
-   "min_pg": 14.4,
-   "PTS": {
-    "pg": 3.0,
-    "pm": 0.208
-   },
-   "REB": {
-    "pg": 1.6,
-    "pm": 0.111
-   },
-   "AST": {
-    "pg": 1.0,
-    "pm": 0.069
-   },
-   "3PM": {
-    "pg": 0.6,
-    "pm": 0.042
-   },
-   "STL": {
-    "pg": 0.2,
-    "pm": 0.014
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.014
-   },
-   "TOV": {
-    "pg": 0.0,
-    "pm": 0.0
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 14.0,
-   "PTS": {
-    "pg": 3.2,
-    "pm": 0.229
-   },
-   "REB": {
-    "pg": 1.6,
-    "pm": 0.114
-   },
-   "AST": {
-    "pg": 1.0,
-    "pm": 0.071
-   },
-   "3PM": {
-    "pg": 0.8,
-    "pm": 0.057
-   },
-   "STL": {
-    "pg": 0.2,
-    "pm": 0.014
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.014
-   },
-   "TOV": {
-    "pg": 0.0,
-    "pm": 0.0
-   }
-  },
-  "home": {
-   "games": 3,
-   "min_pg": 15.3,
-   "PTS": {
-    "pg": 0.67,
-    "pm": 0.043
-   },
-   "REB": {
-    "pg": 0.67,
-    "pm": 0.043
-   },
-   "AST": {
-    "pg": 0.33,
-    "pm": 0.022
-   },
-   "3PM": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "STL": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "BLK": {
     "pg": 0.0,
     "pm": 0.0
    },
    "TOV": {
-    "pg": 0.33,
-    "pm": 0.022
+    "pg": 0.5,
+    "pm": 0.032
    }
   },
   "away": {
