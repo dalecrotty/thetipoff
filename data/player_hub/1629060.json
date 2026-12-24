@@ -2,7 +2,15 @@
  "player_id": 1629060,
  "player": "Rui Hachimura",
  "team": "Denver",
- "projections": {
+ "opp": "LA Lakers",
+ "lines": {
+  "AST": {
+   "line": 1.5,
+   "price": 1.58,
+   "book": "tab",
+   "price_over": 2.3,
+   "price_under": 1.58
+  },
   "3PM": {
    "mean": 2.32,
    "floor": 0.11,
@@ -23,35 +31,26 @@
    "floor": 4.76,
    "ceiling": 20.94
   },
-  "REB": {
-   "mean": 5.54,
-   "floor": 2.08,
-   "ceiling": 9.26
-  },
-  "STL": {
-   "mean": 0.73,
-   "floor": 0.01,
-   "ceiling": 2.04
-  },
-  "TOV": {
-   "mean": 1.09,
-   "floor": 0.0,
-   "ceiling": 2.1
+  "PTS": {
+   "line": 12.5,
+   "price": 1.83,
+   "book": "unibet",
+   "price_over": 1.83,
+   "price_under": 1.85
   },
   "PRA": {
-   "mean": 19.39,
-   "floor": 9.62,
-   "ceiling": 29.75
+   "line": 20.5,
+   "price": 1.85,
+   "book": "tab",
+   "price_over": 1.9,
+   "price_under": 1.85
   },
-  "PR": {
-   "mean": 18.3,
-   "floor": 9.14,
-   "ceiling": 28.16
-  },
-  "PA": {
-   "mean": 13.85,
-   "floor": 5.23,
-   "ceiling": 23.18
+  "REB": {
+   "line": 5.5,
+   "price": 2.1,
+   "book": "neds",
+   "price_over": 2.1,
+   "price_under": 1.7
   },
   "RA": {
    "mean": 6.64,
@@ -254,133 +253,42 @@
    "edge": 0.0528,
    "tier": "B"
   },
-  "PTS": {
-   "line": 13.5,
-   "p_over": 0.455,
-   "p_under": 0.545,
-   "fair_over": 0.507,
-   "fair_under": 0.493,
-   "price_over": 1.85,
-   "price_under": 1.9,
-   "side": "under",
-   "price": 1.9,
-   "book": "tab",
-   "edge": 0.052,
-   "tier": "B"
-  },
-  "PRA": {
-   "line": 20.5,
-   "p_over": 0.446,
-   "p_under": 0.554,
-   "fair_over": 0.493,
-   "fair_under": 0.507,
-   "price_over": 1.9,
-   "price_under": 1.85,
-   "side": "under",
-   "price": 1.85,
-   "book": "tab",
-   "edge": 0.0478,
-   "tier": "B"
-  },
-  "REB": {
-   "line": 5.5,
-   "p_over": 0.463,
-   "p_under": 0.537,
-   "fair_over": 0.447,
-   "fair_under": 0.553,
-   "price_over": 2.1,
-   "price_under": 1.7,
-   "side": "over",
-   "price": 2.1,
-   "book": "neds",
-   "edge": 0.0159,
-   "tier": null
-  },
-  "RA": {
-   "line": 6.5,
-   "p_over": 0.517,
-   "p_under": 0.483,
-   "fair_over": 0.479,
-   "fair_under": 0.521,
-   "price_over": 1.96,
-   "price_under": 1.8,
-   "side": "over",
-   "price": 1.96,
-   "book": "sportsbet",
-   "edge": 0.0379,
-   "tier": "B"
-  },
   "PR": {
    "line": 18.5,
-   "p_over": 0.49,
-   "p_under": 0.51,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.87,
-   "price_under": 1.87,
-   "side": "under",
-   "price": 1.87,
+   "price": 1.83,
    "book": "pointsbetau",
-   "edge": 0.0104,
-   "tier": null
+   "price_over": 1.9,
+   "price_under": 1.83
   },
   "PA": {
    "line": 14.5,
-   "p_over": 0.464,
-   "p_under": 0.536,
-   "fair_over": 0.487,
-   "fair_under": 0.513,
-   "price_over": 1.93,
-   "price_under": 1.83,
-   "side": "under",
    "price": 1.83,
    "book": "sportsbet",
-   "edge": 0.0223,
-   "tier": null
+   "price_over": 1.93,
+   "price_under": 1.83
   }
  },
  "lines_us": {
   "REB": {
    "line": 4.5,
-   "p_over": 0.611,
-   "p_under": 0.389,
-   "fair_over": 0.545,
-   "fair_under": 0.455,
-   "price_over": 1.7,
-   "price_under": 2.04,
-   "side": "over",
    "price": 1.7,
    "book": "betright",
-   "edge": 0.0659,
-   "tier": "A"
+   "price_over": 1.7,
+   "price_under": 2.04
   },
   "PA": {
    "line": 14.5,
-   "p_over": 0.464,
-   "p_under": 0.536,
-   "fair_over": 0.5,
-   "fair_under": 0.5,
-   "price_over": 1.88,
-   "price_under": 1.88,
-   "side": "under",
    "price": 1.88,
    "book": "dabble_au",
-   "edge": 0.0356,
-   "tier": "B"
+   "price_over": 1.88,
+   "price_under": 1.88
   },
   "3PM": {
    "line": 1.5,
-   "p_over": 0.64,
-   "p_under": 0.36,
-   "fair_over": 0.607,
-   "fair_under": 0.393,
-   "price_over": 1.52,
-   "price_under": 2.35,
-   "side": "over",
    "price": 1.52,
    "book": "dabble_au",
-   "edge": 0.033,
-   "tier": null
+   "price_over": 1.52,
+   "price_under": 2.35
   },
   "RA": {
    "line": 6.5,
@@ -421,22 +329,15 @@
    "side": "under",
    "price": 1.88,
    "book": "dabble_au",
-   "edge": 0.0052,
-   "tier": null
+   "price_over": 1.88,
+   "price_under": 1.88
   },
   "PTS": {
    "line": 13.5,
-   "p_over": 0.455,
-   "p_under": 0.545,
-   "fair_over": 0.456,
-   "fair_under": 0.544,
-   "price_over": 2.05,
-   "price_under": 1.72,
-   "side": "under",
    "price": 1.72,
    "book": "dabble_au",
-   "edge": 0.0016,
-   "tier": null
+   "price_over": 2.05,
+   "price_under": 1.72
   }
  },
  "game_log": [
