@@ -2730,7 +2730,11 @@ const SIGNUP_TOP = [/^\/api(\.html)?$/, /^\/teams\/(?!index(\.html)?$)[a-z0-9-]+
 function mountSignup() {
   const foot = $("footer.rg");
   if (foot) { const box = signupBox("footer"); if (box) foot.before(box); }
-  if (SIGNUP_TOP.some(re => re.test(location.pathname))) {
+  // the home page and the board keep its space in their own HTML (owner, 25
+  // Dec 2026), so the box drops in without moving what's under it
+  const slot = $("#suTop");
+  if (slot) { const box = signupBox("top"); if (box) slot.append(box); else slot.remove(); }
+  else if (SIGNUP_TOP.some(re => re.test(location.pathname))) {
     const main = $("main");
     const anchor = main && (main.querySelector("p.lead") || main.querySelector("h1"));
     const box = anchor && signupBox("top");
