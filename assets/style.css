@@ -644,17 +644,19 @@ table.rec { min-width: 0; }
    the space. */
 .su-slot { display: grid; min-height: 171px; }
 .su-slot .signup { align-content: center; }
-@media (max-width: 999px) { .su-slot { min-height: 194px; } }
-@media (max-width: 779px) { .su-slot { min-height: 217px; } }
-@media (max-width: 709px) { .su-slot { min-height: 240px; } }
-@media (max-width: 679px) { .su-slot { min-height: 263px; } }
-@media (max-width: 662px) { .su-slot { min-height: 282px; } }
-@media (max-width: 640px) { .su-slot { min-height: 255px; } }
-@media (max-width: 469px) { .su-slot { min-height: 274px; } }
-@media (max-width: 419px) { .su-slot { min-height: 297px; } }
-@media (max-width: 369px) { .su-slot { min-height: 316px; } }
-@media (max-width: 359px) { .su-slot { min-height: 339px; } }
-@media (max-width: 329px) { .su-slot { min-height: 362px; } }
+/* the plain pages' column is narrower, so the copy wraps there at any width */
+main.static .su-slot { min-height: 194px; }
+@media (max-width: 999px) { .su-slot, main.static .su-slot { min-height: 194px; } }
+@media (max-width: 779px) { .su-slot, main.static .su-slot { min-height: 217px; } }
+@media (max-width: 709px) { .su-slot, main.static .su-slot { min-height: 240px; } }
+@media (max-width: 679px) { .su-slot, main.static .su-slot { min-height: 263px; } }
+@media (max-width: 662px) { .su-slot, main.static .su-slot { min-height: 282px; } }
+@media (max-width: 640px) { .su-slot, main.static .su-slot { min-height: 255px; } }
+@media (max-width: 469px) { .su-slot, main.static .su-slot { min-height: 274px; } }
+@media (max-width: 419px) { .su-slot, main.static .su-slot { min-height: 297px; } }
+@media (max-width: 369px) { .su-slot, main.static .su-slot { min-height: 316px; } }
+@media (max-width: 359px) { .su-slot, main.static .su-slot { min-height: 339px; } }
+@media (max-width: 329px) { .su-slot, main.static .su-slot { min-height: 362px; } }
 td.empty { white-space: normal; }
 
 /* ---------- Game trends (owner, 6 Oct 2026) ---------- */
