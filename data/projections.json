@@ -6561,7 +6561,7 @@
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": null
   },
   {
@@ -8025,7 +8025,7 @@
    "prior": 0.9,
    "prior_at": "2026-12-26T15:31+00:00",
    "move_reason": "Allen out",
-   "rank": 74
+   "rank": 75
   },
   {
    "player_id": 1642907,
@@ -14367,7 +14367,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 90
+   "rank": 89
   },
   {
    "player_id": 1630703,
@@ -33452,7 +33452,7 @@
    "prior": null,
    "prior_at": null,
    "move_reason": null,
-   "rank": 90
+   "rank": 89
   },
   {
    "player_id": 1629750,
@@ -34055,15 +34055,15 @@
    "opp": "Phoenix",
    "game": "Dallas vs Phoenix",
    "stat": "PR",
-   "line": 14.5,
-   "price": 1.78,
-   "book": "unibet",
-   "price_over": 1.89,
-   "price_under": 1.78,
+   "line": 13.5,
+   "price": 1.88,
+   "book": "sportsbet",
+   "price_over": 1.88,
+   "price_under": 1.88,
    "pos": "PF",
    "pos_usual": "PF",
    "early": null,
-   "gate_status": "passed",
+   "gate_status": "failed:edge_below_tier",
    "us": {
     "line": 13.5,
     "price": 1.88,
@@ -44281,6 +44281,10 @@
   },
   {
    "run_at": "2026-12-26T23:36+00:00",
+   "trigger": "lineups"
+  },
+  {
+   "run_at": "2026-12-26T23:45+00:00",
    "trigger": "lineups"
   }
  ]
