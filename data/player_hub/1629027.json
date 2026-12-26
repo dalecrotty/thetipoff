@@ -2,358 +2,443 @@
  "player_id": 1629027,
  "player": "Trae Young",
  "team": "Washington",
- "opp": "Portland",
- "lines": {
-  "PA": {
-   "line": 26.5,
-   "price": 1.9,
-   "book": "pointsbetau",
-   "price_over": 1.9,
-   "price_under": 1.83
+ "projections": {
+  "3PM": {
+   "mean": 2.56,
+   "floor": 0.34,
+   "ceiling": 5.08
   },
   "AST": {
+   "mean": 9.36,
+   "floor": 5.81,
+   "ceiling": 13.17
+  },
+  "BLK": {
+   "mean": 0.17,
+   "floor": 0.0,
+   "ceiling": 1.0
+  },
+  "PTS": {
+   "mean": 20.05,
+   "floor": 10.47,
+   "ceiling": 29.59
+  },
+  "REB": {
+   "mean": 3.14,
+   "floor": 1.0,
+   "ceiling": 6.09
+  },
+  "STL": {
+   "mean": 1.26,
+   "floor": 0.0,
+   "ceiling": 2.96
+  },
+  "TOV": {
+   "mean": 3.37,
+   "floor": 1.24,
+   "ceiling": 5.62
+  },
+  "PRA": {
+   "mean": 32.56,
+   "floor": 21.91,
+   "ceiling": 44.18
+  },
+  "PR": {
+   "mean": 23.19,
+   "floor": 13.48,
+   "ceiling": 34.24
+  },
+  "PA": {
+   "mean": 29.41,
+   "floor": 18.53,
+   "ceiling": 40.36
+  },
+  "RA": {
+   "mean": 12.51,
+   "floor": 6.45,
+   "ceiling": 18.06
+  }
+ },
+ "minutes": {
+  "value": 36,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 122,
+   "min_pg": 34.2,
+   "PTS": {
+    "pg": 21.7,
+    "pm": 0.634
+   },
+   "REB": {
+    "pg": 2.85,
+    "pm": 0.083
+   },
+   "AST": {
+    "pg": 10.46,
+    "pm": 0.305
+   },
+   "3PM": {
+    "pg": 2.6,
+    "pm": 0.076
+   },
+   "STL": {
+    "pg": 1.13,
+    "pm": 0.033
+   },
+   "BLK": {
+    "pg": 0.16,
+    "pm": 0.005
+   },
+   "TOV": {
+    "pg": 3.93,
+    "pm": 0.115
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 33.6,
+   "PTS": {
+    "pg": 16.8,
+    "pm": 0.5
+   },
+   "REB": {
+    "pg": 2.7,
+    "pm": 0.08
+   },
+   "AST": {
+    "pg": 9.2,
+    "pm": 0.274
+   },
+   "3PM": {
+    "pg": 2.4,
+    "pm": 0.071
+   },
+   "STL": {
+    "pg": 0.5,
+    "pm": 0.015
+   },
+   "BLK": {
+    "pg": 0.3,
+    "pm": 0.009
+   },
+   "TOV": {
+    "pg": 2.7,
+    "pm": 0.08
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 34.6,
+   "PTS": {
+    "pg": 16.4,
+    "pm": 0.474
+   },
+   "REB": {
+    "pg": 2.8,
+    "pm": 0.081
+   },
+   "AST": {
+    "pg": 9.6,
+    "pm": 0.277
+   },
+   "3PM": {
+    "pg": 2.0,
+    "pm": 0.058
+   },
+   "STL": {
+    "pg": 1.0,
+    "pm": 0.029
+   },
+   "BLK": {
+    "pg": 0.0,
+    "pm": 0.0
+   },
+   "TOV": {
+    "pg": 4.0,
+    "pm": 0.116
+   }
+  },
+  "home": {
+   "games": 60,
+   "min_pg": 34.6,
+   "PTS": {
+    "pg": 21.5,
+    "pm": 0.622
+   },
+   "REB": {
+    "pg": 2.95,
+    "pm": 0.085
+   },
+   "AST": {
+    "pg": 10.48,
+    "pm": 0.303
+   },
+   "3PM": {
+    "pg": 2.47,
+    "pm": 0.071
+   },
+   "STL": {
+    "pg": 1.2,
+    "pm": 0.035
+   },
+   "BLK": {
+    "pg": 0.17,
+    "pm": 0.005
+   },
+   "TOV": {
+    "pg": 4.03,
+    "pm": 0.117
+   }
+  },
+  "away": {
+   "games": 62,
+   "min_pg": 33.9,
+   "PTS": {
+    "pg": 21.89,
+    "pm": 0.645
+   },
+   "REB": {
+    "pg": 2.76,
+    "pm": 0.081
+   },
+   "AST": {
+    "pg": 10.44,
+    "pm": 0.307
+   },
+   "3PM": {
+    "pg": 2.73,
+    "pm": 0.08
+   },
+   "STL": {
+    "pg": 1.06,
+    "pm": 0.031
+   },
+   "BLK": {
+    "pg": 0.15,
+    "pm": 0.004
+   },
+   "TOV": {
+    "pg": 3.84,
+    "pm": 0.113
+   }
+  }
+ },
+ "lines": {
+  "AST": {
    "line": 7.5,
+   "p_over": 0.655,
+   "p_under": 0.345,
+   "fair_over": 0.511,
+   "fair_under": 0.489,
+   "price_over": 1.83,
+   "price_under": 1.91,
+   "side": "over",
    "price": 1.83,
    "book": "neds",
-   "price_over": 1.83,
-   "price_under": 1.91
+   "edge": 0.144,
+   "tier": "A"
+  },
+  "PA": {
+   "line": 26.5,
+   "p_over": 0.634,
+   "p_under": 0.366,
+   "fair_over": 0.491,
+   "fair_under": 0.509,
+   "price_over": 1.9,
+   "price_under": 1.83,
+   "side": "over",
+   "price": 1.9,
+   "book": "pointsbetau",
+   "edge": 0.1436,
+   "tier": "A"
   },
   "RA": {
    "line": 11.5,
+   "p_over": 0.584,
+   "p_under": 0.416,
+   "fair_over": 0.453,
+   "fair_under": 0.547,
+   "price_over": 2.08,
+   "price_under": 1.72,
+   "side": "over",
    "price": 2.08,
    "book": "sportsbet",
-   "price_over": 2.08,
-   "price_under": 1.72
+   "edge": 0.1317,
+   "tier": "A"
   },
   "PTS": {
    "line": 17.5,
+   "p_over": 0.623,
+   "p_under": 0.377,
+   "fair_over": 0.493,
+   "fair_under": 0.507,
+   "price_over": 1.9,
+   "price_under": 1.85,
+   "side": "over",
    "price": 1.9,
    "book": "neds",
-   "price_over": 1.9,
-   "price_under": 1.85
-  },
-  "PRA": {
-   "line": 30.5,
-   "price": 1.9,
-   "book": "tab",
-   "price_over": 1.9,
-   "price_under": 1.85
-  },
-  "3PM": {
-   "line": 2.5,
-   "price": 2.4,
-   "book": "pointsbetau",
-   "price_over": 2.4,
-   "price_under": 1.56
+   "edge": 0.1295,
+   "tier": "A"
   },
   "REB": {
    "line": 2.5,
-   "price": 1.88,
-   "book": "neds",
-   "price_over": 1.88,
-   "price_under": 1.85
+   "p_over": 0.584,
+   "p_under": 0.416,
+   "fair_over": 0.482,
+   "fair_under": 0.518,
+   "price_over": 1.91,
+   "price_under": 1.78,
+   "side": "over",
+   "price": 1.91,
+   "book": "unibet",
+   "edge": 0.1016,
+   "tier": "A"
+  },
+  "PRA": {
+   "line": 30.5,
+   "p_over": 0.585,
+   "p_under": 0.415,
+   "fair_over": 0.495,
+   "fair_under": 0.505,
+   "price_over": 1.9,
+   "price_under": 1.86,
+   "side": "over",
+   "price": 1.9,
+   "book": "sportsbet",
+   "edge": 0.0904,
+   "tier": "A"
+  },
+  "3PM": {
+   "line": 2.5,
+   "p_over": 0.453,
+   "p_under": 0.547,
+   "fair_over": 0.394,
+   "fair_under": 0.606,
+   "price_over": 2.4,
+   "price_under": 1.56,
+   "side": "over",
+   "price": 2.4,
+   "book": "pointsbetau",
+   "edge": 0.0594,
+   "tier": "B"
   },
   "PR": {
    "line": 21.5,
-   "price": 1.87,
-   "book": "sportsbet",
-   "price_over": 1.87,
-   "price_under": 1.88
+   "p_over": 0.588,
+   "p_under": 0.412,
+   "fair_over": 0.497,
+   "fair_under": 0.503,
+   "price_over": 1.85,
+   "price_under": 1.83,
+   "side": "over",
+   "price": 1.85,
+   "book": "unibet",
+   "edge": 0.0911,
+   "tier": "A"
   }
  },
  "lines_us": {
   "RA": {
    "line": 9.5,
+   "p_over": 0.738,
+   "p_under": 0.262,
+   "fair_over": 0.544,
+   "fair_under": 0.456,
+   "price_over": 1.72,
+   "price_under": 2.05,
+   "side": "over",
    "price": 1.72,
    "book": "dabble_au",
-   "price_over": 1.72,
-   "price_under": 2.05
+   "edge": 0.1938,
+   "tier": "A"
   },
   "PR": {
    "line": 19.5,
+   "p_over": 0.687,
+   "p_under": 0.313,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.88,
+   "price_under": 1.88,
+   "side": "over",
    "price": 1.88,
    "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "PRA": {
-   "line": 29.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
+   "edge": 0.187,
+   "tier": "A"
   },
   "PA": {
    "line": 27.5,
+   "p_over": 0.589,
+   "p_under": 0.411,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.87,
+   "price_under": 1.87,
+   "side": "over",
    "price": 1.87,
    "book": "dabble_au",
-   "price_over": 1.87,
-   "price_under": 1.87
+   "edge": 0.0891,
+   "tier": "A"
   },
-  "PTS": {
-   "line": 18.5,
+  "PRA": {
+   "line": 30.5,
+   "p_over": 0.585,
+   "p_under": 0.415,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.88,
+   "price_under": 1.88,
+   "side": "over",
    "price": 1.88,
    "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
+   "edge": 0.0851,
+   "tier": "A"
   },
   "3PM": {
    "line": 1.5,
+   "p_over": 0.686,
+   "p_under": 0.314,
+   "fair_over": 0.603,
+   "fair_under": 0.397,
+   "price_over": 1.55,
+   "price_under": 2.35,
+   "side": "over",
    "price": 1.55,
    "book": "dabble_au",
-   "price_over": 1.55,
-   "price_under": 2.35
+   "edge": 0.0834,
+   "tier": "A"
+  },
+  "PTS": {
+   "line": 18.5,
+   "p_over": 0.575,
+   "p_under": 0.425,
+   "fair_over": 0.5,
+   "fair_under": 0.5,
+   "price_over": 1.88,
+   "price_under": 1.88,
+   "side": "over",
+   "price": 1.88,
+   "book": "dabble_au",
+   "edge": 0.0754,
+   "tier": "A"
   },
   "AST": {
    "line": 8.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
+   "p_over": 0.55,
+   "p_under": 0.45,
+   "fair_over": 0.488,
+   "fair_under": 0.512,
+   "price_over": 1.92,
+   "price_under": 1.83,
+   "side": "over",
+   "price": 1.92,
+   "book": "betright",
+   "edge": 0.0618,
+   "tier": "A"
   }
  },
- "recent_games": [
-  {
-   "date": "2026-12-23",
-   "opp": "Cleveland",
-   "venue": "H",
-   "game": "2026-12-23_cleveland_vs_washington",
-   "starter": true,
-   "rest": "0",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 33.0,
-   "PTS": 19.0,
-   "REB": 3.0,
-   "AST": 6.0,
-   "3PM": 2.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 3.0,
-   "FGM": 5.0,
-   "FGA": 16.0,
-   "3PA": 8.0,
-   "FTA": 7.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-22",
-   "opp": "Toronto",
-   "venue": "H",
-   "game": "2026-12-22_toronto_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 34.0,
-   "PTS": 12.0,
-   "REB": 4.0,
-   "AST": 11.0,
-   "3PM": 1.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 3.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 5.0,
-   "FTA": 5.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-20",
-   "opp": "Brooklyn",
-   "venue": "R",
-   "game": "2026-12-20_brooklyn_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 37.0,
-   "PTS": 21.0,
-   "REB": 3.0,
-   "AST": 9.0,
-   "3PM": 5.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 5.0,
-   "FGM": 6.0,
-   "FGA": 15.0,
-   "3PA": 12.0,
-   "FTA": 5.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-18",
-   "opp": "New York",
-   "venue": "H",
-   "game": "2026-12-18_new-york_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 33.0,
-   "PTS": 13.0,
-   "REB": 2.0,
-   "AST": 10.0,
-   "3PM": 2.0,
-   "STL": 2.0,
-   "BLK": 0.0,
-   "TOV": 3.0,
-   "FGM": 2.0,
-   "FGA": 13.0,
-   "3PA": 8.0,
-   "FTA": 7.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-16",
-   "opp": "Boston",
-   "venue": "R",
-   "game": "2026-12-16_boston_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 36.0,
-   "PTS": 17.0,
-   "REB": 2.0,
-   "AST": 12.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 6.0,
-   "FGM": 5.0,
-   "FGA": 12.0,
-   "3PA": 4.0,
-   "FTA": 9.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-14",
-   "opp": "Boston",
-   "venue": "R",
-   "game": "2026-12-14_boston_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 31.0,
-   "PTS": 17.0,
-   "REB": 3.0,
-   "AST": 6.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 6.0,
-   "FGA": 11.0,
-   "3PA": 4.0,
-   "FTA": 3.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-12",
-   "opp": "Charlotte",
-   "venue": "H",
-   "game": "2026-12-12_charlotte_vs_washington",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Bottom 10",
-   "min": 34.0,
-   "PTS": 16.0,
-   "REB": 1.0,
-   "AST": 4.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 1.0,
-   "TOV": 2.0,
-   "FGM": 6.0,
-   "FGA": 16.0,
-   "3PA": 6.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-10",
-   "opp": "Indiana",
-   "venue": "H",
-   "game": "2026-12-10_indiana_vs_washington",
-   "starter": true,
-   "rest": "3",
-   "result": "W",
-   "opp_tier": "Bottom 10",
-   "min": 33.0,
-   "PTS": 26.0,
-   "REB": 5.0,
-   "AST": 12.0,
-   "3PM": 5.0,
-   "STL": 0.0,
-   "BLK": 2.0,
-   "TOV": 0.0,
-   "FGM": 8.0,
-   "FGA": 15.0,
-   "3PA": 11.0,
-   "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-06",
-   "opp": "New York",
-   "venue": "R",
-   "game": "2026-12-06_new-york_vs_washington",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 35.0,
-   "PTS": 15.0,
-   "REB": 2.0,
-   "AST": 12.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 7.0,
-   "FTA": 7.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-03",
-   "opp": "Miami",
-   "venue": "R",
-   "game": "2026-12-03_miami_vs_washington",
-   "starter": true,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 30.0,
-   "PTS": 12.0,
-   "REB": 2.0,
-   "AST": 10.0,
-   "3PM": 3.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 6.0,
-   "FTA": 1.0,
-   "season": "2026-27",
-   "phase": "regular"
-  }
- ],
  "game_log": [
   {
    "date": "2024-10-23",
@@ -3284,168 +3369,256 @@
    "phase": "regular"
   }
  ],
- "splits": {
-  "season": {
-   "games": 122,
-   "min_pg": 34.2,
-   "PTS": {
-    "pg": 21.7,
-    "pm": 0.634
-   },
-   "REB": {
-    "pg": 2.85,
-    "pm": 0.083
-   },
-   "AST": {
-    "pg": 10.46,
-    "pm": 0.305
-   },
-   "3PM": {
-    "pg": 2.6,
-    "pm": 0.076
-   },
-   "STL": {
-    "pg": 1.13,
-    "pm": 0.033
-   },
-   "BLK": {
-    "pg": 0.16,
-    "pm": 0.005
-   },
-   "TOV": {
-    "pg": 3.93,
-    "pm": 0.115
-   }
+ "recent_games": [
+  {
+   "date": "2026-12-23",
+   "opp": "Cleveland",
+   "venue": "H",
+   "game": "2026-12-23_cleveland_vs_washington",
+   "starter": true,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 33.0,
+   "PTS": 19.0,
+   "REB": 3.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 5.0,
+   "FGA": 16.0,
+   "3PA": 8.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l10": {
-   "games": 10,
-   "min_pg": 33.6,
-   "PTS": {
-    "pg": 16.8,
-    "pm": 0.5
-   },
-   "REB": {
-    "pg": 2.7,
-    "pm": 0.08
-   },
-   "AST": {
-    "pg": 9.2,
-    "pm": 0.274
-   },
-   "3PM": {
-    "pg": 2.4,
-    "pm": 0.071
-   },
-   "STL": {
-    "pg": 0.5,
-    "pm": 0.015
-   },
-   "BLK": {
-    "pg": 0.3,
-    "pm": 0.009
-   },
-   "TOV": {
-    "pg": 2.7,
-    "pm": 0.08
-   }
+  {
+   "date": "2026-12-22",
+   "opp": "Toronto",
+   "venue": "H",
+   "game": "2026-12-22_toronto_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 34.0,
+   "PTS": 12.0,
+   "REB": 4.0,
+   "AST": 11.0,
+   "3PM": 1.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 5.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "l5": {
-   "games": 5,
-   "min_pg": 34.6,
-   "PTS": {
-    "pg": 16.4,
-    "pm": 0.474
-   },
-   "REB": {
-    "pg": 2.8,
-    "pm": 0.081
-   },
-   "AST": {
-    "pg": 9.6,
-    "pm": 0.277
-   },
-   "3PM": {
-    "pg": 2.0,
-    "pm": 0.058
-   },
-   "STL": {
-    "pg": 1.0,
-    "pm": 0.029
-   },
-   "BLK": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "TOV": {
-    "pg": 4.0,
-    "pm": 0.116
-   }
+  {
+   "date": "2026-12-20",
+   "opp": "Brooklyn",
+   "venue": "R",
+   "game": "2026-12-20_brooklyn_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 37.0,
+   "PTS": 21.0,
+   "REB": 3.0,
+   "AST": 9.0,
+   "3PM": 5.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 5.0,
+   "FGM": 6.0,
+   "FGA": 15.0,
+   "3PA": 12.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "home": {
-   "games": 60,
-   "min_pg": 34.6,
-   "PTS": {
-    "pg": 21.5,
-    "pm": 0.622
-   },
-   "REB": {
-    "pg": 2.95,
-    "pm": 0.085
-   },
-   "AST": {
-    "pg": 10.48,
-    "pm": 0.303
-   },
-   "3PM": {
-    "pg": 2.47,
-    "pm": 0.071
-   },
-   "STL": {
-    "pg": 1.2,
-    "pm": 0.035
-   },
-   "BLK": {
-    "pg": 0.17,
-    "pm": 0.005
-   },
-   "TOV": {
-    "pg": 4.03,
-    "pm": 0.117
-   }
+  {
+   "date": "2026-12-18",
+   "opp": "New York",
+   "venue": "H",
+   "game": "2026-12-18_new-york_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 33.0,
+   "PTS": 13.0,
+   "REB": 2.0,
+   "AST": 10.0,
+   "3PM": 2.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 2.0,
+   "FGA": 13.0,
+   "3PA": 8.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
   },
-  "away": {
-   "games": 62,
-   "min_pg": 33.9,
-   "PTS": {
-    "pg": 21.89,
-    "pm": 0.645
-   },
-   "REB": {
-    "pg": 2.76,
-    "pm": 0.081
-   },
-   "AST": {
-    "pg": 10.44,
-    "pm": 0.307
-   },
-   "3PM": {
-    "pg": 2.73,
-    "pm": 0.08
-   },
-   "STL": {
-    "pg": 1.06,
-    "pm": 0.031
-   },
-   "BLK": {
-    "pg": 0.15,
-    "pm": 0.004
-   },
-   "TOV": {
-    "pg": 3.84,
-    "pm": 0.113
-   }
+  {
+   "date": "2026-12-16",
+   "opp": "Boston",
+   "venue": "R",
+   "game": "2026-12-16_boston_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 36.0,
+   "PTS": 17.0,
+   "REB": 2.0,
+   "AST": 12.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 6.0,
+   "FGM": 5.0,
+   "FGA": 12.0,
+   "3PA": 4.0,
+   "FTA": 9.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-12-14",
+   "opp": "Boston",
+   "venue": "R",
+   "game": "2026-12-14_boston_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 31.0,
+   "PTS": 17.0,
+   "REB": 3.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 6.0,
+   "FGA": 11.0,
+   "3PA": 4.0,
+   "FTA": 3.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-12-12",
+   "opp": "Charlotte",
+   "venue": "H",
+   "game": "2026-12-12_charlotte_vs_washington",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Bottom 10",
+   "min": 34.0,
+   "PTS": 16.0,
+   "REB": 1.0,
+   "AST": 4.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 1.0,
+   "TOV": 2.0,
+   "FGM": 6.0,
+   "FGA": 16.0,
+   "3PA": 6.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-12-10",
+   "opp": "Indiana",
+   "venue": "H",
+   "game": "2026-12-10_indiana_vs_washington",
+   "starter": true,
+   "rest": "3",
+   "result": "W",
+   "opp_tier": "Bottom 10",
+   "min": 33.0,
+   "PTS": 26.0,
+   "REB": 5.0,
+   "AST": 12.0,
+   "3PM": 5.0,
+   "STL": 0.0,
+   "BLK": 2.0,
+   "TOV": 0.0,
+   "FGM": 8.0,
+   "FGA": 15.0,
+   "3PA": 11.0,
+   "FTA": 6.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-12-06",
+   "opp": "New York",
+   "venue": "R",
+   "game": "2026-12-06_new-york_vs_washington",
+   "starter": true,
+   "rest": "2",
+   "result": "W",
+   "opp_tier": "Middle 10",
+   "min": 35.0,
+   "PTS": 15.0,
+   "REB": 2.0,
+   "AST": 12.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 2.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 7.0,
+   "FTA": 7.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
+  {
+   "date": "2026-12-03",
+   "opp": "Miami",
+   "venue": "R",
+   "game": "2026-12-03_miami_vs_washington",
+   "starter": true,
+   "rest": "2",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 30.0,
+   "PTS": 12.0,
+   "REB": 2.0,
+   "AST": 10.0,
+   "3PM": 3.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 6.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
- },
- "metered": true,
- "members": "https://thedropcoverage.com/pricing"
+ ],
+ "with_without_tonight": [
+  {
+   "star": "Anthony Davis",
+   "n_without": 5,
+   "PTS": -2.1,
+   "REB": 0.4,
+   "AST": -2.0
+  }
+ ],
+ "opp": "Portland"
 }
