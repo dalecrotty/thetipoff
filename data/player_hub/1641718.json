@@ -2,285 +2,35 @@
  "player_id": 1641718,
  "player": "Keyonte George",
  "team": "Utah",
- "projections": {
-  "3PM": {
-   "mean": 2.53,
-   "floor": 0.32,
-   "ceiling": 5.05
-  },
-  "AST": {
-   "mean": 8.31,
-   "floor": 4.76,
-   "ceiling": 12.13
-  },
-  "BLK": {
-   "mean": 0.17,
-   "floor": 0.0,
-   "ceiling": 1.01
-  },
-  "PTS": {
-   "mean": 21.07,
-   "floor": 11.49,
-   "ceiling": 30.62
-  },
-  "REB": {
-   "mean": 4.04,
-   "floor": 1.27,
-   "ceiling": 7.15
-  },
-  "STL": {
-   "mean": 1.12,
-   "floor": 0.0,
-   "ceiling": 2.96
-  },
-  "TOV": {
-   "mean": 3.71,
-   "floor": 1.58,
-   "ceiling": 5.96
-  },
-  "PRA": {
-   "mean": 33.43,
-   "floor": 21.17,
-   "ceiling": 44.93
-  },
-  "PR": {
-   "mean": 25.11,
-   "floor": 15.11,
-   "ceiling": 35.83
-  },
-  "PA": {
-   "mean": 29.39,
-   "floor": 18.51,
-   "ceiling": 40.34
-  },
-  "RA": {
-   "mean": 12.35,
-   "floor": 6.29,
-   "ceiling": 17.91
-  }
- },
- "minutes": {
-  "value": 36,
-  "source": "model"
- },
- "splits": {
-  "season": {
-   "games": 151,
-   "min_pg": 32.5,
-   "PTS": {
-    "pg": 19.93,
-    "pm": 0.613
-   },
-   "REB": {
-    "pg": 3.74,
-    "pm": 0.115
-   },
-   "AST": {
-    "pg": 6.09,
-    "pm": 0.187
-   },
-   "3PM": {
-    "pg": 2.49,
-    "pm": 0.077
-   },
-   "STL": {
-    "pg": 0.9,
-    "pm": 0.028
-   },
-   "BLK": {
-    "pg": 0.19,
-    "pm": 0.006
-   },
-   "TOV": {
-    "pg": 3.05,
-    "pm": 0.094
-   }
-  },
-  "l10": {
-   "games": 10,
-   "min_pg": 35.0,
-   "PTS": {
-    "pg": 18.6,
-    "pm": 0.531
-   },
-   "REB": {
-    "pg": 3.5,
-    "pm": 0.1
-   },
-   "AST": {
-    "pg": 8.0,
-    "pm": 0.229
-   },
-   "3PM": {
-    "pg": 1.8,
-    "pm": 0.051
-   },
-   "STL": {
-    "pg": 1.4,
-    "pm": 0.04
-   },
-   "BLK": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "TOV": {
-    "pg": 4.1,
-    "pm": 0.117
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 33.2,
-   "PTS": {
-    "pg": 17.8,
-    "pm": 0.536
-   },
-   "REB": {
-    "pg": 3.4,
-    "pm": 0.102
-   },
-   "AST": {
-    "pg": 8.8,
-    "pm": 0.265
-   },
-   "3PM": {
-    "pg": 2.0,
-    "pm": 0.06
-   },
-   "STL": {
-    "pg": 1.4,
-    "pm": 0.042
-   },
-   "BLK": {
-    "pg": 0.0,
-    "pm": 0.0
-   },
-   "TOV": {
-    "pg": 4.0,
-    "pm": 0.12
-   }
-  },
-  "home": {
-   "games": 80,
-   "min_pg": 32.2,
-   "PTS": {
-    "pg": 19.35,
-    "pm": 0.602
-   },
-   "REB": {
-    "pg": 3.69,
-    "pm": 0.115
-   },
-   "AST": {
-    "pg": 6.19,
-    "pm": 0.192
-   },
-   "3PM": {
-    "pg": 2.49,
-    "pm": 0.077
-   },
-   "STL": {
-    "pg": 0.85,
-    "pm": 0.026
-   },
-   "BLK": {
-    "pg": 0.17,
-    "pm": 0.005
-   },
-   "TOV": {
-    "pg": 3.15,
-    "pm": 0.098
-   }
-  },
-  "away": {
-   "games": 71,
-   "min_pg": 33.0,
-   "PTS": {
-    "pg": 20.59,
-    "pm": 0.624
-   },
-   "REB": {
-    "pg": 3.8,
-    "pm": 0.115
-   },
-   "AST": {
-    "pg": 5.99,
-    "pm": 0.182
-   },
-   "3PM": {
-    "pg": 2.49,
-    "pm": 0.076
-   },
-   "STL": {
-    "pg": 0.96,
-    "pm": 0.029
-   },
-   "BLK": {
-    "pg": 0.2,
-    "pm": 0.006
-   },
-   "TOV": {
-    "pg": 2.93,
-    "pm": 0.089
-   }
-  }
- },
+ "opp": "Indiana",
  "lines": {
   "PTS": {
    "line": 18.5,
-   "p_over": 0.624,
-   "p_under": 0.376,
-   "fair_over": 0.508,
-   "fair_under": 0.492,
-   "price_over": 1.81,
-   "price_under": 1.87,
-   "side": "over",
    "price": 1.81,
    "book": "unibet",
-   "edge": 0.1159,
-   "tier": "A"
+   "price_over": 1.81,
+   "price_under": 1.87
   },
   "PA": {
    "line": 27.5,
-   "p_over": 0.588,
-   "p_under": 0.412,
-   "fair_over": 0.479,
-   "fair_under": 0.521,
-   "price_over": 1.96,
-   "price_under": 1.8,
-   "side": "over",
    "price": 1.96,
    "book": "sportsbet",
-   "edge": 0.1094,
-   "tier": "A"
+   "price_over": 1.96,
+   "price_under": 1.8
   },
   "PR": {
    "line": 22.5,
-   "p_over": 0.613,
-   "p_under": 0.387,
-   "fair_over": 0.521,
-   "fair_under": 0.479,
-   "price_over": 1.8,
-   "price_under": 1.96,
-   "side": "over",
    "price": 1.8,
    "book": "sportsbet",
-   "edge": 0.0917,
-   "tier": "A"
+   "price_over": 1.8,
+   "price_under": 1.96
   },
   "PRA": {
    "line": 30.5,
-   "p_over": 0.62,
-   "p_under": 0.38,
-   "fair_over": 0.533,
-   "fair_under": 0.467,
-   "price_over": 1.75,
-   "price_under": 2.0,
-   "side": "over",
    "price": 1.75,
    "book": "neds",
-   "edge": 0.0869,
-   "tier": "A"
+   "price_over": 1.75,
+   "price_under": 2.0
   },
   "3PM": {
    "line": 2.5,
@@ -310,19 +60,19 @@
    "edge": 0.0516,
    "tier": "B"
   },
+  "RA": {
+   "line": 11.5,
+   "price": 1.8,
+   "book": "neds",
+   "price_over": 1.8,
+   "price_under": 1.94
+  },
   "AST": {
    "line": 7.5,
-   "p_over": 0.551,
-   "p_under": 0.449,
-   "fair_over": 0.528,
-   "fair_under": 0.472,
-   "price_over": 1.77,
-   "price_under": 1.98,
-   "side": "over",
    "price": 1.77,
    "book": "neds",
-   "edge": 0.0235,
-   "tier": null
+   "price_over": 1.77,
+   "price_under": 1.98
   },
   "REB": {
    "line": 3.5,
@@ -356,17 +106,10 @@
   },
   "PTS": {
    "line": 18.5,
-   "p_over": 0.624,
-   "p_under": 0.376,
-   "fair_over": 0.533,
-   "fair_under": 0.467,
-   "price_over": 1.75,
-   "price_under": 2.0,
-   "side": "over",
    "price": 1.75,
    "book": "betright",
-   "edge": 0.0907,
-   "tier": "A"
+   "price_over": 1.75,
+   "price_under": 2.0
   },
   "PA": {
    "line": 27.5,
@@ -421,36 +164,22 @@
    "side": "under",
    "price": 1.65,
    "book": "dabble_au",
-   "edge": 0.0579,
-   "tier": "B"
+   "price_over": 2.15,
+   "price_under": 1.65
   },
   "3PM": {
    "line": 2.5,
-   "p_over": 0.447,
-   "p_under": 0.553,
-   "fair_over": 0.397,
-   "fair_under": 0.603,
-   "price_over": 2.35,
-   "price_under": 1.55,
-   "side": "over",
    "price": 2.35,
    "book": "dabble_au",
-   "edge": 0.0498,
-   "tier": "B"
+   "price_over": 2.35,
+   "price_under": 1.55
   },
   "AST": {
    "line": 7.5,
-   "p_over": 0.551,
-   "p_under": 0.449,
-   "fair_over": 0.544,
-   "fair_under": 0.456,
-   "price_over": 1.72,
-   "price_under": 2.05,
-   "side": "over",
    "price": 1.72,
    "book": "dabble_au",
-   "edge": 0.0077,
-   "tier": null
+   "price_over": 1.72,
+   "price_under": 2.05
   }
  },
  "game_log": [
