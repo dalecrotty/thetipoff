@@ -2,10 +2,91 @@
  "player_id": 1630163,
  "player": "LaMelo Ball",
  "team": "Minnesota",
- "opp": "Golden State",
- "lines": {},
+ "opp": "Denver",
+ "lines": {
+  "PRA": {
+   "line": 34.5,
+   "price": 1.9,
+   "book": "pointsbetau",
+   "price_over": 1.83,
+   "price_under": 1.9
+  },
+  "PA": {
+   "line": 29.5,
+   "price": 1.85,
+   "book": "sportsbet",
+   "price_over": 1.91,
+   "price_under": 1.85
+  },
+  "PTS": {
+   "line": 21.5,
+   "price": 1.95,
+   "book": "pointsbetau",
+   "price_over": 1.8,
+   "price_under": 1.95
+  },
+  "PR": {
+   "line": 26.5,
+   "price": 1.9,
+   "book": "pointsbetau",
+   "price_over": 1.8,
+   "price_under": 1.9
+  },
+  "3PM": {
+   "line": 3.5,
+   "price": 2.0,
+   "book": "pointsbetau",
+   "price_over": 1.77,
+   "price_under": 2.0
+  },
+  "AST": {
+   "line": 7.5,
+   "price": 1.87,
+   "book": "pointsbetau",
+   "price_over": 1.87,
+   "price_under": 1.87
+  },
+  "REB": {
+   "line": 4.5,
+   "price": 1.98,
+   "book": "neds",
+   "price_over": 1.77,
+   "price_under": 1.98
+  },
+  "RA": {
+   "line": 12.5,
+   "price": 1.88,
+   "book": "sportsbet",
+   "price_over": 1.88,
+   "price_under": 1.88
+  }
+ },
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-27",
+   "opp": "Golden State",
+   "venue": "R",
+   "game": "2026-12-27_golden-state_vs_minnesota",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 32.0,
+   "PTS": 15.0,
+   "REB": 5.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 4.0,
+   "FGM": 6.0,
+   "FGA": 16.0,
+   "3PA": 6.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-25",
    "opp": "Oklahoma City",
@@ -221,30 +302,6 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-11-19",
-   "opp": "New York",
-   "venue": "H",
-   "game": "2026-11-19_minnesota_vs_new-york",
-   "starter": true,
-   "rest": "1",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 35.0,
-   "PTS": 15.0,
-   "REB": 8.0,
-   "AST": 8.0,
-   "3PM": 3.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 1.0,
-   "FGM": 6.0,
-   "FGA": 21.0,
-   "3PA": 10.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -280,7 +337,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 29.0,
    "PTS": 34.0,
    "REB": 5.0,
@@ -1240,7 +1297,7 @@
    "starter": true,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 30.0,
    "PTS": 25.0,
    "REB": 2.0,
@@ -1768,7 +1825,7 @@
    "starter": true,
    "rest": "12",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 29.2,
    "PTS": 28.0,
    "REB": 4.0,
@@ -2152,7 +2209,7 @@
    "starter": true,
    "rest": "0",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 19.4,
    "PTS": 10.0,
    "REB": 1.0,
@@ -2392,7 +2449,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 31.4,
    "PTS": 19.0,
    "REB": 1.0,
@@ -2440,7 +2497,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 32.4,
    "PTS": 24.0,
    "REB": 4.0,
@@ -3751,30 +3808,54 @@
    "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-27",
+   "opp": "Golden State",
+   "venue": "R",
+   "game": "2026-12-27_golden-state_vs_minnesota",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 32.0,
+   "PTS": 15.0,
+   "REB": 5.0,
+   "AST": 6.0,
+   "3PM": 2.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 4.0,
+   "FGM": 6.0,
+   "FGA": 16.0,
+   "3PA": 6.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 146,
+   "games": 147,
    "min_pg": 29.7,
    "PTS": {
-    "pg": 21.65,
-    "pm": 0.73
+    "pg": 21.61,
+    "pm": 0.728
    },
    "REB": {
     "pg": 4.77,
     "pm": 0.161
    },
    "AST": {
-    "pg": 7.09,
+    "pg": 7.08,
     "pm": 0.239
    },
    "3PM": {
-    "pg": 3.72,
+    "pg": 3.71,
     "pm": 0.125
    },
    "STL": {
-    "pg": 1.22,
+    "pg": 1.21,
     "pm": 0.041
    },
    "BLK": {
@@ -3788,66 +3869,66 @@
   },
   "l10": {
    "games": 10,
-   "min_pg": 32.8,
+   "min_pg": 32.5,
    "PTS": {
     "pg": 21.3,
-    "pm": 0.649
+    "pm": 0.655
    },
    "REB": {
-    "pg": 4.9,
-    "pm": 0.149
+    "pg": 4.6,
+    "pm": 0.142
    },
    "AST": {
-    "pg": 7.7,
-    "pm": 0.235
+    "pg": 7.5,
+    "pm": 0.231
    },
    "3PM": {
-    "pg": 3.5,
-    "pm": 0.107
+    "pg": 3.4,
+    "pm": 0.105
    },
    "STL": {
     "pg": 0.7,
-    "pm": 0.021
+    "pm": 0.022
    },
    "BLK": {
     "pg": 0.3,
     "pm": 0.009
    },
    "TOV": {
-    "pg": 2.5,
-    "pm": 0.076
+    "pg": 2.8,
+    "pm": 0.086
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 34.4,
+   "min_pg": 33.0,
    "PTS": {
-    "pg": 24.2,
-    "pm": 0.703
+    "pg": 22.8,
+    "pm": 0.691
    },
    "REB": {
     "pg": 4.6,
-    "pm": 0.134
+    "pm": 0.139
    },
    "AST": {
-    "pg": 8.8,
-    "pm": 0.256
+    "pg": 6.6,
+    "pm": 0.2
    },
    "3PM": {
-    "pg": 3.4,
-    "pm": 0.099
+    "pg": 2.8,
+    "pm": 0.085
    },
    "STL": {
-    "pg": 0.8,
-    "pm": 0.023
+    "pg": 0.6,
+    "pm": 0.018
    },
    "BLK": {
     "pg": 0.2,
     "pm": 0.006
    },
    "TOV": {
-    "pg": 3.2,
-    "pm": 0.093
+    "pg": 3.4,
+    "pm": 0.103
    }
   },
   "home": {
@@ -3883,34 +3964,34 @@
    }
   },
   "away": {
-   "games": 71,
-   "min_pg": 29.0,
+   "games": 72,
+   "min_pg": 29.1,
    "PTS": {
-    "pg": 21.59,
-    "pm": 0.744
+    "pg": 21.5,
+    "pm": 0.74
    },
    "REB": {
-    "pg": 4.59,
+    "pg": 4.6,
     "pm": 0.158
    },
    "AST": {
-    "pg": 7.08,
-    "pm": 0.244
+    "pg": 7.07,
+    "pm": 0.243
    },
    "3PM": {
-    "pg": 3.66,
-    "pm": 0.126
+    "pg": 3.64,
+    "pm": 0.125
    },
    "STL": {
-    "pg": 1.1,
-    "pm": 0.038
+    "pg": 1.08,
+    "pm": 0.037
    },
    "BLK": {
     "pg": 0.28,
     "pm": 0.01
    },
    "TOV": {
-    "pg": 3.27,
+    "pg": 3.28,
     "pm": 0.113
    }
   }
