@@ -2,14 +2,243 @@
  "player_id": 1642918,
  "player": "Alijah Martin",
  "team": "Toronto",
- "opp": "Washington",
+ "projections": {
+  "3PM": {
+   "mean": 1.18,
+   "floor": 0.0,
+   "ceiling": 2.91
+  },
+  "AST": {
+   "mean": 1.52,
+   "floor": 0.0,
+   "ceiling": 3.12
+  },
+  "BLK": {
+   "mean": 0.13,
+   "floor": 0.01,
+   "ceiling": 1.01
+  },
+  "PTS": {
+   "mean": 7.65,
+   "floor": 1.05,
+   "ceiling": 14.21
+  },
+  "REB": {
+   "mean": 3.54,
+   "floor": 1.09,
+   "ceiling": 6.31
+  },
+  "STL": {
+   "mean": 0.84,
+   "floor": 0.0,
+   "ceiling": 1.99
+  },
+  "TOV": {
+   "mean": 1.18,
+   "floor": 0.0,
+   "ceiling": 2.92
+  },
+  "PRA": {
+   "mean": 12.72,
+   "floor": 3.63,
+   "ceiling": 21.54
+  },
+  "PR": {
+   "mean": 11.2,
+   "floor": 3.14,
+   "ceiling": 19.14
+  },
+  "PA": {
+   "mean": 9.18,
+   "floor": 1.65,
+   "ceiling": 16.88
+  },
+  "RA": {
+   "mean": 5.06,
+   "floor": 1.61,
+   "ceiling": 9.01
+  }
+ },
+ "minutes": {
+  "value": 22,
+  "source": "model"
+ },
+ "splits": {
+  "season": {
+   "games": 53,
+   "min_pg": 10.6,
+   "PTS": {
+    "pg": 3.83,
+    "pm": 0.362
+   },
+   "REB": {
+    "pg": 1.62,
+    "pm": 0.153
+   },
+   "AST": {
+    "pg": 0.66,
+    "pm": 0.062
+   },
+   "3PM": {
+    "pg": 0.53,
+    "pm": 0.05
+   },
+   "STL": {
+    "pg": 0.43,
+    "pm": 0.041
+   },
+   "BLK": {
+    "pg": 0.11,
+    "pm": 0.011
+   },
+   "TOV": {
+    "pg": 0.62,
+    "pm": 0.059
+   }
+  },
+  "l10": {
+   "games": 10,
+   "min_pg": 15.6,
+   "PTS": {
+    "pg": 5.1,
+    "pm": 0.327
+   },
+   "REB": {
+    "pg": 3.0,
+    "pm": 0.192
+   },
+   "AST": {
+    "pg": 0.7,
+    "pm": 0.045
+   },
+   "3PM": {
+    "pg": 1.0,
+    "pm": 0.064
+   },
+   "STL": {
+    "pg": 0.5,
+    "pm": 0.032
+   },
+   "BLK": {
+    "pg": 0.0,
+    "pm": 0.0
+   },
+   "TOV": {
+    "pg": 0.6,
+    "pm": 0.038
+   }
+  },
+  "l5": {
+   "games": 5,
+   "min_pg": 17.0,
+   "PTS": {
+    "pg": 5.2,
+    "pm": 0.306
+   },
+   "REB": {
+    "pg": 3.0,
+    "pm": 0.176
+   },
+   "AST": {
+    "pg": 0.8,
+    "pm": 0.047
+   },
+   "3PM": {
+    "pg": 1.2,
+    "pm": 0.071
+   },
+   "STL": {
+    "pg": 0.8,
+    "pm": 0.047
+   },
+   "BLK": {
+    "pg": 0.0,
+    "pm": 0.0
+   },
+   "TOV": {
+    "pg": 0.4,
+    "pm": 0.024
+   }
+  },
+  "home": {
+   "games": 29,
+   "min_pg": 9.7,
+   "PTS": {
+    "pg": 3.31,
+    "pm": 0.342
+   },
+   "REB": {
+    "pg": 1.62,
+    "pm": 0.167
+   },
+   "AST": {
+    "pg": 0.45,
+    "pm": 0.046
+   },
+   "3PM": {
+    "pg": 0.41,
+    "pm": 0.043
+   },
+   "STL": {
+    "pg": 0.52,
+    "pm": 0.053
+   },
+   "BLK": {
+    "pg": 0.1,
+    "pm": 0.011
+   },
+   "TOV": {
+    "pg": 0.48,
+    "pm": 0.05
+   }
+  },
+  "away": {
+   "games": 24,
+   "min_pg": 11.7,
+   "PTS": {
+    "pg": 4.46,
+    "pm": 0.383
+   },
+   "REB": {
+    "pg": 1.62,
+    "pm": 0.139
+   },
+   "AST": {
+    "pg": 0.92,
+    "pm": 0.079
+   },
+   "3PM": {
+    "pg": 0.67,
+    "pm": 0.057
+   },
+   "STL": {
+    "pg": 0.33,
+    "pm": 0.029
+   },
+   "BLK": {
+    "pg": 0.12,
+    "pm": 0.011
+   },
+   "TOV": {
+    "pg": 0.79,
+    "pm": 0.068
+   }
+  }
+ },
  "lines": {
   "PTS": {
    "line": 8.5,
+   "p_over": 0.434,
+   "p_under": 0.566,
+   "fair_over": 0.467,
+   "fair_under": 0.533,
+   "price_over": 2.0,
+   "price_under": 1.75,
+   "side": "under",
    "price": 1.75,
    "book": "tab",
-   "price_over": 2.0,
-   "price_under": 1.75
+   "edge": 0.0323,
+   "tier": "B"
   }
  },
  "lines_us": {},
