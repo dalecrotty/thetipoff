@@ -2,103 +2,33 @@
  "player_id": 202691,
  "player": "Klay Thompson",
  "team": "Miami",
- "opp": "Dallas",
- "lines": {
-  "RA": {
-   "line": 3.5,
-   "price": 1.76,
-   "book": "sportsbet",
-   "price_over": 1.76,
-   "price_under": 2.02
-  },
-  "PTS": {
-   "line": 12.5,
-   "price": 1.87,
-   "book": "tab",
-   "price_over": 1.87,
-   "price_under": 1.87
-  },
-  "PRA": {
-   "line": 16.5,
-   "price": 1.9,
-   "book": "tab",
-   "price_over": 1.9,
-   "price_under": 1.85
-  },
-  "AST": {
-   "line": 1.5,
-   "price": 1.89,
-   "book": "sportsbet",
-   "price_over": 1.89,
-   "price_under": 1.87
-  },
-  "PA": {
-   "line": 14.5,
-   "price": 1.83,
-   "book": "sportsbet",
-   "price_over": 1.83,
-   "price_under": 1.93
-  },
-  "REB": {
-   "line": 2.5,
-   "price": 1.5,
-   "book": "unibet",
-   "price_over": 2.35,
-   "price_under": 1.5
-  },
-  "PR": {
-   "line": 15.5,
-   "price": 1.96,
-   "book": "sportsbet",
-   "price_over": 1.96,
-   "price_under": 1.8
-  },
-  "3PM": {
-   "line": 3.5,
-   "price": 1.68,
-   "book": "sportsbet",
-   "price_over": 2.1,
-   "price_under": 1.68
-  }
- },
- "lines_us": {
-  "PTS": {
-   "line": 12.5,
-   "price": 1.9,
-   "book": "betright",
-   "price_over": 1.9,
-   "price_under": 1.86
-  },
-  "PA": {
-   "line": 14.5,
-   "price": 1.9,
-   "book": "dabble_au",
-   "price_over": 1.9,
-   "price_under": 1.82
-  },
-  "PR": {
-   "line": 15.5,
-   "price": 2.05,
-   "book": "dabble_au",
-   "price_over": 1.72,
-   "price_under": 2.05
-  },
-  "3PM": {
-   "line": 3.5,
-   "price": 1.65,
-   "book": "dabble_au",
-   "price_over": 2.15,
-   "price_under": 1.65
-  },
-  "PRA": {
-   "line": 17.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  }
- },
+ "lines": {},
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-29",
+   "opp": "Dallas",
+   "venue": "R",
+   "game": "2026-12-29_dallas_vs_miami",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 26.0,
+   "PTS": 13.0,
+   "REB": 1.0,
+   "AST": 1.0,
+   "3PM": 4.0,
+   "STL": 0.0,
+   "BLK": 3.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 8.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-27",
    "opp": "Charlotte",
@@ -312,30 +242,6 @@
    "FGA": 11.0,
    "3PA": 10.0,
    "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-10",
-   "opp": "Cleveland",
-   "venue": "H",
-   "game": "2026-12-10_cleveland_vs_miami",
-   "starter": true,
-   "rest": "2",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 23.0,
-   "PTS": 12.0,
-   "REB": 4.0,
-   "AST": 5.0,
-   "3PM": 4.0,
-   "STL": 1.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 4.0,
-   "FGA": 11.0,
-   "3PA": 8.0,
-   "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -4468,18 +4374,42 @@
    "FTA": 3.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-29",
+   "opp": "Dallas",
+   "venue": "R",
+   "game": "2026-12-29_dallas_vs_miami",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 26.0,
+   "PTS": 13.0,
+   "REB": 1.0,
+   "AST": 1.0,
+   "3PM": 4.0,
+   "STL": 0.0,
+   "BLK": 3.0,
+   "TOV": 1.0,
+   "FGM": 4.0,
+   "FGA": 9.0,
+   "3PA": 8.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 172,
+   "games": 173,
    "min_pg": 24.6,
    "PTS": {
     "pg": 13.06,
     "pm": 0.531
    },
    "REB": {
-    "pg": 2.62,
+    "pg": 2.61,
     "pm": 0.106
    },
    "AST": {
@@ -4487,15 +4417,15 @@
     "pm": 0.072
    },
    "3PM": {
-    "pg": 3.05,
+    "pg": 3.06,
     "pm": 0.124
    },
    "STL": {
-    "pg": 0.58,
+    "pg": 0.57,
     "pm": 0.023
    },
    "BLK": {
-    "pg": 0.44,
+    "pg": 0.45,
     "pm": 0.018
    },
    "TOV": {
@@ -4505,66 +4435,66 @@
   },
   "l10": {
    "games": 10,
-   "min_pg": 24.3,
+   "min_pg": 24.6,
    "PTS": {
-    "pg": 12.7,
-    "pm": 0.523
+    "pg": 12.8,
+    "pm": 0.52
    },
    "REB": {
-    "pg": 2.3,
-    "pm": 0.095
+    "pg": 2.0,
+    "pm": 0.081
    },
    "AST": {
-    "pg": 1.7,
-    "pm": 0.07
+    "pg": 1.3,
+    "pm": 0.053
    },
    "3PM": {
     "pg": 3.1,
-    "pm": 0.128
+    "pm": 0.126
    },
    "STL": {
-    "pg": 0.9,
-    "pm": 0.037
-   },
-   "BLK": {
     "pg": 0.8,
     "pm": 0.033
    },
+   "BLK": {
+    "pg": 1.1,
+    "pm": 0.045
+   },
    "TOV": {
-    "pg": 0.7,
-    "pm": 0.029
+    "pg": 0.8,
+    "pm": 0.033
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 24.2,
+   "min_pg": 24.0,
    "PTS": {
-    "pg": 12.2,
-    "pm": 0.504
+    "pg": 12.6,
+    "pm": 0.525
    },
    "REB": {
-    "pg": 1.8,
-    "pm": 0.074
+    "pg": 1.6,
+    "pm": 0.067
    },
    "AST": {
     "pg": 1.2,
     "pm": 0.05
    },
    "3PM": {
-    "pg": 2.6,
-    "pm": 0.107
+    "pg": 2.8,
+    "pm": 0.117
    },
    "STL": {
+    "pg": 1.2,
+    "pm": 0.05
+   },
+   "BLK": {
     "pg": 1.4,
     "pm": 0.058
    },
-   "BLK": {
-    "pg": 0.8,
-    "pm": 0.033
-   },
    "TOV": {
-    "pg": 0.8,
-    "pm": 0.033
+    "pg": 1.0,
+    "pm": 0.042
    }
   },
   "home": {
@@ -4600,31 +4530,31 @@
    }
   },
   "away": {
-   "games": 81,
+   "games": 82,
    "min_pg": 25.2,
    "PTS": {
     "pg": 12.9,
     "pm": 0.513
    },
    "REB": {
-    "pg": 2.77,
-    "pm": 0.11
+    "pg": 2.74,
+    "pm": 0.109
    },
    "AST": {
-    "pg": 1.81,
+    "pg": 1.8,
     "pm": 0.072
    },
    "3PM": {
-    "pg": 2.93,
-    "pm": 0.116
+    "pg": 2.94,
+    "pm": 0.117
    },
    "STL": {
     "pg": 0.54,
-    "pm": 0.022
+    "pm": 0.021
    },
    "BLK": {
-    "pg": 0.4,
-    "pm": 0.016
+    "pg": 0.43,
+    "pm": 0.017
    },
    "TOV": {
     "pg": 1.1,

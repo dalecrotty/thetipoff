@@ -2,103 +2,33 @@
  "player_id": 1631222,
  "player": "Jake LaRavia",
  "team": "LA Lakers",
- "opp": "Houston",
- "lines": {
-  "RA": {
-   "line": 5.5,
-   "price": 1.83,
-   "book": "pointsbetau",
-   "price_over": 1.83,
-   "price_under": 1.83
-  },
-  "PTS": {
-   "line": 6.5,
-   "price": 1.91,
-   "book": "sportsbet",
-   "price_over": 1.91,
-   "price_under": 1.85
-  },
-  "PR": {
-   "line": 10.5,
-   "price": 1.9,
-   "book": "sportsbet",
-   "price_over": 1.9,
-   "price_under": 1.86
-  },
-  "AST": {
-   "line": 1.5,
-   "price": 1.87,
-   "book": "pointsbetau",
-   "price_over": 1.87,
-   "price_under": 1.87
-  },
-  "PRA": {
-   "line": 12.5,
-   "price": 1.87,
-   "book": "tab",
-   "price_over": 1.87,
-   "price_under": 1.87
-  },
-  "3PM": {
-   "line": 0.5,
-   "price": 1.64,
-   "book": "sportsbet",
-   "price_over": 1.64,
-   "price_under": 2.15
-  },
-  "REB": {
-   "line": 3.5,
-   "price": 1.71,
-   "book": "pointsbetau",
-   "price_over": 1.71,
-   "price_under": 2.1
-  }
- },
- "lines_us": {
-  "RA": {
-   "line": 5.5,
-   "price": 2.1,
-   "book": "dabble_au",
-   "price_over": 2.1,
-   "price_under": 1.68
-  },
-  "PTS": {
-   "line": 6.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "PR": {
-   "line": 10.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "PRA": {
-   "line": 12.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "REB": {
-   "line": 3.5,
-   "price": 1.72,
-   "book": "dabble_au",
-   "price_over": 1.72,
-   "price_under": 2.05
-  },
-  "3PM": {
-   "line": 0.5,
-   "price": 2.35,
-   "book": "dabble_au",
-   "price_over": 1.52,
-   "price_under": 2.35
-  }
- },
+ "lines": {},
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-29",
+   "opp": "Houston",
+   "venue": "H",
+   "game": "2026-12-29_houston_vs_la-lakers",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 18.0,
+   "PTS": 15.0,
+   "REB": 4.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 6.0,
+   "FGA": 8.0,
+   "3PA": 4.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-27",
    "opp": "Memphis",
@@ -312,30 +242,6 @@
    "FGA": 3.0,
    "3PA": 0.0,
    "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-06",
-   "opp": "Oklahoma City",
-   "venue": "R",
-   "game": "2026-12-06_la-lakers_vs_oklahoma-city",
-   "starter": true,
-   "rest": "3",
-   "result": "W",
-   "opp_tier": "Middle 10",
-   "min": 21.0,
-   "PTS": 11.0,
-   "REB": 2.0,
-   "AST": 1.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 4.0,
-   "FGA": 9.0,
-   "3PA": 6.0,
-   "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -4828,26 +4734,50 @@
    "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-29",
+   "opp": "Houston",
+   "venue": "H",
+   "game": "2026-12-29_houston_vs_la-lakers",
+   "starter": true,
+   "rest": "1",
+   "result": "W",
+   "opp_tier": "Top 10",
+   "min": 18.0,
+   "PTS": 15.0,
+   "REB": 4.0,
+   "AST": 1.0,
+   "3PM": 2.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 3.0,
+   "FGM": 6.0,
+   "FGA": 8.0,
+   "3PA": 4.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 187,
+   "games": 188,
    "min_pg": 23.2,
    "PTS": {
-    "pg": 7.34,
-    "pm": 0.316
+    "pg": 7.38,
+    "pm": 0.318
    },
    "REB": {
     "pg": 3.94,
-    "pm": 0.169
+    "pm": 0.17
    },
    "AST": {
-    "pg": 1.98,
+    "pg": 1.97,
     "pm": 0.085
    },
    "3PM": {
-    "pg": 0.92,
+    "pg": 0.93,
     "pm": 0.04
    },
    "STL": {
@@ -4859,104 +4789,104 @@
     "pm": 0.019
    },
    "TOV": {
-    "pg": 1.14,
-    "pm": 0.049
+    "pg": 1.15,
+    "pm": 0.05
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 27.6,
+   "min_pg": 27.3,
    "PTS": {
-    "pg": 8.4,
-    "pm": 0.304
+    "pg": 8.8,
+    "pm": 0.322
    },
    "REB": {
-    "pg": 3.9,
-    "pm": 0.141
+    "pg": 4.1,
+    "pm": 0.15
    },
    "AST": {
     "pg": 2.0,
-    "pm": 0.072
+    "pm": 0.073
    },
    "3PM": {
     "pg": 1.2,
-    "pm": 0.043
+    "pm": 0.044
    },
    "STL": {
-    "pg": 1.5,
-    "pm": 0.054
+    "pg": 1.6,
+    "pm": 0.059
    },
    "BLK": {
     "pg": 0.4,
-    "pm": 0.014
+    "pm": 0.015
    },
    "TOV": {
-    "pg": 0.8,
-    "pm": 0.029
+    "pg": 1.1,
+    "pm": 0.04
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 28.0,
+   "min_pg": 24.2,
    "PTS": {
-    "pg": 7.8,
-    "pm": 0.279
+    "pg": 8.2,
+    "pm": 0.339
    },
    "REB": {
-    "pg": 3.8,
-    "pm": 0.136
+    "pg": 4.2,
+    "pm": 0.174
    },
    "AST": {
     "pg": 1.2,
-    "pm": 0.043
+    "pm": 0.05
    },
    "3PM": {
     "pg": 1.2,
-    "pm": 0.043
+    "pm": 0.05
    },
    "STL": {
-    "pg": 1.4,
-    "pm": 0.05
+    "pg": 1.0,
+    "pm": 0.041
    },
    "BLK": {
     "pg": 0.6,
-    "pm": 0.021
+    "pm": 0.025
    },
    "TOV": {
-    "pg": 1.2,
-    "pm": 0.043
+    "pg": 1.6,
+    "pm": 0.066
    }
   },
   "home": {
-   "games": 91,
+   "games": 92,
    "min_pg": 23.4,
    "PTS": {
-    "pg": 7.62,
-    "pm": 0.325
+    "pg": 7.7,
+    "pm": 0.329
    },
    "REB": {
     "pg": 4.1,
     "pm": 0.175
    },
    "AST": {
-    "pg": 2.14,
+    "pg": 2.13,
     "pm": 0.091
    },
    "3PM": {
-    "pg": 0.89,
-    "pm": 0.038
+    "pg": 0.9,
+    "pm": 0.039
    },
    "STL": {
     "pg": 1.04,
     "pm": 0.045
    },
    "BLK": {
-    "pg": 0.43,
+    "pg": 0.42,
     "pm": 0.018
    },
    "TOV": {
-    "pg": 1.11,
-    "pm": 0.047
+    "pg": 1.13,
+    "pm": 0.048
    }
   },
   "away": {

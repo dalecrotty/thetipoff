@@ -2,103 +2,33 @@
  "player_id": 201572,
  "player": "Brook Lopez",
  "team": "LA Clippers",
- "opp": "Indiana",
- "lines": {
-  "PTS": {
-   "line": 10.5,
-   "price": 1.85,
-   "book": "neds",
-   "price_over": 1.85,
-   "price_under": 1.9
-  },
-  "PR": {
-   "line": 14.5,
-   "price": 1.77,
-   "book": "ladbrokes_au",
-   "price_over": 1.77,
-   "price_under": 1.98
-  },
-  "3PM": {
-   "line": 1.5,
-   "price": 1.94,
-   "book": "neds",
-   "price_over": 1.94,
-   "price_under": 1.75
-  },
-  "PRA": {
-   "line": 17.5,
-   "price": 1.87,
-   "book": "tab",
-   "price_over": 1.87,
-   "price_under": 1.87
-  },
-  "AST": {
-   "line": 1.5,
-   "price": 2.05,
-   "book": "tab",
-   "price_over": 2.05,
-   "price_under": 1.72
-  },
-  "REB": {
-   "line": 4.5,
-   "price": 1.95,
-   "book": "tab",
-   "price_over": 1.95,
-   "price_under": 1.8
-  }
- },
- "lines_us": {
-  "PRA": {
-   "line": 16.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "PTS": {
-   "line": 10.5,
-   "price": 1.75,
-   "book": "betright",
-   "price_over": 1.75,
-   "price_under": 2.0
-  },
-  "PA": {
-   "line": 12.5,
-   "price": 1.92,
-   "book": "dabble_au",
-   "price_over": 1.92,
-   "price_under": 1.82
-  },
-  "PR": {
-   "line": 15.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "RA": {
-   "line": 5.5,
-   "price": 1.7,
-   "book": "dabble_au",
-   "price_over": 1.7,
-   "price_under": 2.08
-  },
-  "3PM": {
-   "line": 1.5,
-   "price": 1.72,
-   "book": "dabble_au",
-   "price_over": 1.72,
-   "price_under": 2.05
-  },
-  "REB": {
-   "line": 4.5,
-   "price": 1.83,
-   "book": "betright",
-   "price_over": 1.92,
-   "price_under": 1.83
-  }
- },
+ "lines": {},
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-29",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-29_indiana_vs_la-clippers",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 23.0,
+   "PTS": 3.0,
+   "REB": 7.0,
+   "AST": 2.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 2.0,
+   "TOV": 3.0,
+   "FGM": 1.0,
+   "FGA": 5.0,
+   "3PA": 3.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-27",
    "opp": "Philadelphia",
@@ -312,30 +242,6 @@
    "FGA": 5.0,
    "3PA": 1.0,
    "FTA": 4.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-06",
-   "opp": "Minnesota",
-   "venue": "R",
-   "game": "2026-12-06_la-clippers_vs_minnesota",
-   "starter": true,
-   "rest": "3",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 26.0,
-   "PTS": 1.0,
-   "REB": 7.0,
-   "AST": 1.0,
-   "3PM": 0.0,
-   "STL": 1.0,
-   "BLK": 2.0,
-   "TOV": 1.0,
-   "FGM": 0.0,
-   "FGA": 5.0,
-   "3PA": 3.0,
-   "FTA": 2.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -4852,59 +4758,83 @@
    "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-29",
+   "opp": "Indiana",
+   "venue": "R",
+   "game": "2026-12-29_indiana_vs_la-clippers",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 23.0,
+   "PTS": 3.0,
+   "REB": 7.0,
+   "AST": 2.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 2.0,
+   "TOV": 3.0,
+   "FGM": 1.0,
+   "FGA": 5.0,
+   "3PA": 3.0,
+   "FTA": 1.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 188,
+   "games": 189,
    "min_pg": 26.6,
    "PTS": {
-    "pg": 11.29,
-    "pm": 0.424
+    "pg": 11.25,
+    "pm": 0.423
    },
    "REB": {
-    "pg": 4.48,
-    "pm": 0.168
+    "pg": 4.5,
+    "pm": 0.169
    },
    "AST": {
     "pg": 1.56,
     "pm": 0.059
    },
    "3PM": {
-    "pg": 1.69,
-    "pm": 0.064
+    "pg": 1.68,
+    "pm": 0.063
    },
    "STL": {
     "pg": 0.63,
     "pm": 0.024
    },
    "BLK": {
-    "pg": 1.41,
+    "pg": 1.42,
     "pm": 0.053
    },
    "TOV": {
-    "pg": 0.95,
+    "pg": 0.96,
     "pm": 0.036
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 24.3,
+   "min_pg": 24.0,
    "PTS": {
-    "pg": 11.0,
-    "pm": 0.453
+    "pg": 11.2,
+    "pm": 0.467
    },
    "REB": {
     "pg": 4.2,
-    "pm": 0.173
+    "pm": 0.175
    },
    "AST": {
-    "pg": 1.3,
-    "pm": 0.053
+    "pg": 1.4,
+    "pm": 0.058
    },
    "3PM": {
     "pg": 2.3,
-    "pm": 0.095
+    "pm": 0.096
    },
    "STL": {
     "pg": 0.8,
@@ -4912,43 +4842,43 @@
    },
    "BLK": {
     "pg": 1.2,
-    "pm": 0.049
+    "pm": 0.05
    },
    "TOV": {
-    "pg": 0.6,
-    "pm": 0.025
+    "pg": 0.8,
+    "pm": 0.033
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 25.4,
+   "min_pg": 24.4,
    "PTS": {
-    "pg": 17.2,
-    "pm": 0.677
+    "pg": 13.6,
+    "pm": 0.557
    },
    "REB": {
-    "pg": 5.2,
+    "pg": 5.0,
     "pm": 0.205
    },
    "AST": {
-    "pg": 1.4,
-    "pm": 0.055
+    "pg": 1.6,
+    "pm": 0.066
    },
    "3PM": {
-    "pg": 3.8,
-    "pm": 0.15
+    "pg": 3.2,
+    "pm": 0.131
    },
    "STL": {
-    "pg": 1.0,
-    "pm": 0.039
+    "pg": 1.2,
+    "pm": 0.049
    },
    "BLK": {
-    "pg": 1.2,
-    "pm": 0.047
+    "pg": 1.4,
+    "pm": 0.057
    },
    "TOV": {
-    "pg": 0.6,
-    "pm": 0.024
+    "pg": 1.2,
+    "pm": 0.049
    }
   },
   "home": {
@@ -4984,22 +4914,22 @@
    }
   },
   "away": {
-   "games": 92,
+   "games": 93,
    "min_pg": 26.0,
    "PTS": {
-    "pg": 10.84,
-    "pm": 0.416
+    "pg": 10.75,
+    "pm": 0.413
    },
    "REB": {
-    "pg": 4.32,
-    "pm": 0.166
+    "pg": 4.34,
+    "pm": 0.167
    },
    "AST": {
-    "pg": 1.37,
+    "pg": 1.38,
     "pm": 0.053
    },
    "3PM": {
-    "pg": 1.54,
+    "pg": 1.53,
     "pm": 0.059
    },
    "STL": {
@@ -5007,12 +4937,12 @@
     "pm": 0.023
    },
    "BLK": {
-    "pg": 1.27,
+    "pg": 1.28,
     "pm": 0.049
    },
    "TOV": {
-    "pg": 0.89,
-    "pm": 0.034
+    "pg": 0.91,
+    "pm": 0.035
    }
   }
  },
