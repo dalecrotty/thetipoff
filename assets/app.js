@@ -2680,7 +2680,7 @@ function signupBox(where) {
     <p class="su-msg" role="status"></p>
     <p class="su-fine">Used for the Monday email and membership offers. Unsubscribe anytime.${over ? "" : ` The early-bird season pass is ${US ? "US$45 or A$59" : "A$59 or US$45"} for season one (1 January to the Finals); there is no lifetime rate.`} <a href="/privacy">Privacy</a> · <a href="/pricing">Membership prices</a></p>`;
   if (over) offer().then(o => {
-    if (!o?.trial?.on) return;
+    if (!o?.trial?.on || memberToken()) return;      // signed in already: the box is for the Monday email
     const day = trialDay(o.trial.until);
     el.querySelector(".su-copy").innerHTML = `<b>Free until ${day}: <a href="/account">sign in with your email</a>.</b>
       <span>That opens every prediction, chance and edge. No card, and nothing to cancel. The box here is for the Monday email, one a week.</span>`;
@@ -3019,7 +3019,7 @@ function drawMember(box, me, back) {
       <p>Every prediction, chance and edge is open to you until the end of ${trialDay(trial.until)}. We don't have your card, so you can't be charged. After that you go back to the free pages, unless you choose to join.</p>
       <p><a class="pbtn" href="/predictions">Tonight's predictions</a></p>
       <h3>If you'd like to stay on</h3>`
-      : trial?.ended ? `<h2>Your free trial has ended</h2><p>You weren't charged. Join to keep every prediction, or carry on with the free pages.</p>`
+      : trial?.ended ? `<h2>The free trial has ended</h2><p>It took no card, so nobody was charged. Join to see every prediction, or carry on with the free pages.</p>`
       : `<h2>Join</h2>`;
     const shut = Date.now() < Date.parse(MEMBERS_OPEN) && !trial ? "Memberships open on 1 January 2027. Everything on the site is free until then."
       : "Memberships aren't open yet. We'll email the list when they are.";
@@ -3291,7 +3291,8 @@ function initPricing() {
     const t = o?.trial, box = $("#offerNote");
     if (!box || !o || (!t?.on && o.payments !== false)) return;
     box.hidden = false;
-    box.innerHTML = t?.on ? `<b>Free until ${trialDay(t.until)}.</b> Sign in with your email and the full board is open. No card, nothing to cancel, and you're never charged unless you choose to join. <a class="pbtn" href="/account">Start free</a>`
+    box.innerHTML = t?.on && memberToken() ? `<b>The full board is open to you until ${trialDay(t.until)}.</b> We don't have your card, so you can't be charged.`
+      : t?.on ? `<b>Free until ${trialDay(t.until)}.</b> Sign in with your email and the full board is open. No card, nothing to cancel, and you're never charged unless you choose to join. <a class="pbtn" href="/account">Start free</a>`
       : `${t?.ended ? "The free trial has ended. " : ""}Memberships aren't open yet. We'll email the list when they are.`;
     $$(".pcard .pbtn").forEach(a => { a.hidden = true; });
   });
