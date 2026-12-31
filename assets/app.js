@@ -128,7 +128,7 @@ function favour(r) {
 }
 const favourLines = L => { for (const k of Object.keys(L || {})) favour(L[k]); return L; };
 const BOOK_NAMES = { sportsbet: "Sportsbet", tab: "TAB", neds: "Neds", ladbrokes_au: "Ladbrokes", pointsbetau: "PointsBet",
-  unibet: "Unibet", bet365_au: "bet365", fanduel: "FanDuel", draftkings: "DraftKings", betmgm: "BetMGM", williamhill_us: "Caesars",
+  unibet: "Unibet", dabble_au: "Dabble", betright: "Bet Right", bet365_au: "bet365", fanduel: "FanDuel", draftkings: "DraftKings", betmgm: "BetMGM", williamhill_us: "Caesars",
   betrivers: "BetRivers", bovada: "Bovada", betonlineag: "BetOnline", pinnacle: "Pinnacle" };
 const bookName = b => b ? (BOOK_NAMES[String(b).toLowerCase()] || String(b)) : "";
 function regionPass(root) {
