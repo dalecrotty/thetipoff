@@ -342,8 +342,9 @@ const PREVIEW_GATE = !!PREVIEW;
 const PREVIEW_Q = PREVIEW ? `&preview=${PREVIEW}` : "";
 
 /* ---------- sign-in (Supabase Auth) ----------
-   A magic link by email, through Supabase Auth's own endpoints (no
-   library): /auth/v1/otp sends the link, which comes back to /account with
+   A code by email (the signin function; drawCode), checked by
+   Supabase Auth's own /auth/v1/verify (no library). An emailed link, where
+   one is still sent, comes back to /account with
    the session in the address's #fragment; the access token (an hour) is
    kept in localStorage and refreshed with the refresh token before it runs
    out. The members' data and the billing function take the access token. */
@@ -2870,7 +2871,7 @@ async function initAccount() {
   } else if (location.hash.includes("error_description=")) {
     const h = new URLSearchParams(location.hash.slice(1));
     history.replaceState(null, "", location.pathname + location.search);
-    box.dataset.err = h.get("error_description") || "That sign-in link didn't work.";
+    box.dataset.err = "That sign-in link has expired or was already used. Enter your email and we'll send you a code to type in here instead.";
   }
   const q = new URLSearchParams(location.search);
   const back = q.get("checkout");
@@ -2944,17 +2945,56 @@ function drawNotYet(box, intent, late) {
   window.dcEvent?.("members_not_open", { plan: intent.plan, with_code: !!code });
 }
 
+// Sign in with an emailed code (as many digits as Supabase Auth is set to,
+// eight on 1 Jan 2027), typed into this page (owner, 1 Jan 2027:
+// "It's not a user friendly process - we need to fix this"). The emailed link
+// it replaces opened in whichever browser the email app liked and was used
+// up there. The `signin` function emails the code; Supabase Auth checks it. If
+// the function is down, Auth's own emailed link stands in. The address waiting
+// for a code is kept for an hour, so a phone that reloads the page on the way
+// back from the email app still shows the code box.
+const SIGNIN = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/signin";
+const CODE_WAIT = "dc.signin_wait";
+function pendingCode() {
+  try {
+    const p = JSON.parse(ls.get(CODE_WAIT) || "null");
+    if (p?.email && Date.now() - p.at < 3600 * 1000) return p;
+  } catch { /* none */ }
+  return null;
+}
+
+async function sendCode(email) {
+  try {
+    const r = await fetch(SIGNIN, { method: "POST", headers: { "apikey": SIGNUP.key, "Authorization": `Bearer ${SIGNUP.key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ email }) });
+    const d = await r.json().catch(() => ({}));
+    if (r.ok) return { ok: true, digits: d.digits || 6 };
+    if (r.status === 400) return { error: "That email address doesn't look right." };
+    if (r.status === 429) return { wait: d.wait || 60, error: (d.wait || 60) > 120 ? "Too many codes asked for. Try again in an hour." : "We've just sent a code. Give it a minute before asking for another." };
+  } catch { /* the link below */ }
+  try {
+    const r = await fetch(`${AUTH}/otp?redirect_to=${encodeURIComponent(location.origin + "/account")}`, {
+      method: "POST", headers: { "apikey": SIGNUP.key, "Content-Type": "application/json" },
+      body: JSON.stringify({ email, create_user: true }) });
+    if (r.ok) return { link: true };
+    if (r.status === 429) return { error: "Too many emails asked for. Try again in a few minutes." };
+  } catch { /* below */ }
+  return { error: "That didn't go through. Try again in a minute." };
+}
+
 function drawSignIn(box, intent, trial) {
+  const wait = pendingCode();
+  if (wait && !box.dataset.err) return drawCode(box, intent, trial, wait);
   const what = intent ? (intent.plan === "season" ? "the season pass" : "the monthly plan") : null;
   box.innerHTML = `<div class="acct-box">
-    <h2>${trial ? "Start your free trial" : what ? "First, your email" : "Sign in"}</h2>
-    <p>${trial ? `We'll email you a link; it signs you in and opens every prediction, chance and edge until ${trialDay(trial.until)}. No card, no password, and nothing to cancel.${keptCode() ? " Your early-bird code is saved for when memberships open." : ""}` : what ? `We'll email you a link; it signs you in and takes you to checkout for ${what}. No password.` : "We'll email you a link. No password."}</p>
+    <h2>${trial ? "Sign in or start your free trial" : what ? "First, your email" : "Sign in"}</h2>
+    <p>${trial ? `Enter your email and we'll send you a sign-in code. New here? That starts your free trial: every prediction, chance and edge until ${trialDay(trial.until)}. No card, no password, and nothing to cancel.${keptCode() ? " Your early-bird code is saved for when memberships open." : ""}` : what ? `We'll email you a sign-in code, then take you to checkout for ${what}. No password.` : "We'll email you a sign-in code. No password."}</p>
     <form novalidate><label class="vh" for="acctEmail">Email address</label>
       <input id="acctEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
-      <button type="submit">Email me a link</button></form>
+      <button type="submit">Email me a code</button></form>
     <p class="msg" role="status"></p></div>`;
   const form = box.querySelector("form"), msg = box.querySelector(".msg"), btn = box.querySelector("button");
-  if (box.dataset.err) { msg.textContent = box.dataset.err; msg.className = "msg err"; }
+  if (box.dataset.err) { msg.textContent = box.dataset.err; msg.className = "msg err"; delete box.dataset.err; }
   form.addEventListener("submit", async ev => {
     ev.preventDefault();
     const email = box.querySelector("input").value.trim();
@@ -2962,22 +3002,73 @@ function drawSignIn(box, intent, trial) {
       msg.textContent = "That email address doesn't look right."; msg.className = "msg err"; return;
     }
     btn.disabled = true; btn.textContent = "Sending…"; msg.textContent = "";
-    try {
-      const r = await fetch(`${AUTH}/otp?redirect_to=${encodeURIComponent(location.origin + "/account")}`, {
-        method: "POST", headers: { "apikey": SIGNUP.key, "Content-Type": "application/json" },
-        body: JSON.stringify({ email, create_user: true }) });
-      if (r.ok) {
-        form.hidden = true;
-        msg.textContent = `Check ${email} for your sign-in link. It works once, for an hour.`; msg.className = "msg";
-      } else {
-        msg.textContent = r.status === 429 ? "Too many links asked for. Try again in a few minutes."
-          : "That didn't go through. Try again in a minute.";
-        msg.className = "msg err";
-      }
-    } catch {
-      msg.textContent = "That didn't go through. Try again in a minute."; msg.className = "msg err";
-    } finally { btn.disabled = false; btn.textContent = "Email me a link"; }
+    const r = await sendCode(email);
+    btn.disabled = false; btn.textContent = "Email me a code";
+    if (r.ok) {
+      const p = { email, at: Date.now(), digits: r.digits };
+      ls.set(CODE_WAIT, JSON.stringify(p));
+      return drawCode(box, intent, trial, p);
+    }
+    if (r.link) {
+      form.hidden = true;
+      msg.textContent = `Check ${email} for your sign-in link. Open it in this browser: it works once, for an hour.`; msg.className = "msg";
+      return;
+    }
+    msg.textContent = r.error; msg.className = "msg err";
   });
+}
+
+function drawCode(box, intent, trial, p) {
+  const n = p.digits || 6;
+  box.innerHTML = `<div class="acct-box">
+    <h2>Enter your code</h2>
+    <p>We've emailed your ${n}-digit code to <b>${esc(p.email)}</b>. It's in the subject line. Can't see it in a minute? Check spam.</p>
+    <form novalidate><label class="vh" for="acctCode">Sign-in code</label>
+      <input id="acctCode" class="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" placeholder="${"0".repeat(n)}" required>
+      <button type="submit">Sign in</button></form>
+    <p class="msg" role="status"></p>
+    <p class="sub"><button type="button" class="aslink" data-act="again">Send a new code</button> · <button type="button" class="aslink" data-act="other">Use a different email</button></p></div>`;
+  const form = box.querySelector("form"), msg = box.querySelector(".msg"), btn = box.querySelector("button[type=submit]"), inp = box.querySelector("#acctCode");
+  const say = (t, err) => { msg.textContent = t; msg.className = err ? "msg err" : "msg"; };
+  let busy = false;
+  const check = async () => {
+    const token = inp.value.replace(/\D/g, "");
+    if (busy) return;
+    if (token.length !== n) return say(`The code is ${n} digits.`, true);
+    busy = true; btn.disabled = true; btn.textContent = "Checking…"; say("");
+    try {
+      const r = await fetch(`${AUTH}/verify`, { method: "POST", headers: { "apikey": SIGNUP.key, "Content-Type": "application/json" },
+        body: JSON.stringify({ type: "email", email: p.email, token }) });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.access_token) {
+        signOutLocal();                    // a new 90 days
+        keepSession(d);
+        ls.del(CODE_WAIT);
+        if (memberToken()) {
+          const head = $("header.site .acctbtn"); if (head) head.textContent = "Account";
+          return initAccount();
+        }
+        say("Your browser isn't letting this site remember that you're signed in. Turn off private browsing or allow cookies, then send a new code.", true);
+      } else say(r.status === 429 ? "Too many tries. Wait a few minutes and try again."
+        : r.status >= 500 ? "That didn't go through. Try again in a minute."
+        : "That code isn't right, or it has expired. Check it, or send a new one.", true);
+    } catch { say("That didn't go through. Try again in a minute.", true); }
+    busy = false; btn.disabled = false; btn.textContent = "Sign in";
+  };
+  form.addEventListener("submit", ev => { ev.preventDefault(); check(); });
+  // the last digit signs them in: nothing else to press
+  inp.addEventListener("input", () => { if (inp.value.replace(/\D/g, "").length === n) check(); });
+  box.querySelector("[data-act=other]").addEventListener("click", () => { ls.del(CODE_WAIT); drawSignIn(box, intent, trial); });
+  const again = box.querySelector("[data-act=again]");
+  again.addEventListener("click", async () => {
+    again.disabled = true;
+    const r = await sendCode(p.email);
+    again.disabled = false;
+    if (r.ok) { p = { ...p, at: Date.now() }; ls.set(CODE_WAIT, JSON.stringify(p)); inp.value = ""; inp.focus?.(); return say("New code sent. The old one no longer works."); }
+    if (r.link) return say("Check your email for a sign-in link instead. Open it in this browser: it works once, for an hour.");
+    say(r.error, true);
+  });
+  inp.focus?.();
 }
 
 // A monthly member can't buy the season pass at checkout (a second plan on top
