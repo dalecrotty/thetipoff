@@ -2,357 +2,72 @@
  "player_id": 202691,
  "player": "Klay Thompson",
  "team": "Miami",
- "projections": {
-  "3PM": {
-   "mean": 3.73,
-   "floor": 1.33,
-   "ceiling": 6.0
-  },
-  "AST": {
-   "mean": 1.82,
-   "floor": 0.01,
-   "ceiling": 3.94
-  },
-  "BLK": {
-   "mean": 0.73,
-   "floor": 0.01,
-   "ceiling": 2.04
-  },
-  "PTS": {
-   "mean": 13.76,
-   "floor": 5.68,
-   "ceiling": 22.77
-  },
-  "REB": {
-   "mean": 2.12,
-   "floor": 0.34,
-   "ceiling": 4.33
-  },
-  "STL": {
-   "mean": 0.6,
-   "floor": 0.0,
-   "ceiling": 1.97
-  },
-  "TOV": {
-   "mean": 0.92,
-   "floor": 0.0,
-   "ceiling": 2.06
-  },
-  "PRA": {
-   "mean": 17.7,
-   "floor": 7.47,
-   "ceiling": 27.97
-  },
-  "PR": {
-   "mean": 15.88,
-   "floor": 6.61,
-   "ceiling": 25.29
-  },
-  "PA": {
-   "mean": 15.58,
-   "floor": 6.97,
-   "ceiling": 24.91
-  },
-  "RA": {
-   "mean": 3.94,
-   "floor": 1.19,
-   "ceiling": 7.24
-  }
- },
- "minutes": {
-  "value": 26,
-  "source": "model"
- },
- "splits": {
-  "season": {
-   "games": 173,
-   "min_pg": 24.6,
-   "PTS": {
-    "pg": 13.06,
-    "pm": 0.531
-   },
-   "REB": {
-    "pg": 2.61,
-    "pm": 0.106
-   },
-   "AST": {
-    "pg": 1.77,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 3.06,
-    "pm": 0.124
-   },
-   "STL": {
-    "pg": 0.57,
-    "pm": 0.023
-   },
-   "BLK": {
-    "pg": 0.45,
-    "pm": 0.018
-   },
-   "TOV": {
-    "pg": 1.03,
-    "pm": 0.042
-   }
-  },
-  "l10": {
-   "games": 10,
-   "min_pg": 24.6,
-   "PTS": {
-    "pg": 12.8,
-    "pm": 0.52
-   },
-   "REB": {
-    "pg": 2.0,
-    "pm": 0.081
-   },
-   "AST": {
-    "pg": 1.3,
-    "pm": 0.053
-   },
-   "3PM": {
-    "pg": 3.1,
-    "pm": 0.126
-   },
-   "STL": {
-    "pg": 0.8,
-    "pm": 0.033
-   },
-   "BLK": {
-    "pg": 1.1,
-    "pm": 0.045
-   },
-   "TOV": {
-    "pg": 0.8,
-    "pm": 0.033
-   }
-  },
-  "l5": {
-   "games": 5,
-   "min_pg": 24.0,
-   "PTS": {
-    "pg": 12.6,
-    "pm": 0.525
-   },
-   "REB": {
-    "pg": 1.6,
-    "pm": 0.067
-   },
-   "AST": {
-    "pg": 1.2,
-    "pm": 0.05
-   },
-   "3PM": {
-    "pg": 2.8,
-    "pm": 0.117
-   },
-   "STL": {
-    "pg": 1.2,
-    "pm": 0.05
-   },
-   "BLK": {
-    "pg": 1.4,
-    "pm": 0.058
-   },
-   "TOV": {
-    "pg": 1.0,
-    "pm": 0.042
-   }
-  },
-  "home": {
-   "games": 91,
-   "min_pg": 24.1,
-   "PTS": {
-    "pg": 13.2,
-    "pm": 0.548
-   },
-   "REB": {
-    "pg": 2.48,
-    "pm": 0.103
-   },
-   "AST": {
-    "pg": 1.74,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 3.16,
-    "pm": 0.131
-   },
-   "STL": {
-    "pg": 0.6,
-    "pm": 0.025
-   },
-   "BLK": {
-    "pg": 0.47,
-    "pm": 0.02
-   },
-   "TOV": {
-    "pg": 0.97,
-    "pm": 0.04
-   }
-  },
-  "away": {
-   "games": 82,
-   "min_pg": 25.2,
-   "PTS": {
-    "pg": 12.9,
-    "pm": 0.513
-   },
-   "REB": {
-    "pg": 2.74,
-    "pm": 0.109
-   },
-   "AST": {
-    "pg": 1.8,
-    "pm": 0.072
-   },
-   "3PM": {
-    "pg": 2.94,
-    "pm": 0.117
-   },
-   "STL": {
-    "pg": 0.54,
-    "pm": 0.021
-   },
-   "BLK": {
-    "pg": 0.43,
-    "pm": 0.017
-   },
-   "TOV": {
-    "pg": 1.1,
-    "pm": 0.044
-   }
-  }
- },
+ "opp": "Oklahoma City",
  "lines": {
   "3PM": {
    "line": 3.5,
-   "p_over": 0.486,
-   "p_under": 0.514,
-   "fair_over": 0.471,
-   "fair_under": 0.529,
-   "price_over": 2.0,
-   "price_under": 1.78,
-   "side": "over",
    "price": 2.0,
-   "book": "sportsbet",
-   "edge": 0.0154,
-   "tier": null
+   "book": "pointsbetau",
+   "price_over": 2.0,
+   "price_under": 1.77
   },
   "REB": {
    "line": 2.5,
-   "p_over": 0.353,
-   "p_under": 0.647,
-   "fair_over": 0.387,
-   "fair_under": 0.613,
-   "price_over": 2.38,
-   "price_under": 1.5,
-   "side": "under",
    "price": 1.5,
    "book": "unibet",
-   "edge": 0.0341,
-   "tier": "B"
-  },
-  "PTS": {
-   "line": 12.5,
-   "p_over": 0.578,
-   "p_under": 0.422,
-   "fair_over": 0.522,
-   "fair_under": 0.478,
-   "price_over": 1.83,
-   "price_under": 2.0,
-   "side": "over",
-   "price": 1.83,
-   "book": "pointsbetau",
-   "edge": 0.0555,
-   "tier": "B"
+   "price_over": 2.38,
+   "price_under": 1.5
   },
   "RA": {
    "line": 3.5,
-   "p_over": 0.581,
-   "p_under": 0.419,
-   "fair_over": 0.527,
-   "fair_under": 0.473,
-   "price_over": 1.74,
-   "price_under": 1.94,
-   "side": "over",
    "price": 1.74,
    "book": "unibet",
-   "edge": 0.0537,
-   "tier": "B"
+   "price_over": 1.74,
+   "price_under": 1.94
   },
   "PRA": {
    "line": 16.5,
-   "p_over": 0.56,
-   "p_under": 0.44,
-   "fair_over": 0.507,
-   "fair_under": 0.493,
-   "price_over": 1.85,
-   "price_under": 1.9,
-   "side": "over",
    "price": 1.85,
    "book": "tab",
-   "edge": 0.0532,
-   "tier": "B"
+   "price_over": 1.85,
+   "price_under": 1.9
+  },
+  "PTS": {
+   "line": 13.5,
+   "price": 2.0,
+   "book": "tab",
+   "price_over": 2.0,
+   "price_under": 1.75
   },
   "AST": {
    "line": 1.5,
-   "p_over": 0.529,
-   "p_under": 0.471,
-   "fair_over": 0.493,
-   "fair_under": 0.507,
-   "price_over": 1.9,
-   "price_under": 1.85,
-   "side": "over",
    "price": 1.9,
    "book": "tab",
-   "edge": 0.0354,
-   "tier": "B"
+   "price_over": 1.9,
+   "price_under": 1.85
   },
   "PA": {
    "line": 15.5,
-   "p_over": 0.505,
-   "p_under": 0.495,
-   "fair_over": 0.478,
-   "fair_under": 0.522,
-   "price_over": 1.92,
-   "price_under": 1.76,
-   "side": "over",
    "price": 1.92,
    "book": "unibet",
-   "edge": 0.0268,
-   "tier": null
+   "price_over": 1.92,
+   "price_under": 1.76
   },
   "PR": {
    "line": 16.5,
-   "p_over": 0.466,
-   "p_under": 0.534,
-   "fair_over": 0.459,
-   "fair_under": 0.541,
-   "price_over": 2.0,
-   "price_under": 1.7,
-   "side": "over",
    "price": 2.0,
    "book": "unibet",
-   "edge": 0.007,
-   "tier": null
+   "price_over": 2.0,
+   "price_under": 1.7
   }
  },
  "lines_us": {
   "PTS": {
    "line": 13.5,
-   "p_over": 0.516,
-   "p_under": 0.484,
-   "fair_over": 0.492,
-   "fair_under": 0.508,
-   "price_over": 1.91,
-   "price_under": 1.85,
-   "side": "over",
    "price": 1.91,
    "book": "betright",
-   "edge": 0.0242,
-   "tier": null
+   "price_over": 1.91,
+   "price_under": 1.85
   }
  },
  "game_log": [
