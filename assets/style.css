@@ -428,6 +428,20 @@ td .was { font: 11px var(--mono); color: var(--muted); font-weight: 400;
 table.board.lead { min-width: 0; }
 .grid2 table.board.lead th, .grid2 table.board.lead td { padding: 7px 8px; }
 @media (min-width: 900px) { main:has(.grid2) { max-width: 1280px; } }
+/* the leaders' tables fit the screen (1 Jan 2027: two full tables side by side
+   ran the page 150px wide on a laptop): one a row to 1339px, two slightly
+   tighter from 1340px, two at full size from 1500px. A table that still
+   doesn't fit scrolls inside its own frame, never the page. */
+#leaders .grid2, #leaders .grid2.grid3 { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1340px) {
+  #leaders .grid2, #leaders .grid2.grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1340px) and (max-width: 1499px) {
+  #leaders .grid2 table.board.lead th, #leaders .grid2 table.board.lead td { padding: 7px 3px; }
+  #leaders .grid2 table.board.lead td { font-size: 13px; }
+  #leaders .grid2 .edge { min-width: 0; }
+}
+@media (min-width: 1340px) { main:has(#leaders .grid2) { max-width: 1480px; } }
 td .sm + .sm { margin-top: 1px; }
 @media (min-width: 641px) { td.num .sm { } }
 

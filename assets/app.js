@@ -324,6 +324,10 @@ const pLink = (id, name) => {
    is down or says members only, the page runs on the public file and the
    members' columns show as locked. */
 const DATA_API = "https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data";
+// Both member functions make several trips to the database, which is in
+// Singapore; by default they run near the reader, and each trip crosses the
+// world (1 Jan 2027: 1-3 seconds a request, 0.35 run beside the database).
+const NEAR_DB = "&forceFunctionRegion=ap-southeast-1";
 window.DATA_LOCKED = false;
 // the paywall before 1 January (owner, 10 Dec 2026): ?preview=gate on any
 // page shows the site as it will be with the gate on, for this tab;
@@ -394,7 +398,7 @@ async function loadData(name) {
   let full = null;
   try {
     const tok = await freshMemberToken();
-    const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}${PREVIEW_Q}`, {
+    const r = await fetch(`${DATA_API}?name=${encodeURIComponent(name)}${NEAR_DB}${PREVIEW_Q}`, {
       headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
     if (r.ok) full = await r.json();
     else if (r.status === 401 || r.status === 403) { window.DATA_LOCKED = true; membersNote(); }
@@ -2781,7 +2785,7 @@ function offer() {
       if (k && Date.now() - k.at < 5 * 60 * 1000) return k.v;
     } catch { /* ask */ }
     try {
-      const r = await fetch(`${DATA_API}?name=offer`, { headers: { "Authorization": `Bearer ${SIGNUP.key}` } });
+      const r = await fetch(`${DATA_API}?name=offer${NEAR_DB}`, { headers: { "Authorization": `Bearer ${SIGNUP.key}` } });
       if (!r.ok) return null;
       const v = await r.json();
       try { sessionStorage.setItem("dc.offer", JSON.stringify({ at: Date.now(), v })); } catch { /* full */ }
@@ -2862,7 +2866,7 @@ async function billing(action, body) {
   const tok = await freshMemberToken();
   // the paywall preview runs checkout, the portal and the account page on
   // Stripe's sandbox, for testers (billing function, sql/0091)
-  const r = await fetch(`${BILLING}?action=${action}${PREVIEW_GATE ? `&mode=test${PREVIEW_Q}` : ""}`, {
+  const r = await fetch(`${BILLING}?action=${action}${NEAR_DB}${PREVIEW_GATE ? `&mode=test${PREVIEW_Q}` : ""}`, {
     method: body === undefined ? "GET" : "POST",
     headers: { "Authorization": `Bearer ${tok}`, "apikey": SIGNUP.key, "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body) });
@@ -3259,7 +3263,7 @@ function gateState() {
   if (!GATE_P) GATE_P = (async () => {
     try {
       const tok = await freshMemberToken();
-      const r = await fetch(`${DATA_API}?name=gate${PREVIEW_Q}`, {
+      const r = await fetch(`${DATA_API}?name=gate${NEAR_DB}${PREVIEW_Q}`, {
         headers: { "Authorization": `Bearer ${tok || SIGNUP.key}` } });
       GATE_V = r.ok ? await r.json() : { gate: PREVIEW_GATE, member: false };
     } catch { GATE_V = { gate: PREVIEW_GATE, member: false }; }

@@ -13,9 +13,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=f4a2941b">
+<link rel="stylesheet" href="/assets/style.css?v=6b02b265">
 <script src="/assets/analytics.js?v=6172de6f" defer></script>
-<script src="/assets/app.js?v=2b2a8dc0" defer></script>
+<script src="/assets/app.js?v=cf67f9ea" defer></script>
 <style>
 .cv-note{background:var(--navy);color:var(--cream);padding:14px 16px;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .cv-note b{display:block;font:500 26px "DM Mono",monospace;color:var(--mint)}.cv-note span{font-size:13px}
@@ -112,7 +112,7 @@
       const tok = typeof freshMemberToken === "function" ? await freshMemberToken() : "";
       const key = typeof SIGNUP !== "undefined" ? SIGNUP.key : "";
       const preview = typeof PREVIEW_Q !== "undefined" ? PREVIEW_Q : "";
-      const r = await fetch("https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data?name=coverage" + preview, {
+      const r = await fetch("https://gpupsgkyyldqyfemtjml.supabase.co/functions/v1/data?name=coverage&forceFunctionRegion=ap-southeast-1" + preview, {
         headers: { "Authorization": "Bearer " + (tok || key) } });
       if (r.status === 401 || r.status === 403) return locked();
       if (!r.ok) return nothing();
