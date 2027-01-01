@@ -2841,6 +2841,20 @@ async function membersNote() {
   if (document.readyState === "loading") addEventListener("DOMContentLoaded", put); else put();
 }
 
+/* A page whose numbers are all members' (Matchups), for a reader who isn't
+   let in: its heading and explanation stay, and the box says why the table
+   isn't there (1 Jan 2027: it said the numbers weren't published yet). */
+async function lockedPage(main) {
+  const o = await offer(), t = o?.trial;
+  $$(".controls, .tablewrap", main).forEach(x => x.remove());
+  const el = document.createElement("div");
+  el.className = "empty";
+  el.innerHTML = t?.on
+    ? `These numbers are for members, and free until ${trialDay(t.until)}: <a href="/account">sign in with your email</a> to open them. No card needed.`
+    : `These numbers are for members. <a href="/pricing">See membership</a>, or <a href="/account">sign in</a>.`;
+  main.append(el);
+}
+
 /* Sign in / Account in the header, beside the day/night switch */
 addEventListener("DOMContentLoaded", () => {
   const head = $("header.site");
@@ -3198,6 +3212,7 @@ addEventListener("DOMContentLoaded", () => {
     const st = $("#pstatic");
     if (st) { st.hidden = false; return; }      // a name page: its own tables stand
     const m = $("main");
+    if (m && window.DATA_LOCKED) return lockedPage(m);
     if (m) m.innerHTML = `<div class="empty">This page's numbers aren't
       published yet. The morning run publishes them here.</div>`;
   });
