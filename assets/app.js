@@ -972,30 +972,41 @@ addEventListener("DOMContentLoaded", () => {
   });
 });
 
+/* What moved since the morning, by team: who is out or back, then the
+   players it moved (owner, 1 Jan 2027: "This looks clunky"; it was a line of
+   every update's time and a table that cut the reasons off on a phone). The
+   biggest mover's team leads; three teams and two players each until "Show
+   all". */
 function renderMovers(data) {
   const el = $("#movers");
   if (!el) return;
   const m = data.movers || [];
-  const ups = (data.updates || []).map(u => aedtTime(u.run_at)).filter(Boolean);
   if (!m.length) { el.hidden = true; return; }
   el.hidden = false;
-  const CAP = 6;
-  const more = m.length > CAP;
+  const last = (data.updates || []).map(u => u.run_at).filter(Boolean).pop();
+  const teams = new Map();
+  for (const r of m) {
+    const k = `${r.team}|${r.reason || ""}`;
+    if (!teams.has(k)) teams.set(k, { team: r.team, reason: r.reason || "", players: new Map() });
+    const ps = teams.get(k).players;
+    if (!ps.has(r.player_id)) ps.set(r.player_id, { id: r.player_id, name: r.player, stats: [] });
+    ps.get(r.player_id).stats.push(r);
+  }
+  const CAP = 3, EACH = 2, groups = [...teams.values()];
+  const more = groups.length > CAP || groups.some(g => g.players.size > EACH);
+  const order = s => ["PTS", "REB", "AST", "3PM"].indexOf(s) + 1 || 9;
   el.innerHTML = `<div class="section"><h2>Since this morning</h2></div>
-    <p class="sub">Predictions that moved after news. Updated ${
-      ups.join(", ")} (${zoneName(new Date())}).${more ? ` <a href="#" id="moversAll">All ${m.length} →</a>` : ""}</p>
-    <div class="tablewrap"><table><tbody>${m.map((r, i) => `<tr${i >= CAP ? ' class="more" hidden' : ""}>
-      <td class="s">${pLink(r.player_id, r.player)}</td>
-      <td class="s"><a href="${teamHref(r.team)}" title="${esc(r.team)} game trends">${teamBadge(r.team)}</a></td>
-      <td class="s">${r.stat}</td>
-      <td class="num dim">${fmt(r.prior)}</td>
-      <td class="num">→ <b>${fmt(r.now)}</b></td>
-      <td class="num"><span class="mv ${r.delta > 0 ? "up" : "down"}">${
-        r.delta > 0 ? "+" : ""}${fmt(r.delta)}</span></td>
-      <td class="s">${esc(r.reason)}</td>
-    </tr>`).join("")}</tbody></table></div>`;
-  const all = $("#moversAll");
-  if (all) all.onclick = e => { e.preventDefault(); $$("tr.more", el).forEach(t => t.hidden = false); all.remove(); };
+    <p class="sub">Predictions that moved after team news.${last ? ` Last updated ${aedtTime(last)} ${zoneName(new Date(last))}.` : ""}</p>
+    <div class="mvgrid">${groups.map((g, i) => `<section class="mvcard"${i >= CAP ? " data-more hidden" : ""}>
+      <p class="mvwhy"><a href="${teamHref(g.team)}" title="${esc(g.team)} game trends">${teamBadge(g.team)}</a> <span>${esc(g.reason)}</span></p>
+      <ul>${[...g.players.values()].map((p, j) => `<li${j >= EACH ? " data-more hidden" : ""}>
+        <span class="mvname">${pLink(p.id, p.name)}</span>
+        <span class="mvstats">${p.stats.sort((x, y) => order(x.stat) - order(y.stat)).map(r => `<span class="mvstat"><i>${r.stat}</i> <span class="from">${
+          fmt(r.prior)}</span> → <b>${fmt(r.now)}</b> <span class="mv ${r.delta > 0 ? "up" : "down"}">${r.delta > 0 ? "▲" : "▼"}</span></span>`).join("")}</span>
+      </li>`).join("")}</ul></section>`).join("")}</div>${
+    more ? `<p class="sub mvall"><button type="button" class="aslink">Show all</button></p>` : ""}`;
+  const all = $(".mvall button", el);
+  if (all) all.onclick = () => { $$("[data-more]", el).forEach(x => { x.hidden = false; }); all.parentElement.remove(); };
 }
 
 /* ---------- prop chart (player hub) ---------- */
@@ -2683,7 +2694,9 @@ function signupBox(where) {
   if (over) offer().then(o => {
     if (!o?.trial?.on || memberToken()) return;      // signed in already: the box is for the Monday email
     const day = trialDay(o.trial.until);
-    el.querySelector(".su-copy").innerHTML = `<b>Free until ${day}: <a href="/account">sign in with your email</a>.</b>
+    const copy = el.querySelector(".su-copy"), monday = copy.innerHTML;
+    el.addEventListener("signedin", () => { copy.innerHTML = monday; }, { once: true });
+    copy.innerHTML = `<b>Free until ${day}: <a href="/account">sign in with your email</a>.</b>
       <span>That opens every prediction, chance and edge. No card, and nothing to cancel. The box here is for the Monday email, one a week.</span>`;
   });
   const form = el.querySelector("form"), msg = el.querySelector(".su-msg"), btn = el.querySelector(".su-btn");
@@ -2734,7 +2747,8 @@ function mountSignup() {
   // the home page and the board keep its space in their own HTML (owner, 25
   // Dec 2026), so the box drops in without moving what's under it
   const slot = $("#suTop");
-  if (slot) { const box = signupBox("top"); if (box) slot.append(box); else slot.remove(); }
+  // and a reader who is signed in gets the board instead (the footer's box stays)
+  if (slot) { const box = memberToken() ? null : signupBox("top"); if (box) slot.append(box); else slot.remove(); }
   else if (SIGNUP_TOP.some(re => re.test(location.pathname))) {
     const main = $("main");
     const anchor = main && (main.querySelector("p.lead") || main.querySelector("h1"));
@@ -3046,6 +3060,7 @@ function drawCode(box, intent, trial, p) {
         ls.del(CODE_WAIT);
         if (memberToken()) {
           const head = $("header.site .acctbtn"); if (head) head.textContent = "Account";
+          $$("section.signup").forEach(b => b.dispatchEvent(new Event("signedin")));
           return initAccount();
         }
         say("Your browser isn't letting this site remember that you're signed in. Turn off private browsing or allow cookies, then send a new code.", true);

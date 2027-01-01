@@ -387,6 +387,18 @@ td .ww { font: 11.5px/1.35 var(--sans); color: var(--muted); font-weight: 400; w
 td .was { font: 11px var(--mono); color: var(--muted); font-weight: 400;
   white-space: nowrap; margin-top: 1px; }
 .movers { margin: 0 0 14px; }
+.mvgrid { display: grid; gap: 10px; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.mvcard { border: 1px solid var(--line); background: var(--panel); padding: 12px 14px 6px; }
+.mvcard[hidden], .mvcard li[hidden] { display: none; }
+.mvwhy { display: flex; gap: 10px; align-items: baseline; margin: 0 0 8px; font-size: 14px; line-height: 1.35; color: var(--muted); }
+.mvcard ul { list-style: none; margin: 0; padding: 0; }
+.mvcard li { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); }
+.mvname { font-weight: 600; }
+.mvstats { display: grid; gap: 3px; }
+.mvstat { font: 14px/1.4 var(--mono); white-space: nowrap; text-align: right; }
+.mvstat i { font-style: normal; color: var(--muted); }
+.mvstat .from { color: var(--muted); }
+.mvall button { background: none; border: 0; color: var(--ink); padding: 6px 0; font: inherit; text-decoration: underline; cursor: pointer; }
 
 /* ---- market colours ---- */
 [data-stat="PTS"], [data-s="PTS"] { --st: var(--st-pts); }
