@@ -2,61 +2,33 @@
  "player_id": 1631121,
  "player": "Bryce McGowens",
  "team": "New Orleans",
- "opp": "LA Lakers",
- "lines": {
-  "PRA": {
-   "line": 13.5,
-   "price": 1.95,
-   "book": "tab",
-   "price_over": 1.95,
-   "price_under": 1.8
-  },
-  "PTS": {
-   "line": 9.5,
-   "price": 1.95,
-   "book": "tab",
-   "price_over": 1.95,
-   "price_under": 1.8
-  },
-  "AST": {
-   "line": 1.5,
-   "price": 2.15,
-   "book": "tab",
-   "price_over": 2.15,
-   "price_under": 1.65
-  },
-  "PR": {
-   "line": 12.5,
-   "price": 1.92,
-   "book": "neds",
-   "price_over": 1.92,
-   "price_under": 1.82
-  },
-  "REB": {
-   "line": 2.5,
-   "price": 2.05,
-   "book": "tab",
-   "price_over": 2.05,
-   "price_under": 1.72
-  },
-  "3PM": {
-   "line": 1.5,
-   "price": 3.3,
-   "book": "tab",
-   "price_over": 3.3,
-   "price_under": 1.3
-  }
- },
- "lines_us": {
-  "PTS": {
-   "line": 9.5,
-   "price": 1.78,
-   "book": "betright",
-   "price_over": 1.78,
-   "price_under": 1.98
-  }
- },
+ "lines": {},
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-31",
+   "opp": "LA Lakers",
+   "venue": "H",
+   "game": "2026-12-31_la-lakers_vs_new-orleans",
+   "starter": true,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 28.0,
+   "PTS": 1.0,
+   "REB": 6.0,
+   "AST": 5.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 0.0,
+   "FGA": 5.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-30",
    "opp": "Detroit",
@@ -272,30 +244,6 @@
    "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
-  },
-  {
-   "date": "2026-12-07",
-   "opp": "Golden State",
-   "venue": "H",
-   "game": "2026-12-07_golden-state_vs_new-orleans",
-   "starter": false,
-   "rest": "4",
-   "result": "L",
-   "opp_tier": "Middle 10",
-   "min": 15.0,
-   "PTS": 10.0,
-   "REB": 1.0,
-   "AST": 0.0,
-   "3PM": 2.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 3.0,
-   "FGA": 5.0,
-   "3PA": 4.0,
-   "FTA": 2.0,
-   "season": "2026-27",
-   "phase": "regular"
   }
  ],
  "game_log": [
@@ -355,7 +303,7 @@
    "starter": false,
    "rest": "11",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 2.0,
    "PTS": 0.0,
    "REB": 0.0,
@@ -763,7 +711,7 @@
    "starter": false,
    "rest": "4",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 20.0,
    "PTS": 9.0,
    "REB": 1.0,
@@ -1147,7 +1095,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 15.6,
    "PTS": 5.0,
    "REB": 2.0,
@@ -1171,7 +1119,7 @@
    "starter": false,
    "rest": "2",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 36.8,
    "PTS": 20.0,
    "REB": 2.0,
@@ -1363,7 +1311,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 21.2,
    "PTS": 12.0,
    "REB": 1.0,
@@ -1675,7 +1623,7 @@
    "starter": false,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 15.0,
    "PTS": 3.0,
    "REB": 0.0,
@@ -2122,30 +2070,54 @@
    "FTA": 1.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-31",
+   "opp": "LA Lakers",
+   "venue": "H",
+   "game": "2026-12-31_la-lakers_vs_new-orleans",
+   "starter": true,
+   "rest": "0",
+   "result": "L",
+   "opp_tier": "Top 10",
+   "min": 28.0,
+   "PTS": 1.0,
+   "REB": 6.0,
+   "AST": 5.0,
+   "3PM": 0.0,
+   "STL": 1.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 0.0,
+   "FGA": 5.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 76,
-   "min_pg": 16.3,
+   "games": 77,
+   "min_pg": 16.5,
    "PTS": {
-    "pg": 6.25,
-    "pm": 0.383
+    "pg": 6.18,
+    "pm": 0.375
    },
    "REB": {
-    "pg": 1.64,
-    "pm": 0.101
+    "pg": 1.7,
+    "pm": 0.103
    },
    "AST": {
-    "pg": 1.13,
-    "pm": 0.069
+    "pg": 1.18,
+    "pm": 0.072
    },
    "3PM": {
     "pg": 0.68,
-    "pm": 0.042
+    "pm": 0.041
    },
    "STL": {
-    "pg": 0.64,
+    "pg": 0.65,
     "pm": 0.039
    },
    "BLK": {
@@ -2153,103 +2125,103 @@
     "pm": 0.011
    },
    "TOV": {
-    "pg": 0.54,
+    "pg": 0.55,
     "pm": 0.033
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 17.4,
+   "min_pg": 18.7,
    "PTS": {
-    "pg": 5.1,
-    "pm": 0.293
+    "pg": 4.2,
+    "pm": 0.225
    },
    "REB": {
-    "pg": 1.7,
-    "pm": 0.098
+    "pg": 2.2,
+    "pm": 0.118
    },
    "AST": {
-    "pg": 1.1,
-    "pm": 0.063
+    "pg": 1.6,
+    "pm": 0.086
    },
    "3PM": {
-    "pg": 0.5,
-    "pm": 0.029
+    "pg": 0.3,
+    "pm": 0.016
    },
    "STL": {
-    "pg": 0.9,
-    "pm": 0.052
+    "pg": 1.0,
+    "pm": 0.053
    },
    "BLK": {
     "pg": 0.2,
     "pm": 0.011
    },
    "TOV": {
-    "pg": 1.3,
+    "pg": 1.4,
     "pm": 0.075
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 17.8,
+   "min_pg": 20.6,
    "PTS": {
-    "pg": 2.6,
-    "pm": 0.146
+    "pg": 2.4,
+    "pm": 0.117
    },
    "REB": {
-    "pg": 1.8,
-    "pm": 0.101
+    "pg": 2.4,
+    "pm": 0.117
    },
    "AST": {
-    "pg": 0.6,
-    "pm": 0.034
+    "pg": 1.4,
+    "pm": 0.068
    },
    "3PM": {
     "pg": 0.0,
     "pm": 0.0
    },
    "STL": {
-    "pg": 1.2,
-    "pm": 0.067
+    "pg": 1.0,
+    "pm": 0.049
    },
    "BLK": {
     "pg": 0.4,
-    "pm": 0.022
+    "pm": 0.019
    },
    "TOV": {
-    "pg": 2.0,
-    "pm": 0.112
+    "pg": 1.8,
+    "pm": 0.087
    }
   },
   "home": {
-   "games": 42,
-   "min_pg": 14.7,
+   "games": 43,
+   "min_pg": 15.0,
    "PTS": {
-    "pg": 6.14,
-    "pm": 0.417
+    "pg": 6.02,
+    "pm": 0.401
    },
    "REB": {
-    "pg": 1.4,
-    "pm": 0.095
+    "pg": 1.51,
+    "pm": 0.101
    },
    "AST": {
-    "pg": 1.05,
-    "pm": 0.071
+    "pg": 1.14,
+    "pm": 0.076
    },
    "3PM": {
-    "pg": 0.64,
-    "pm": 0.044
+    "pg": 0.63,
+    "pm": 0.042
    },
    "STL": {
-    "pg": 0.57,
+    "pg": 0.58,
     "pm": 0.039
    },
    "BLK": {
     "pg": 0.14,
-    "pm": 0.01
+    "pm": 0.009
    },
    "TOV": {
-    "pg": 0.48,
+    "pg": 0.49,
     "pm": 0.032
    }
   },

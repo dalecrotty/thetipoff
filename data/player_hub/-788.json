@@ -2,67 +2,34 @@
  "player_id": -788,
  "player": "Keaton Wagler",
  "team": "LA Clippers",
- "opp": "Cleveland",
- "lines": {
-  "RA": {
-   "line": 5.5,
-   "price": 2.1,
-   "book": "sportsbet",
-   "price_over": 2.1,
-   "price_under": 1.68
-  },
-  "REB": {
-   "line": 2.5,
-   "price": 1.63,
-   "book": "unibet",
-   "price_over": 1.63,
-   "price_under": 2.12
-  },
-  "PRA": {
-   "line": 17.5,
-   "price": 1.92,
-   "book": "sportsbet",
-   "price_over": 1.92,
-   "price_under": 1.84
-  },
-  "PTS": {
-   "line": 11.5,
-   "price": 1.88,
-   "book": "dabble_au",
-   "price_over": 1.88,
-   "price_under": 1.88
-  },
-  "PR": {
-   "line": 15.5,
-   "price": 1.96,
-   "book": "sportsbet",
-   "price_over": 1.96,
-   "price_under": 1.8
-  },
-  "3PM": {
-   "line": 1.5,
-   "price": 2.0,
-   "book": "tab",
-   "price_over": 2.0,
-   "price_under": 1.75
-  },
-  "AST": {
-   "line": 2.5,
-   "price": 1.85,
-   "book": "neds",
-   "price_over": 1.9,
-   "price_under": 1.85
-  },
-  "PA": {
-   "line": 14.5,
-   "price": 1.96,
-   "book": "sportsbet",
-   "price_over": 1.96,
-   "price_under": 1.8
-  }
- },
+ "opp": "Toronto",
+ "lines": {},
  "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-31",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-31_cleveland_vs_la-clippers",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 21.0,
+   "PTS": 15.0,
+   "REB": 1.0,
+   "AST": 6.0,
+   "3PM": 1.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 5.0,
+   "FGA": 11.0,
+   "3PA": 4.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-29",
    "opp": "Indiana",
@@ -191,7 +158,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 24.0,
    "PTS": 20.0,
    "REB": 4.0,
@@ -276,30 +243,6 @@
    "FGA": 9.0,
    "3PA": 4.0,
    "FTA": 6.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-06",
-   "opp": "Minnesota",
-   "venue": "R",
-   "game": "2026-12-06_la-clippers_vs_minnesota",
-   "starter": false,
-   "rest": "3",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 17.0,
-   "PTS": 9.0,
-   "REB": 1.0,
-   "AST": 1.0,
-   "3PM": 0.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 2.0,
-   "FGM": 2.0,
-   "FGA": 5.0,
-   "3PA": 0.0,
-   "FTA": 5.0,
    "season": "2026-27",
    "phase": "regular"
   }
@@ -481,7 +424,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 16.0,
    "PTS": 11.0,
    "REB": 2.0,
@@ -913,7 +856,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 24.0,
    "PTS": 20.0,
    "REB": 4.0,
@@ -1048,91 +991,115 @@
    "FTA": 5.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-31",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-31_cleveland_vs_la-clippers",
+   "starter": false,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 21.0,
+   "PTS": 15.0,
+   "REB": 1.0,
+   "AST": 6.0,
+   "3PM": 1.0,
+   "STL": 2.0,
+   "BLK": 0.0,
+   "TOV": 1.0,
+   "FGM": 5.0,
+   "FGA": 11.0,
+   "3PA": 4.0,
+   "FTA": 5.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 31,
+   "games": 32,
    "min_pg": 21.8,
    "PTS": {
-    "pg": 11.65,
-    "pm": 0.534
+    "pg": 11.75,
+    "pm": 0.539
    },
    "REB": {
-    "pg": 3.45,
-    "pm": 0.158
+    "pg": 3.38,
+    "pm": 0.155
    },
    "AST": {
-    "pg": 2.42,
-    "pm": 0.111
+    "pg": 2.53,
+    "pm": 0.116
    },
    "3PM": {
-    "pg": 1.42,
+    "pg": 1.41,
     "pm": 0.065
    },
    "STL": {
-    "pg": 0.61,
-    "pm": 0.028
+    "pg": 0.66,
+    "pm": 0.03
    },
    "BLK": {
-    "pg": 0.1,
+    "pg": 0.09,
     "pm": 0.004
    },
    "TOV": {
-    "pg": 1.52,
-    "pm": 0.07
+    "pg": 1.5,
+    "pm": 0.069
    }
   },
   "l10": {
    "games": 10,
-   "min_pg": 22.9,
+   "min_pg": 23.3,
    "PTS": {
-    "pg": 12.3,
-    "pm": 0.537
+    "pg": 12.9,
+    "pm": 0.554
    },
    "REB": {
     "pg": 3.8,
-    "pm": 0.166
+    "pm": 0.163
    },
    "AST": {
-    "pg": 1.9,
-    "pm": 0.083
+    "pg": 2.4,
+    "pm": 0.103
    },
    "3PM": {
-    "pg": 1.5,
-    "pm": 0.066
+    "pg": 1.6,
+    "pm": 0.069
    },
    "STL": {
-    "pg": 0.6,
-    "pm": 0.026
+    "pg": 0.8,
+    "pm": 0.034
    },
    "BLK": {
     "pg": 0.1,
     "pm": 0.004
    },
    "TOV": {
-    "pg": 1.1,
-    "pm": 0.048
+    "pg": 1.0,
+    "pm": 0.043
    }
   },
   "l5": {
    "games": 5,
-   "min_pg": 25.8,
+   "min_pg": 24.4,
    "PTS": {
-    "pg": 12.6,
-    "pm": 0.488
+    "pg": 13.8,
+    "pm": 0.566
    },
    "REB": {
-    "pg": 4.0,
-    "pm": 0.155
+    "pg": 3.6,
+    "pm": 0.148
    },
    "AST": {
-    "pg": 2.2,
-    "pm": 0.085
+    "pg": 3.0,
+    "pm": 0.123
    },
    "3PM": {
     "pg": 1.8,
-    "pm": 0.07
+    "pm": 0.074
    },
    "STL": {
     "pg": 0.4,
@@ -1143,8 +1110,8 @@
     "pm": 0.008
    },
    "TOV": {
-    "pg": 1.0,
-    "pm": 0.039
+    "pg": 1.2,
+    "pm": 0.049
    }
   },
   "home": {
@@ -1180,35 +1147,35 @@
    }
   },
   "away": {
-   "games": 16,
+   "games": 17,
    "min_pg": 21.1,
    "PTS": {
-    "pg": 10.38,
-    "pm": 0.491
+    "pg": 10.65,
+    "pm": 0.504
    },
    "REB": {
-    "pg": 3.12,
-    "pm": 0.148
+    "pg": 3.0,
+    "pm": 0.142
    },
    "AST": {
-    "pg": 2.38,
-    "pm": 0.112
+    "pg": 2.59,
+    "pm": 0.123
    },
    "3PM": {
     "pg": 1.06,
     "pm": 0.05
    },
    "STL": {
-    "pg": 0.62,
-    "pm": 0.03
+    "pg": 0.71,
+    "pm": 0.033
    },
    "BLK": {
     "pg": 0.0,
     "pm": 0.0
    },
    "TOV": {
-    "pg": 1.69,
-    "pm": 0.08
+    "pg": 1.65,
+    "pm": 0.078
    }
   }
  },

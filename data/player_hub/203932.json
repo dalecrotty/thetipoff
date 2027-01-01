@@ -2,89 +2,49 @@
  "player_id": 203932,
  "player": "Aaron Gordon",
  "team": "LA Clippers",
- "opp": "Cleveland",
+ "opp": "Toronto",
  "lines": {
-  "AST": {
-   "line": 3.5,
-   "price": 1.72,
-   "book": "dabble_au",
-   "price_over": 2.05,
-   "price_under": 1.72
-  },
-  "3PM": {
-   "line": 1.5,
-   "price": 1.53,
-   "book": "dabble_au",
-   "price_over": 2.35,
-   "price_under": 1.53
-  },
-  "PRA": {
-   "line": 23.5,
-   "price": 1.78,
-   "book": "unibet",
-   "price_over": 1.91,
-   "price_under": 1.78
-  },
-  "PR": {
-   "line": 20.5,
-   "price": 1.75,
-   "book": "unibet",
-   "price_over": 1.93,
-   "price_under": 1.75
-  },
-  "REB": {
-   "line": 5.5,
-   "price": 2.05,
-   "book": "dabble_au",
-   "price_over": 1.72,
-   "price_under": 2.05
-  },
-  "RA": {
-   "line": 8.5,
-   "price": 2.1,
+  "PTS": {
+   "line": 12.5,
+   "price": 1.85,
    "book": "neds",
-   "price_over": 1.68,
-   "price_under": 2.1
+   "price_over": 1.9,
+   "price_under": 1.85
   },
-  "PA": {
-   "line": 17.5,
-   "price": 1.77,
-   "book": "unibet",
-   "price_over": 1.91,
-   "price_under": 1.77
-  },
-  "PTS": {
-   "line": 13.5,
-   "price": 1.94,
-   "book": "unibet",
-   "price_over": 1.74,
-   "price_under": 1.94
-  }
- },
- "lines_us": {
   "REB": {
    "line": 5.5,
-   "price": 1.95,
-   "book": "betright",
-   "price_over": 1.82,
-   "price_under": 1.95
-  },
-  "PTS": {
-   "line": 13.5,
-   "price": 2.0,
-   "book": "betright",
-   "price_over": 1.78,
-   "price_under": 2.0
-  },
-  "AST": {
-   "line": 2.5,
-   "price": 2.25,
-   "book": "betright",
-   "price_over": 1.58,
-   "price_under": 2.25
+   "price": 1.7,
+   "book": "neds",
+   "price_over": 2.05,
+   "price_under": 1.7
   }
  },
+ "lines_us": {},
  "recent_games": [
+  {
+   "date": "2026-12-31",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-31_cleveland_vs_la-clippers",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 21.0,
+   "PTS": 7.0,
+   "REB": 6.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 2.0,
+   "FGA": 7.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
+  },
   {
    "date": "2026-12-29",
    "opp": "Indiana",
@@ -297,30 +257,6 @@
    "FGM": 4.0,
    "FGA": 8.0,
    "3PA": 4.0,
-   "FTA": 0.0,
-   "season": "2026-27",
-   "phase": "regular"
-  },
-  {
-   "date": "2026-12-02",
-   "opp": "Philadelphia",
-   "venue": "R",
-   "game": "2026-12-02_denver_vs_philadelphia",
-   "starter": true,
-   "rest": "2",
-   "result": "L",
-   "opp_tier": "Top 10",
-   "min": 21.0,
-   "PTS": 3.0,
-   "REB": 2.0,
-   "AST": 2.0,
-   "3PM": 1.0,
-   "STL": 0.0,
-   "BLK": 0.0,
-   "TOV": 0.0,
-   "FGM": 1.0,
-   "FGA": 4.0,
-   "3PA": 1.0,
    "FTA": 0.0,
    "season": "2026-27",
    "phase": "regular"
@@ -575,7 +511,7 @@
    "starter": true,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 23.0,
    "PTS": 6.0,
    "REB": 2.0,
@@ -791,7 +727,7 @@
    "starter": false,
    "rest": "2",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 22.0,
    "PTS": 16.0,
    "REB": 6.0,
@@ -1703,7 +1639,7 @@
    "starter": true,
    "rest": "1",
    "result": "W",
-   "opp_tier": "Top 10",
+   "opp_tier": "Middle 10",
    "min": 30.8,
    "PTS": 24.0,
    "REB": 6.0,
@@ -1919,7 +1855,7 @@
    "starter": false,
    "rest": "1",
    "result": "L",
-   "opp_tier": "Middle 10",
+   "opp_tier": "Top 10",
    "min": 24.5,
    "PTS": 14.0,
    "REB": 9.0,
@@ -3158,19 +3094,43 @@
    "FTA": 4.0,
    "season": "2026-27",
    "phase": "regular"
+  },
+  {
+   "date": "2026-12-31",
+   "opp": "Cleveland",
+   "venue": "R",
+   "game": "2026-12-31_cleveland_vs_la-clippers",
+   "starter": true,
+   "rest": "1",
+   "result": "L",
+   "opp_tier": "Middle 10",
+   "min": 21.0,
+   "PTS": 7.0,
+   "REB": 6.0,
+   "AST": 2.0,
+   "3PM": 1.0,
+   "STL": 0.0,
+   "BLK": 0.0,
+   "TOV": 0.0,
+   "FGM": 2.0,
+   "FGA": 7.0,
+   "3PA": 3.0,
+   "FTA": 2.0,
+   "season": "2026-27",
+   "phase": "regular"
   }
  ],
  "splits": {
   "season": {
-   "games": 118,
-   "min_pg": 28.2,
+   "games": 119,
+   "min_pg": 28.1,
    "PTS": {
-    "pg": 14.15,
-    "pm": 0.502
+    "pg": 14.09,
+    "pm": 0.501
    },
    "REB": {
     "pg": 5.25,
-    "pm": 0.186
+    "pm": 0.187
    },
    "AST": {
     "pg": 2.87,
@@ -3189,20 +3149,20 @@
     "pm": 0.011
    },
    "TOV": {
-    "pg": 1.25,
-    "pm": 0.045
+    "pg": 1.24,
+    "pm": 0.044
    }
   },
   "l10": {
    "games": 10,
    "min_pg": 25.9,
    "PTS": {
-    "pg": 10.3,
-    "pm": 0.398
+    "pg": 10.7,
+    "pm": 0.413
    },
    "REB": {
-    "pg": 5.8,
-    "pm": 0.224
+    "pg": 6.2,
+    "pm": 0.239
    },
    "AST": {
     "pg": 3.3,
@@ -3227,34 +3187,34 @@
   },
   "l5": {
    "games": 5,
-   "min_pg": 27.2,
+   "min_pg": 26.8,
    "PTS": {
-    "pg": 15.2,
-    "pm": 0.559
+    "pg": 14.0,
+    "pm": 0.522
    },
    "REB": {
-    "pg": 6.8,
-    "pm": 0.25
+    "pg": 6.6,
+    "pm": 0.246
    },
    "AST": {
-    "pg": 3.4,
-    "pm": 0.125
+    "pg": 3.6,
+    "pm": 0.134
    },
    "3PM": {
-    "pg": 0.8,
-    "pm": 0.029
+    "pg": 1.0,
+    "pm": 0.037
    },
    "STL": {
     "pg": 0.0,
     "pm": 0.0
    },
    "BLK": {
-    "pg": 0.2,
-    "pm": 0.007
+    "pg": 0.0,
+    "pm": 0.0
    },
    "TOV": {
-    "pg": 2.8,
-    "pm": 0.103
+    "pg": 2.2,
+    "pm": 0.082
    }
   },
   "home": {
@@ -3290,34 +3250,34 @@
    }
   },
   "away": {
-   "games": 63,
-   "min_pg": 28.0,
+   "games": 64,
+   "min_pg": 27.9,
    "PTS": {
-    "pg": 14.75,
-    "pm": 0.527
+    "pg": 14.62,
+    "pm": 0.524
    },
    "REB": {
-    "pg": 5.38,
-    "pm": 0.192
+    "pg": 5.39,
+    "pm": 0.193
    },
    "AST": {
-    "pg": 2.57,
+    "pg": 2.56,
     "pm": 0.092
    },
    "3PM": {
-    "pg": 1.37,
+    "pg": 1.36,
     "pm": 0.049
    },
    "STL": {
-    "pg": 0.65,
+    "pg": 0.64,
     "pm": 0.023
    },
    "BLK": {
-    "pg": 0.35,
+    "pg": 0.34,
     "pm": 0.012
    },
    "TOV": {
-    "pg": 1.46,
+    "pg": 1.44,
     "pm": 0.052
    }
   }
